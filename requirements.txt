@@ -1,0 +1,27 @@
+# ── Гүн сургалт ──
+torch
+torchaudio
+
+# ── Аудио боловсруулалт ──
+librosa
+soundfile
+pyloudnorm
+numpy
+
+# ── Эх үүсвэр ялгах бэлэн загварууд (QC болон baseline-д) ──
+audio-separator[gpu]      # BS-RoFormer, Mel-RoFormer, MDX-Net
+demucs                    # HTDemucs
+openunmix                 # Open-Unmix UMXL
+
+# ── Үнэлгээ ──
+museval
+fast-bss-eval
+
+# ── Өгөгдөл цуглуулах / нийтлэх ──
+yt-dlp
+huggingface_hub
+
+# ── Бусад ──
+PyYAML
+pandas
+matplotlib

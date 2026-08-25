@@ -1,0 +1,251 @@
+recipe_id,model,mix_type,musdb_track,t_sep_s,sdr_vocals,sdr_instrumental,sdr_instrumental_vs_morin_khuur
+morin_khuur_002250,mdx_net,full_band,Sambasevam Shanmugam - Kaathaadi,41.63,10.887471199035645,12.791357040405273,3.154552936553955
+morin_khuur_002251,mdx_net,full_band,Triviul feat. The Fiend - Widow,0.74,3.935919761657715,15.006609916687012,7.058762550354004
+morin_khuur_002252,mdx_net,full_band,BKS - Too Much,0.75,-3.102315664291382,15.762310981750488,12.075657844543457
+morin_khuur_002253,mdx_net,no_vocals,BKS - Bulldozer,0.75,,36.46097183227539,3.129950761795044
+morin_khuur_002254,mdx_net,full_band,Lyndsey Ollard - Catching Up,0.76,8.947672843933105,14.797185897827148,1.2716343402862549
+morin_khuur_002255,mdx_net,full_band,Juliet's Rescue - Heartbeats,0.76,,39.64601135253906,5.8778910636901855
+morin_khuur_002256,mdx_net,full_band,Punkdisco - Oral Hygiene,0.74,-6.83171272277832,18.3568115234375,12.971830368041992
+morin_khuur_002257,mdx_net,full_band,PR - Happy Daze,0.74,-13.286763191223145,26.35118293762207,2.6395416259765625
+morin_khuur_002258,mdx_net,full_band,PR - Happy Daze,0.75,-9.58988094329834,22.345752716064453,-2.730313539505005
+morin_khuur_002259,mdx_net,full_band,Georgia Wonder - Siren,0.75,-0.2799282670021057,13.487204551696777,2.2110252380371094
+morin_khuur_002260,mdx_net,no_vocals,Zeno - Signs,0.75,,12.495336532592773,-3.5656886100769043
+morin_khuur_002261,mdx_net,full_band,The Long Wait - Dark Horses,0.75,-2.9418230056762695,16.77121925354004,9.412778854370117
+morin_khuur_002262,mdx_net,full_band,Hollow Ground - Ill Fate,0.74,-0.5282853841781616,13.257076263427734,-5.304752349853516
+morin_khuur_002263,mdx_net,full_band,The Easton Ellises (Baumi) - SDRNR,0.75,-28.824159622192383,13.363394737243652,-3.079231023788452
+morin_khuur_002264,mdx_net,full_band,M.E.R.C. Music - Knockout,0.75,-7.168964385986328,9.193388938903809,6.828908443450928
+morin_khuur_002265,mdx_net,full_band,BKS - Too Much,0.74,-3.17981219291687,17.357784271240234,4.030926704406738
+morin_khuur_002266,mdx_net,full_band,Forkupines - Semantics,0.75,-24.431224822998047,32.470706939697266,3.7842679023742676
+morin_khuur_002267,mdx_net,full_band,Hollow Ground - Ill Fate,0.75,-5.752018928527832,16.41649055480957,8.068133354187012
+morin_khuur_002268,mdx_net,no_vocals,Lyndsey Ollard - Catching Up,0.76,,28.164289474487305,-1.4248595237731934
+morin_khuur_002269,mdx_net,full_band,BKS - Too Much,0.76,6.350612640380859,15.311264991760254,-5.2847137451171875
+morin_khuur_002270,mdx_net,full_band,The Easton Ellises - Falcon 69,0.75,,18.335613250732422,-3.0885796546936035
+morin_khuur_002271,mdx_net,full_band,Moosmusic - Big Dummy Shake,0.75,0.41247960925102234,8.901949882507324,-7.616770267486572
+morin_khuur_002272,mdx_net,no_vocals,Girls Under Glass - We Feel Alright,0.75,,34.32658386230469,8.842287063598633
+morin_khuur_002273,mdx_net,full_band,Forkupines - Semantics,0.75,-2.9706337451934814,15.644927024841309,3.6390438079833984
+morin_khuur_002274,mdx_net,full_band,Little Chicago's Finest - My Own,0.75,1.407770037651062,17.7568302154541,10.776872634887695
+morin_khuur_002275,mdx_net,no_vocals,The Sunshine Garcia Band - For I Am The Moon,0.76,,42.11013412475586,42.11013412475586
+morin_khuur_002276,mdx_net,no_vocals,The Easton Ellises (Baumi) - SDRNR,0.75,,10.436771392822266,-0.7393658757209778
+morin_khuur_002277,mdx_net,full_band,Raft Monk - Tiring,0.75,-0.14733648300170898,9.017351150512695,-1.1027144193649292
+morin_khuur_002278,mdx_net,full_band,The Mountaineering Club - Mallory,0.75,7.927958965301514,15.235023498535156,1.116903305053711
+morin_khuur_002279,mdx_net,acoustic,Sambasevam Shanmugam - Kaathaadi,0.75,,37.69496536254883,-1.4225345849990845
+morin_khuur_002280,mdx_net,full_band,The Easton Ellises (Baumi) - SDRNR,0.76,-0.13334190845489502,12.41026496887207,3.269608497619629
+morin_khuur_002281,mdx_net,full_band,Zeno - Signs,0.76,3.2844889163970947,4.947020053863525,-4.2191572189331055
+morin_khuur_002282,mdx_net,full_band,Arise - Run Run Run,0.75,-35.06985092163086,24.973796844482422,-2.9752368927001953
+morin_khuur_002283,mdx_net,no_vocals,Zeno - Signs,0.75,,34.92991638183594,4.706240653991699
+morin_khuur_002284,mdx_net,full_band,James Elder & Mark M Thompson - The English Actor,0.75,-6.806943416595459,22.772294998168945,-2.009746789932251
+morin_khuur_002285,mdx_net,acoustic,Juliet's Rescue - Heartbeats,0.75,,31.255088806152344,-6.178068161010742
+morin_khuur_002286,mdx_net,no_vocals,Carlos Gonzalez - A Place For Us,0.75,,15.458436012268066,-11.120031356811523
+morin_khuur_002287,mdx_net,full_band,Side Effects Project - Sing With Me,0.75,2.450737953186035,17.697954177856445,5.124131202697754
+morin_khuur_002288,mdx_net,full_band,The Easton Ellises - Falcon 69,0.75,2.0919220447540283,12.7693452835083,0.33124810457229614
+morin_khuur_002289,mdx_net,full_band,Motor Tapes - Shore,0.75,-0.4214287996292114,4.9437994956970215,-18.28396987915039
+morin_khuur_002290,mdx_net,full_band,Bobby Nobody - Stitch Up,0.74,2.654165744781494,16.67995262145996,-0.12856312096118927
+morin_khuur_002291,mdx_net,duo,Speak Softly - Broken Man,0.75,,42.79228591918945,-5.888625144958496
+morin_khuur_002292,mdx_net,no_vocals,Lyndsey Ollard - Catching Up,0.75,,16.880054473876953,5.557661533355713
+morin_khuur_002293,mdx_net,full_band,Secretariat - Borderline,0.74,0.822368860244751,15.9315767288208,3.9964847564697266
+morin_khuur_002294,mdx_net,full_band,The Easton Ellises (Baumi) - SDRNR,0.76,5.678192138671875,9.761775016784668,-4.519416809082031
+morin_khuur_002295,mdx_net,full_band,The Sunshine Garcia Band - For I Am The Moon,0.76,4.287333011627197,17.745445251464844,5.6263298988342285
+morin_khuur_002296,mdx_net,full_band,Lyndsey Ollard - Catching Up,0.75,-4.031966686248779,12.1925048828125,9.156550407409668
+morin_khuur_002297,mdx_net,full_band,BKS - Bulldozer,0.75,,24.145835876464844,6.328291416168213
+morin_khuur_002298,mdx_net,full_band,Motor Tapes - Shore,0.75,-0.24780625104904175,3.105069398880005,-14.670462608337402
+morin_khuur_002299,mdx_net,full_band,Hollow Ground - Ill Fate,0.75,-3.532501459121704,14.863473892211914,7.053475379943848
+morin_khuur_002300,mdx_net,full_band,The Easton Ellises - Falcon 69,0.75,-1.9359726905822754,13.66809368133545,6.764017105102539
+morin_khuur_002301,mdx_net,no_vocals,Georgia Wonder - Siren,0.75,,24.203336715698242,10.360551834106445
+morin_khuur_002302,mdx_net,duo,Bobby Nobody - Stitch Up,0.74,,39.01413345336914,11.925436019897461
+morin_khuur_002303,mdx_net,no_vocals,BKS - Bulldozer,0.75,,35.8372802734375,4.863521099090576
+morin_khuur_002304,mdx_net,no_vocals,Little Chicago's Finest - My Own,0.75,,3.2267913818359375,-15.613469123840332
+morin_khuur_002305,mdx_net,full_band,Triviul feat. The Fiend - Widow,0.74,2.445067882537842,16.486623764038086,3.421243667602539
+morin_khuur_002306,mdx_net,full_band,AM Contra - Heart Peripheral,0.75,1.5349531173706055,11.08590316772461,-7.388413429260254
+morin_khuur_002307,mdx_net,full_band,Tom McKenzie - Directions,0.75,5.610063552856445,15.219183921813965,-0.7857834696769714
+morin_khuur_002308,mdx_net,full_band,PR - Oh No,0.75,-23.79411506652832,18.702980041503906,1.5778765678405762
+morin_khuur_002309,mdx_net,full_band,Sambasevam Shanmugam - Kaathaadi,0.75,5.49327278137207,13.903892517089844,4.089199066162109
+morin_khuur_002310,mdx_net,duo,Buitraker - Revo X,0.75,,43.071929931640625,14.87489128112793
+morin_khuur_002311,mdx_net,full_band,Zeno - Signs,0.74,1.4147975444793701,14.269143104553223,-5.561895847320557
+morin_khuur_002312,mdx_net,no_vocals,Skelpolu - Resurrection,0.74,,37.3623046875,-7.2806572914123535
+morin_khuur_002313,mdx_net,full_band,Speak Softly - Like Horses,0.75,2.8123462200164795,10.632411003112793,-7.705187797546387
+morin_khuur_002314,mdx_net,full_band,Lyndsey Ollard - Catching Up,0.75,-1.0171903371810913,18.27828598022461,14.526787757873535
+morin_khuur_002315,mdx_net,full_band,M.E.R.C. Music - Knockout,0.76,-5.963449478149414,20.00861930847168,15.162629127502441
+morin_khuur_002316,mdx_net,full_band,AM Contra - Heart Peripheral,0.75,5.829549789428711,12.36232852935791,-1.9780821800231934
+morin_khuur_002317,mdx_net,full_band,Buitraker - Revo X,0.75,-7.733160972595215,20.1038761138916,5.686716079711914
+morin_khuur_002318,mdx_net,duo,Speak Softly - Broken Man,0.75,,33.84309005737305,7.518490791320801
+morin_khuur_002319,mdx_net,full_band,Little Chicago's Finest - My Own,0.75,0.13871929049491882,13.83706283569336,4.4164018630981445
+morin_khuur_002320,mdx_net,full_band,We Fell From The Sky - Not You,0.75,-10.309142112731934,0.8178192973136902,-11.63758373260498
+morin_khuur_002321,mdx_net,full_band,AM Contra - Heart Peripheral,0.76,6.393985748291016,22.003421783447266,-3.6175246238708496
+morin_khuur_002322,mdx_net,full_band,Secretariat - Over The Top,0.76,3.06837797164917,18.187000274658203,3.6998047828674316
+morin_khuur_002323,mdx_net,full_band,Zeno - Signs,0.75,6.183086395263672,15.852180480957031,-2.8421921730041504
+morin_khuur_002324,mdx_net,full_band,Zeno - Signs,0.75,1.6408576965332031,16.853334426879883,7.082192897796631
+morin_khuur_002325,mdx_net,acoustic,Signe Jakobsen - What Have You Done To Me,0.74,,15.792637825012207,3.272462844848633
+morin_khuur_002326,mdx_net,full_band,Sambasevam Shanmugam - Kaathaadi,0.74,6.537387371063232,21.923614501953125,-5.0326995849609375
+morin_khuur_002327,mdx_net,full_band,Speak Softly - Like Horses,0.75,,26.95404052734375,26.165916442871094
+morin_khuur_002328,mdx_net,full_band,M.E.R.C. Music - Knockout,0.74,3.527560234069824,15.627681732177734,4.68760871887207
+morin_khuur_002329,mdx_net,full_band,Cristina Vane - So Easy,0.76,-17.131818771362305,22.94102668762207,2.995081901550293
+morin_khuur_002330,mdx_net,no_vocals,PR - Oh No,0.75,,15.09215259552002,-6.164333343505859
+morin_khuur_002331,mdx_net,duo,Detsky Sad - Walkie Talkie,0.75,,10.670354843139648,3.1966562271118164
+morin_khuur_002332,mdx_net,full_band,Skelpolu - Resurrection,0.76,-26.703975677490234,16.277509689331055,2.779062032699585
+morin_khuur_002333,mdx_net,full_band,Hollow Ground - Ill Fate,0.75,-2.6121795177459717,13.253580093383789,-5.117922782897949
+morin_khuur_002334,mdx_net,full_band,Lyndsey Ollard - Catching Up,0.76,7.347794055938721,17.01083755493164,4.210448265075684
+morin_khuur_002335,mdx_net,no_vocals,James Elder & Mark M Thompson - The English Actor,0.76,,36.56422424316406,9.935476303100586
+morin_khuur_002336,mdx_net,full_band,Speak Softly - Like Horses,0.75,5.6763482093811035,12.213292121887207,-3.967862367630005
+morin_khuur_002337,mdx_net,full_band,Speak Softly - Like Horses,0.76,1.2671940326690674,15.267412185668945,4.339771270751953
+morin_khuur_002338,mdx_net,acoustic,Lyndsey Ollard - Catching Up,0.75,,11.720108985900879,3.1903960704803467
+morin_khuur_002339,mdx_net,full_band,Nerve 9 - Pray For The Rain,0.75,,30.35869789123535,4.2292327880859375
+morin_khuur_002340,mdx_net,full_band,James Elder & Mark M Thompson - The English Actor,0.75,-1.2566214799880981,12.031017303466797,-5.515684604644775
+morin_khuur_002341,mdx_net,full_band,Raft Monk - Tiring,0.76,0.08578573167324066,14.632299423217773,-4.539616584777832
+morin_khuur_002342,mdx_net,no_vocals,Tom McKenzie - Directions,0.75,,17.344114303588867,-0.03354465588927269
+morin_khuur_002343,mdx_net,full_band,Nerve 9 - Pray For The Rain,0.76,,30.811262130737305,-1.658628225326538
+morin_khuur_002344,mdx_net,full_band,Timboz - Pony,0.74,-14.86856460571289,39.58440399169922,10.129812240600586
+morin_khuur_002345,mdx_net,full_band,James Elder & Mark M Thompson - The English Actor,0.75,-0.792595624923706,21.287508010864258,12.134994506835938
+morin_khuur_002346,mdx_net,no_vocals,Speak Softly - Broken Man,0.75,,35.280601501464844,-4.39623498916626
+morin_khuur_002347,mdx_net,acoustic,AM Contra - Heart Peripheral,0.76,,35.11011505126953,8.633410453796387
+morin_khuur_002348,mdx_net,full_band,Carlos Gonzalez - A Place For Us,0.76,-1.0318135023117065,3.2990562915802,-4.915079116821289
+morin_khuur_002349,mdx_net,full_band,Louis Cressy Band - Good Time,0.77,,20.42789649963379,6.6194610595703125
+morin_khuur_002350,mdx_net,full_band,Arise - Run Run Run,0.75,,27.27475929260254,8.687398910522461
+morin_khuur_002351,mdx_net,acoustic,Little Chicago's Finest - My Own,0.75,,29.893529891967773,10.276348114013672
+morin_khuur_002352,mdx_net,acoustic,Secretariat - Over The Top,0.75,,11.112037658691406,-14.084635734558105
+morin_khuur_002353,mdx_net,no_vocals,The Doppler Shift - Atrophy,0.76,,38.997657775878906,2.321234703063965
+morin_khuur_002354,mdx_net,full_band,Mu - Too Bright,0.75,3.0900869369506836,16.740158081054688,7.481142044067383
+morin_khuur_002355,mdx_net,full_band,Buitraker - Revo X,0.76,,37.17185592651367,-2.3221700191497803
+morin_khuur_002356,mdx_net,acoustic,Punkdisco - Oral Hygiene,0.75,,16.53152847290039,5.817180633544922
+morin_khuur_002357,mdx_net,full_band,Ben Carrigan - We'll Talk About It All Tonight,0.75,0.6620370745658875,11.642836570739746,-7.9654669761657715
+morin_khuur_002358,mdx_net,full_band,We Fell From The Sky - Not You,0.75,-7.9367547035217285,18.457300186157227,2.210602283477783
+morin_khuur_002359,mdx_net,full_band,Angels In Amplifiers - I'm Alright,0.75,1.5404107570648193,15.385673522949219,5.426888465881348
+morin_khuur_002360,mdx_net,no_vocals,M.E.R.C. Music - Knockout,0.76,,7.311744213104248,-7.063185691833496
+morin_khuur_002361,mdx_net,full_band,We Fell From The Sky - Not You,0.75,,17.15858268737793,-8.382376670837402
+morin_khuur_002362,mdx_net,no_vocals,Bobby Nobody - Stitch Up,0.76,,39.60563278198242,8.480371475219727
+morin_khuur_002363,mdx_net,no_vocals,Zeno - Signs,0.76,,4.45497465133667,-15.59325122833252
+morin_khuur_002364,mdx_net,full_band,M.E.R.C. Music - Knockout,0.74,-1.8015737533569336,17.75338363647461,4.309364318847656
+morin_khuur_002365,mdx_net,full_band,Tom McKenzie - Directions,0.75,-0.9744935035705566,18.491331100463867,3.841031074523926
+morin_khuur_002366,mdx_net,full_band,Moosmusic - Big Dummy Shake,0.76,4.381796836853027,17.604835510253906,-4.525230407714844
+morin_khuur_002367,mdx_net,full_band,Buitraker - Revo X,0.75,-1.8131353855133057,18.16501808166504,9.12752628326416
+morin_khuur_002368,mdx_net,full_band,BKS - Too Much,0.75,-2.692636013031006,5.663549423217773,-12.867947578430176
+morin_khuur_002369,mdx_net,full_band,Carlos Gonzalez - A Place For Us,0.75,-5.090154647827148,16.485841751098633,15.736966133117676
+morin_khuur_002370,mdx_net,full_band,Secretariat - Borderline,0.76,1.8233673572540283,18.821279525756836,11.346158027648926
+morin_khuur_002371,mdx_net,full_band,Raft Monk - Tiring,0.75,-1.9486247301101685,16.880172729492188,2.409496307373047
+morin_khuur_002372,mdx_net,full_band,BKS - Bulldozer,0.76,-5.298605918884277,19.57423973083496,3.9814414978027344
+morin_khuur_002373,mdx_net,full_band,Skelpolu - Resurrection,0.75,,37.99116516113281,-1.5328322649002075
+morin_khuur_002374,mdx_net,full_band,Motor Tapes - Shore,0.76,5.462721824645996,12.013993263244629,-3.9890804290771484
+morin_khuur_002375,mdx_net,acoustic,Angels In Amplifiers - I'm Alright,0.75,,34.5224494934082,2.046323776245117
+morin_khuur_002376,mdx_net,no_vocals,Secretariat - Over The Top,0.76,,15.123773574829102,5.460697174072266
+morin_khuur_002377,mdx_net,no_vocals,Speak Softly - Broken Man,0.75,,35.61276626586914,8.558773040771484
+morin_khuur_002378,mdx_net,full_band,Raft Monk - Tiring,0.76,3.55605149269104,17.24224853515625,-7.417053699493408
+morin_khuur_002379,mdx_net,full_band,Hollow Ground - Ill Fate,0.74,3.3339128494262695,21.07415199279785,-8.788073539733887
+morin_khuur_002380,mdx_net,acoustic,Side Effects Project - Sing With Me,0.75,,25.605426788330078,13.982771873474121
+morin_khuur_002381,mdx_net,full_band,Al James - Schoolboy Facination,0.75,4.672883987426758,11.892026901245117,-0.6284250020980835
+morin_khuur_002382,mdx_net,no_vocals,The Doppler Shift - Atrophy,0.75,,13.67734146118164,-11.269803047180176
+morin_khuur_002383,mdx_net,full_band,Georgia Wonder - Siren,0.75,-7.386257648468018,15.429677963256836,10.775917053222656
+morin_khuur_002384,mdx_net,full_band,BKS - Bulldozer,0.75,-6.57622766494751,16.80312728881836,-1.546013593673706
+morin_khuur_002385,mdx_net,full_band,Triviul feat. The Fiend - Widow,0.75,3.5670342445373535,17.59968376159668,6.749089241027832
+morin_khuur_002386,mdx_net,full_band,Hollow Ground - Ill Fate,0.75,-1.4036768674850464,15.051494598388672,5.429901599884033
+morin_khuur_002387,mdx_net,full_band,Arise - Run Run Run,0.75,-0.13079869747161865,18.838407516479492,2.195345401763916
+morin_khuur_002388,mdx_net,full_band,Girls Under Glass - We Feel Alright,0.75,-5.402600288391113,19.46282958984375,3.4704768657684326
+morin_khuur_002389,mdx_net,full_band,AM Contra - Heart Peripheral,0.76,6.261808395385742,15.83775520324707,-3.33009672164917
+morin_khuur_002390,mdx_net,full_band,Angels In Amplifiers - I'm Alright,0.75,0.9792177677154541,14.138035774230957,-2.9347751140594482
+morin_khuur_002391,mdx_net,full_band,AM Contra - Heart Peripheral,0.75,6.511837005615234,15.878753662109375,0.8591077327728271
+morin_khuur_002392,mdx_net,full_band,Ben Carrigan - We'll Talk About It All Tonight,0.75,,38.15227508544922,29.7462100982666
+morin_khuur_002393,mdx_net,no_vocals,Sambasevam Shanmugam - Kaathaadi,0.75,,29.938562393188477,-4.939518928527832
+morin_khuur_002394,mdx_net,full_band,Bobby Nobody - Stitch Up,0.77,-4.81276273727417,24.219018936157227,3.807051420211792
+morin_khuur_002395,mdx_net,acoustic,Juliet's Rescue - Heartbeats,0.76,,41.553916931152344,14.519153594970703
+morin_khuur_002396,mdx_net,full_band,Nerve 9 - Pray For The Rain,0.75,,2.661970615386963,-15.563867568969727
+morin_khuur_002397,mdx_net,no_vocals,Girls Under Glass - We Feel Alright,0.75,,24.028766632080078,10.29965591430664
+morin_khuur_002398,mdx_net,full_band,Timboz - Pony,0.75,-2.0083885192871094,14.904510498046875,-6.462228775024414
+morin_khuur_002399,mdx_net,no_vocals,Carlos Gonzalez - A Place For Us,0.76,,9.818893432617188,-7.622115135192871
+morin_khuur_002400,mdx_net,acoustic,Girls Under Glass - We Feel Alright,0.75,,24.593523025512695,-3.9188289642333984
+morin_khuur_002401,mdx_net,full_band,Bobby Nobody - Stitch Up,0.75,0.012087692506611347,15.906393051147461,6.192230224609375
+morin_khuur_002402,mdx_net,acoustic,Punkdisco - Oral Hygiene,0.75,,23.08363151550293,9.87739086151123
+morin_khuur_002403,mdx_net,acoustic,We Fell From The Sky - Not You,0.76,,11.808967590332031,8.772956848144531
+morin_khuur_002404,mdx_net,full_band,Georgia Wonder - Siren,0.76,2.0954513549804688,10.055055618286133,2.811668872833252
+morin_khuur_002405,mdx_net,full_band,Speak Softly - Like Horses,0.75,-5.095001220703125,16.24251937866211,-14.01112174987793
+morin_khuur_002406,mdx_net,full_band,Arise - Run Run Run,0.75,1.8567743301391602,15.175505638122559,-1.3173495531082153
+morin_khuur_002407,mdx_net,full_band,Georgia Wonder - Siren,0.75,-7.481945037841797,1.3222308158874512,-4.021121978759766
+morin_khuur_002408,mdx_net,no_vocals,Timboz - Pony,0.75,,31.072751998901367,-1.323503851890564
+morin_khuur_002409,mdx_net,full_band,The Easton Ellises (Baumi) - SDRNR,0.75,9.933626174926758,3.262706995010376,-5.183210372924805
+morin_khuur_002410,mdx_net,no_vocals,Signe Jakobsen - What Have You Done To Me,0.75,,31.92629051208496,5.1911163330078125
+morin_khuur_002411,mdx_net,full_band,The Easton Ellises (Baumi) - SDRNR,0.75,-0.6265336871147156,15.241875648498535,6.914167881011963
+morin_khuur_002412,mdx_net,full_band,The Easton Ellises (Baumi) - SDRNR,0.75,-25.843143463134766,40.216453552246094,4.405318737030029
+morin_khuur_002413,mdx_net,no_vocals,Georgia Wonder - Siren,0.76,,8.764784812927246,-11.66994857788086
+morin_khuur_002414,mdx_net,full_band,Girls Under Glass - We Feel Alright,0.75,-3.405531406402588,21.26276969909668,-8.599693298339844
+morin_khuur_002415,mdx_net,no_vocals,Little Chicago's Finest - My Own,0.75,,30.015968322753906,10.26772689819336
+morin_khuur_002416,mdx_net,acoustic,Ben Carrigan - We'll Talk About It All Tonight,0.76,,39.856258392333984,39.856258392333984
+morin_khuur_002417,mdx_net,full_band,Louis Cressy Band - Good Time,0.75,-4.738344669342041,24.68162727355957,1.3990790843963623
+morin_khuur_002418,mdx_net,full_band,Arise - Run Run Run,0.76,1.0753430128097534,20.515792846679688,-7.422388076782227
+morin_khuur_002419,mdx_net,full_band,Tom McKenzie - Directions,0.75,-0.681556224822998,19.791187286376953,6.15510368347168
+morin_khuur_002420,mdx_net,full_band,Speak Softly - Broken Man,0.75,0.5508275032043457,17.630826950073242,-14.041877746582031
+morin_khuur_002421,mdx_net,acoustic,We Fell From The Sky - Not You,0.75,,34.35332489013672,6.00312614440918
+morin_khuur_002422,mdx_net,duo,Al James - Schoolboy Facination,0.75,,14.685711860656738,-0.18391504883766174
+morin_khuur_002423,mdx_net,no_vocals,Forkupines - Semantics,0.75,,33.74810028076172,5.8107757568359375
+morin_khuur_002424,mdx_net,full_band,Signe Jakobsen - What Have You Done To Me,0.75,2.6432547569274902,15.672154426574707,8.16936206817627
+morin_khuur_002425,mdx_net,full_band,PR - Oh No,0.75,-20.25947380065918,25.86838150024414,0.7026177644729614
+morin_khuur_002426,mdx_net,full_band,Signe Jakobsen - What Have You Done To Me,0.75,4.844742298126221,15.86319351196289,0.957457959651947
+morin_khuur_002427,mdx_net,full_band,Ben Carrigan - We'll Talk About It All Tonight,0.76,-3.5655949115753174,15.567597389221191,2.62819766998291
+morin_khuur_002428,mdx_net,full_band,Little Chicago's Finest - My Own,0.74,7.608616352081299,11.167057037353516,-1.2696839570999146
+morin_khuur_002429,mdx_net,duo,Buitraker - Revo X,0.76,,37.881683349609375,3.2020089626312256
+morin_khuur_002430,mdx_net,duo,Forkupines - Semantics,0.77,,32.05083465576172,5.522116661071777
+morin_khuur_002431,mdx_net,full_band,PR - Happy Daze,0.75,-28.211772918701172,23.58751106262207,0.28852221369743347
+morin_khuur_002432,mdx_net,full_band,Motor Tapes - Shore,0.75,4.485395431518555,14.80500602722168,-0.1200016438961029
+morin_khuur_002433,mdx_net,full_band,The Easton Ellises - Falcon 69,0.76,0.6550533175468445,14.158629417419434,-5.234612941741943
+morin_khuur_002434,mdx_net,full_band,Louis Cressy Band - Good Time,0.75,6.0914411544799805,7.023616790771484,-0.833638608455658
+morin_khuur_002435,mdx_net,full_band,Timboz - Pony,0.75,-22.2883243560791,13.03048038482666,3.059662342071533
+morin_khuur_002436,mdx_net,duo,PR - Oh No,0.74,,38.70745086669922,9.502781867980957
+morin_khuur_002437,mdx_net,no_vocals,Enda Reilly - Cur An Long Ag Seol,0.75,,28.845233917236328,2.107236862182617
+morin_khuur_002438,mdx_net,no_vocals,PR - Oh No,0.75,,37.585182189941406,-4.892824172973633
+morin_khuur_002439,mdx_net,full_band,Side Effects Project - Sing With Me,0.74,-1.2696716785430908,19.164621353149414,11.356019973754883
+morin_khuur_002440,mdx_net,no_vocals,Detsky Sad - Walkie Talkie,0.76,,39.669944763183594,-9.597311019897461
+morin_khuur_002441,mdx_net,full_band,M.E.R.C. Music - Knockout,0.75,2.8558568954467773,13.363824844360352,1.0653005838394165
+morin_khuur_002442,mdx_net,full_band,We Fell From The Sky - Not You,0.74,-3.5577895641326904,16.223167419433594,0.3366084396839142
+morin_khuur_002443,mdx_net,full_band,Secretariat - Over The Top,0.75,,0.04596974328160286,-5.133846282958984
+morin_khuur_002444,mdx_net,full_band,Secretariat - Over The Top,0.75,-0.22112058103084564,10.597660064697266,-2.7289412021636963
+morin_khuur_002445,mdx_net,full_band,James Elder & Mark M Thompson - The English Actor,0.75,-4.6552019119262695,21.07253646850586,13.882305145263672
+morin_khuur_002446,mdx_net,full_band,Lyndsey Ollard - Catching Up,0.76,-0.1766030639410019,20.060192108154297,18.459747314453125
+morin_khuur_002447,mdx_net,acoustic,Secretariat - Borderline,0.75,,41.06090545654297,-12.366050720214844
+morin_khuur_002448,mdx_net,no_vocals,Punkdisco - Oral Hygiene,0.76,,14.833836555480957,4.57161808013916
+morin_khuur_002449,mdx_net,no_vocals,Punkdisco - Oral Hygiene,0.76,,15.714834213256836,1.3315461874008179
+morin_khuur_002450,mdx_net,no_vocals,Motor Tapes - Shore,0.75,,40.485897064208984,17.181581497192383
+morin_khuur_002451,mdx_net,full_band,Tom McKenzie - Directions,0.76,,13.925599098205566,2.9052324295043945
+morin_khuur_002452,mdx_net,full_band,Timboz - Pony,0.75,0.5776953101158142,14.982446670532227,-1.046850562095642
+morin_khuur_002453,mdx_net,full_band,Signe Jakobsen - What Have You Done To Me,0.75,4.777068138122559,17.540428161621094,0.8767892122268677
+morin_khuur_002454,mdx_net,full_band,The Easton Ellises - Falcon 69,0.76,0.9340602159500122,11.550649642944336,-7.513342380523682
+morin_khuur_002455,mdx_net,full_band,The Easton Ellises (Baumi) - SDRNR,0.75,-30.35651969909668,13.97319221496582,-3.3887205123901367
+morin_khuur_002456,mdx_net,full_band,Nerve 9 - Pray For The Rain,0.75,0.6036013960838318,20.45160675048828,7.808169841766357
+morin_khuur_002457,mdx_net,acoustic,Mu - Too Bright,0.76,,8.052985191345215,-14.824298858642578
+morin_khuur_002458,mdx_net,full_band,Enda Reilly - Cur An Long Ag Seol,0.75,3.887472629547119,15.991628646850586,8.394891738891602
+morin_khuur_002459,mdx_net,no_vocals,Moosmusic - Big Dummy Shake,0.76,,25.020143508911133,2.8474512100219727
+morin_khuur_002460,mdx_net,full_band,Hollow Ground - Ill Fate,0.76,-8.30496883392334,30.582359313964844,-0.10639041662216187
+morin_khuur_002461,mdx_net,acoustic,BKS - Bulldozer,0.75,,25.406494140625,-0.2466231882572174
+morin_khuur_002462,mdx_net,acoustic,Carlos Gonzalez - A Place For Us,0.76,,21.180126190185547,4.025406360626221
+morin_khuur_002463,mdx_net,full_band,Hollow Ground - Ill Fate,0.76,2.7183942794799805,17.23129653930664,-1.3316409587860107
+morin_khuur_002464,mdx_net,full_band,Zeno - Signs,0.75,-6.147006034851074,15.330400466918945,7.914426326751709
+morin_khuur_002465,mdx_net,full_band,Angels In Amplifiers - I'm Alright,0.75,6.307162761688232,15.050702095031738,-2.3006482124328613
+morin_khuur_002466,mdx_net,acoustic,AM Contra - Heart Peripheral,0.75,,35.34751510620117,4.08119535446167
+morin_khuur_002467,mdx_net,full_band,AM Contra - Heart Peripheral,0.75,4.129372596740723,20.26345443725586,-0.39621782302856445
+morin_khuur_002468,mdx_net,full_band,Raft Monk - Tiring,0.76,0.8705615997314453,18.174488067626953,-3.310689687728882
+morin_khuur_002469,mdx_net,full_band,Ben Carrigan - We'll Talk About It All Tonight,0.75,-0.21028311550617218,15.712767601013184,5.891659259796143
+morin_khuur_002470,mdx_net,full_band,Nerve 9 - Pray For The Rain,0.75,4.865604400634766,19.660449981689453,4.741246223449707
+morin_khuur_002471,mdx_net,no_vocals,Juliet's Rescue - Heartbeats,0.75,,36.80437088012695,3.7858762741088867
+morin_khuur_002472,mdx_net,full_band,The Sunshine Garcia Band - For I Am The Moon,0.75,4.8739333152771,11.303747177124023,0.7644240856170654
+morin_khuur_002473,mdx_net,acoustic,Nerve 9 - Pray For The Rain,0.75,,36.5877685546875,2.74542236328125
+morin_khuur_002474,mdx_net,full_band,PR - Oh No,0.77,-16.247089385986328,26.288881301879883,-1.1337698698043823
+morin_khuur_002475,mdx_net,full_band,Side Effects Project - Sing With Me,0.75,0.10832707583904266,15.188345909118652,8.082125663757324
+morin_khuur_002476,mdx_net,duo,Carlos Gonzalez - A Place For Us,0.76,,-2.3865649700164795,-12.57062816619873
+morin_khuur_002477,mdx_net,acoustic,Tom McKenzie - Directions,0.75,,8.712024688720703,1.7852368354797363
+morin_khuur_002478,mdx_net,full_band,Tom McKenzie - Directions,0.76,0.9369001388549805,14.85014533996582,-5.04668664932251
+morin_khuur_002479,mdx_net,duo,Moosmusic - Big Dummy Shake,0.75,,30.985675811767578,-0.3065291941165924
+morin_khuur_002480,mdx_net,duo,The Mountaineering Club - Mallory,0.75,5.965981483459473,14.460542678833008,14.460542678833008
+morin_khuur_002481,mdx_net,full_band,Bobby Nobody - Stitch Up,0.76,3.3336305618286133,12.073140144348145,1.1555978059768677
+morin_khuur_002482,mdx_net,full_band,Arise - Run Run Run,0.76,-1.347941279411316,12.95932674407959,-5.027212619781494
+morin_khuur_002483,mdx_net,full_band,Juliet's Rescue - Heartbeats,0.76,-1.911285400390625,21.980987548828125,11.755760192871094
+morin_khuur_002484,mdx_net,full_band,Sambasevam Shanmugam - Kaathaadi,0.75,7.635490894317627,16.27687644958496,10.875020980834961
+morin_khuur_002485,mdx_net,no_vocals,Detsky Sad - Walkie Talkie,0.75,,8.803349494934082,-2.9271888732910156
+morin_khuur_002486,mdx_net,full_band,The Sunshine Garcia Band - For I Am The Moon,0.75,3.428438663482666,13.821043968200684,0.8949918150901794
+morin_khuur_002487,mdx_net,full_band,Cristina Vane - So Easy,0.74,0.08623618632555008,16.080656051635742,-1.3774361610412598
+morin_khuur_002488,mdx_net,full_band,Zeno - Signs,0.75,-10.434789657592773,-1.739475131034851,-6.241030216217041
+morin_khuur_002489,mdx_net,full_band,The Doppler Shift - Atrophy,0.75,2.5292623043060303,13.313760757446289,5.2367143630981445
+morin_khuur_002490,mdx_net,full_band,The Mountaineering Club - Mallory,0.76,-4.48347282409668,9.931844711303711,-4.089410781860352
+morin_khuur_002491,mdx_net,no_vocals,Little Chicago's Finest - My Own,0.75,,29.751842498779297,7.721356391906738
+morin_khuur_002492,mdx_net,full_band,Juliet's Rescue - Heartbeats,0.76,-0.6742298007011414,24.34781837463379,4.947086334228516
+morin_khuur_002493,mdx_net,full_band,Louis Cressy Band - Good Time,0.76,-28.03833770751953,18.16846466064453,3.472287893295288
+morin_khuur_002494,mdx_net,no_vocals,Side Effects Project - Sing With Me,0.76,,7.229041576385498,3.048647403717041
+morin_khuur_002495,mdx_net,full_band,Nerve 9 - Pray For The Rain,0.74,2.4070777893066406,12.561196327209473,1.6419496536254883
+morin_khuur_002496,mdx_net,acoustic,Carlos Gonzalez - A Place For Us,0.75,,17.28879737854004,7.713478088378906
+morin_khuur_002497,mdx_net,full_band,Skelpolu - Resurrection,0.76,,39.78915023803711,-0.19491297006607056
+morin_khuur_002498,mdx_net,full_band,Hollow Ground - Ill Fate,0.76,1.3222562074661255,15.195002555847168,1.2501698732376099
+morin_khuur_002499,mdx_net,no_vocals,The Mountaineering Club - Mallory,0.75,,31.46279525756836,5.753390312194824

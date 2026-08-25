@@ -1,0 +1,6800 @@
+{
+  "instrument": "morin_khuur",
+  "version": 2,
+  "input_dir": "D:\\Hiceel\\Diplom\\data\\mgl-music-instruments-main-data\\morin_khuur",
+  "output_dir": "D:\\Hiceel\\Diplom\\data\\clean_morin_khuur_v2",
+  "thresholds": {
+    "VOCALS_RATIO_MAX": 0.05,
+    "DRUMS_RATIO_MAX": 0.25,
+    "BASS_RATIO_MAX": 0.5,
+    "LUFS_MIN": -45.0,
+    "LUFS_MAX": -8.0,
+    "WINDOW_SEC": 10.0,
+    "HOP_SEC": 5.0,
+    "MIN_SEGMENT_SEC": 20.0,
+    "PITCH_FMIN": 80.0,
+    "PITCH_FMAX": 1500.0,
+    "PITCH_COV_MIN": 0.6,
+    "WINDOW_SILENCE_RMS": 0.003
+  },
+  "summary": {
+    "total_records": 205,
+    "clean": 122,
+    "fragments_only": 31,
+    "rejected": 52,
+    "failed": 0,
+    "total_segments": 260,
+    "total_clean_dur_sec": 12195.0,
+    "total_clean_dur_hr": 3.39
+  },
+  "records": [
+    {
+      "file": "-0tfhds936w.wav",
+      "size_mb": 34.98,
+      "status": "fragments_only",
+      "sr": 44100,
+      "duration": 415.83,
+      "lufs": -17.5,
+      "t_bsr": 362.5,
+      "t_htd": 31.0,
+      "t_analysis": 10.5,
+      "n_windows": 82,
+      "window_verdicts": {
+        "vocals_drums_present": 44,
+        "vocals_present": 37,
+        "clean": 1
+      },
+      "n_segments": 0,
+      "clean_dur_sec": 0,
+      "segments": [],
+      "t_total": 404.7
+    },
+    {
+      "file": "-3N4jWK3Wto.wav",
+      "size_mb": 30.01,
+      "status": "clean",
+      "sr": 44100,
+      "duration": 356.79,
+      "lufs": -26.75,
+      "t_bsr": 323.7,
+      "t_htd": 27.4,
+      "t_analysis": 120.5,
+      "n_windows": 70,
+      "window_verdicts": {
+        "vocals_present": 19,
+        "clean": 44,
+        "no_pitch": 7
+      },
+      "n_segments": 6,
+      "clean_dur_sec": 220.0,
+      "segments": [
+        {
+          "start_sample": 661500,
+          "end_sample": 1764000,
+          "start_sec": 15.0,
+          "end_sec": 40.0,
+          "duration_sec": 25.0,
+          "n_windows": 4
+        },
+        {
+          "start_sample": 3748500,
+          "end_sample": 6394500,
+          "start_sec": 85.0,
+          "end_sec": 145.0,
+          "duration_sec": 60.0,
+          "n_windows": 11
+        },
+        {
+          "start_sample": 7276500,
+          "end_sample": 8158500,
+          "start_sec": 165.0,
+          "end_sec": 185.0,
+          "duration_sec": 20.0,
+          "n_windows": 3
+        },
+        {
+          "start_sample": 9040500,
+          "end_sample": 10363500,
+          "start_sec": 205.0,
+          "end_sec": 235.0,
+          "duration_sec": 30.0,
+          "n_windows": 5
+        },
+        {
+          "start_sample": 10584000,
+          "end_sample": 13009500,
+          "start_sec": 240.0,
+          "end_sec": 295.0,
+          "duration_sec": 55.0,
+          "n_windows": 10
+        },
+        {
+          "start_sample": 13230000,
+          "end_sample": 14553000,
+          "start_sec": 300.0,
+          "end_sec": 330.0,
+          "duration_sec": 30.0,
+          "n_windows": 5
+        }
+      ],
+      "output_dir": "clean_morin_khuur_v2",
+      "t_total": 472.9
+    },
+    {
+      "file": "-4hNvVe53oc.wav",
+      "size_mb": 7.52,
+      "status": "clean",
+      "sr": 44100,
+      "duration": 89.42,
+      "lufs": -13.39,
+      "t_bsr": 80.4,
+      "t_htd": 7.0,
+      "t_analysis": 28.2,
+      "n_windows": 16,
+      "window_verdicts": {
+        "clean": 13,
+        "vocals_present": 3
+      },
+      "n_segments": 1,
+      "clean_dur_sec": 65.0,
+      "segments": [
+        {
+          "start_sample": 0,
+          "end_sample": 2866500,
+          "start_sec": 0.0,
+          "end_sec": 65.0,
+          "duration_sec": 65.0,
+          "n_windows": 12
+        }
+      ],
+      "output_dir": "clean_morin_khuur_v2",
+      "t_total": 116.4
+    },
+    {
+      "file": "-505naDZrxk.wav",
+      "size_mb": 15.55,
+      "status": "clean",
+      "sr": 44100,
+      "duration": 184.9,
+      "lufs": -21.21,
+      "t_bsr": 161.8,
+      "t_htd": 13.5,
+      "t_analysis": 66.6,
+      "n_windows": 35,
+      "window_verdicts": {
+        "clean": 33,
+        "vocals_present": 2
+      },
+      "n_segments": 2,
+      "clean_dur_sec": 175.0,
+      "segments": [
+        {
+          "start_sample": 0,
+          "end_sample": 5292000,
+          "start_sec": 0.0,
+          "end_sec": 120.0,
+          "duration_sec": 120.0,
+          "n_windows": 23
+        },
+        {
+          "start_sample": 5512500,
+          "end_sample": 7938000,
+          "start_sec": 125.0,
+          "end_sec": 180.0,
+          "duration_sec": 55.0,
+          "n_windows": 10
+        }
+      ],
+      "output_dir": "clean_morin_khuur_v2",
+      "t_total": 242.9
+    },
+    {
+      "file": "-bJw3z0-evQ.wav",
+      "size_mb": 24.02,
+      "status": "vocals_present",
+      "sr": 44100,
+      "duration": 285.59,
+      "lufs": -19.59,
+      "t_bsr": 253.9,
+      "t_htd": 22.2,
+      "t_analysis": 0.1,
+      "n_windows": 56,
+      "window_verdicts": {
+        "vocals_present": 53,
+        "vocals_drums_present": 2,
+        "drums_present": 1
+      },
+      "n_segments": 0,
+      "clean_dur_sec": 0,
+      "segments": [],
+      "t_total": 276.8
+    },
+    {
+      "file": "-DN4UUXxCrc.wav",
+      "size_mb": 6.89,
+      "status": "clean",
+      "sr": 44100,
+      "duration": 81.9,
+      "lufs": -23.68,
+      "t_bsr": 80.0,
+      "t_htd": 6.6,
+      "t_analysis": 28.8,
+      "n_windows": 15,
+      "window_verdicts": {
+        "no_pitch": 1,
+        "clean": 14
+      },
+      "n_segments": 1,
+      "clean_dur_sec": 75.0,
+      "segments": [
+        {
+          "start_sample": 220500,
+          "end_sample": 3528000,
+          "start_sec": 5.0,
+          "end_sec": 80.0,
+          "duration_sec": 75.0,
+          "n_windows": 14
+        }
+      ],
+      "output_dir": "clean_morin_khuur_v2",
+      "t_total": 116.3
+    },
+    {
+      "file": "-FRyJRyC8_8.wav",
+      "size_mb": 23.47,
+      "status": "clean",
+      "sr": 44100,
+      "duration": 279.07,
+      "lufs": -14.56,
+      "t_bsr": 235.9,
+      "t_htd": 20.4,
+      "t_analysis": 19.2,
+      "n_windows": 54,
+      "window_verdicts": {
+        "clean": 9,
+        "bass_present": 1,
+        "vocals_present": 23,
+        "drums_bass_present": 5,
+        "vocals_drums_bass_present": 6,
+        "vocals_drums_present": 5,
+        "vocals_bass_present": 2,
+        "drums_present": 1,
+        "no_pitch": 2
+      },
+      "n_segments": 1,
+      "clean_dur_sec": 25.0,
+      "segments": [
+        {
+          "start_sample": 9040500,
+          "end_sample": 10143000,
+          "start_sec": 205.0,
+          "end_sec": 230.0,
+          "duration_sec": 25.0,
+          "n_windows": 4
+        }
+      ],
+      "output_dir": "clean_morin_khuur_v2",
+      "t_total": 276.3
+    },
+    {
+      "file": "-JAIsRgIdak.wav",
+      "size_mb": 7.7,
+      "status": "vocals_present",
+      "sr": 44100,
+      "duration": 91.53,
+      "lufs": -15.46,
+      "t_bsr": 79.6,
+      "t_htd": 6.8,
+      "t_analysis": 0.0,
+      "n_windows": 17,
+      "window_verdicts": {
+        "vocals_present": 17
+      },
+      "n_segments": 0,
+      "clean_dur_sec": 0,
+      "segments": [],
+      "t_total": 86.6
+    },
+    {
+      "file": "-JB4R1vplqo.wav",
+      "size_mb": 69.95,
+      "status": "clean",
+      "sr": 44100,
+      "duration": 831.61,
+      "lufs": -19.08,
+      "t_bsr": 711.5,
+      "t_htd": 62.0,
+      "t_analysis": 18.9,
+      "n_windows": 165,
+      "window_verdicts": {
+        "clean": 10,
+        "vocals_present": 127,
+        "vocals_drums_present": 20,
+        "vocals_bass_present": 7,
+        "vocals_drums_bass_present": 1
+      },
+      "n_segments": 2,
+      "clean_dur_sec": 50.0,
+      "segments": [
+        {
+          "start_sample": 0,
+          "end_sample": 1102500,
+          "start_sec": 0.0,
+          "end_sec": 25.0,
+          "duration_sec": 25.0,
+          "n_windows": 4
+        },
+        {
+          "start_sample": 28885500,
+          "end_sample": 29988000,
+          "start_sec": 655.0,
+          "end_sec": 680.0,
+          "duration_sec": 25.0,
+          "n_windows": 4
+        }
+      ],
+      "output_dir": "clean_morin_khuur_v2",
+      "t_total": 794.3
+    },
+    {
+      "file": "-jgYBKa7wiQ.wav",
+      "size_mb": 5.36,
+      "status": "clean",
+      "sr": 44100,
+      "duration": 63.77,
+      "lufs": -12.47,
+      "t_bsr": 53.0,
+      "t_htd": 4.7,
+      "t_analysis": 18.9,
+      "n_windows": 11,
+      "window_verdicts": {
+        "clean": 11
+      },
+      "n_segments": 1,
+      "clean_dur_sec": 60.0,
+      "segments": [
+        {
+          "start_sample": 0,
+          "end_sample": 2646000,
+          "start_sec": 0.0,
+          "end_sec": 60.0,
+          "duration_sec": 60.0,
+          "n_windows": 11
+        }
+      ],
+      "output_dir": "clean_morin_khuur_v2",
+      "t_total": 78.6
+    },
+    {
+      "file": "-JY8UxCjZoY.wav",
+      "size_mb": 5.73,
+      "status": "clean",
+      "sr": 44100,
+      "duration": 68.13,
+      "lufs": -17.73,
+      "t_bsr": 58.8,
+      "t_htd": 5.1,
+      "t_analysis": 20.3,
+      "n_windows": 12,
+      "window_verdicts": {
+        "clean": 11,
+        "no_pitch": 1
+      },
+      "n_segments": 2,
+      "clean_dur_sec": 65.0,
+      "segments": [
+        {
+          "start_sample": 0,
+          "end_sample": 1984500,
+          "start_sec": 0.0,
+          "end_sec": 45.0,
+          "duration_sec": 45.0,
+          "n_windows": 8
+        },
+        {
+          "start_sample": 1984500,
+          "end_sample": 2866500,
+          "start_sec": 45.0,
+          "end_sec": 65.0,
+          "duration_sec": 20.0,
+          "n_windows": 3
+        }
+      ],
+      "output_dir": "clean_morin_khuur_v2",
+      "t_total": 86.3
+    },
+    {
+      "file": "0-I6HpUmN_s.wav",
+      "size_mb": 18.29,
+      "status": "fragments_only",
+      "sr": 44100,
+      "duration": 217.39,
+      "lufs": -18.13,
+      "t_bsr": 187.1,
+      "t_htd": 16.1,
+      "t_analysis": 3.8,
+      "n_windows": 42,
+      "window_verdicts": {
+        "clean": 2,
+        "vocals_drums_present": 1,
+        "vocals_drums_bass_present": 34,
+        "drums_bass_present": 5
+      },
+      "n_segments": 0,
+      "clean_dur_sec": 0,
+      "segments": [],
+      "t_total": 207.4
+    },
+    {
+      "file": "06KbPh_tc1w.wav",
+      "size_mb": 22.44,
+      "status": "fragments_only",
+      "sr": 44100,
+      "duration": 266.75,
+      "lufs": -18.35,
+      "t_bsr": 231.6,
+      "t_htd": 19.4,
+      "t_analysis": 12.6,
+      "n_windows": 52,
+      "window_verdicts": {
+        "no_pitch": 2,
+        "clean": 5,
+        "drums_present": 8,
+        "vocals_present": 8,
+        "drums_bass_present": 13,
+        "vocals_drums_bass_present": 11,
+        "vocals_drums_present": 5
+      },
+      "n_segments": 0,
+      "clean_dur_sec": 0,
+      "segments": [],
+      "t_total": 265.8
+    },
+    {
+      "file": "0awzF_WIyVM.wav",
+      "size_mb": 26.38,
+      "status": "clean",
+      "sr": 44100,
+      "duration": 313.56,
+      "lufs": -24.09,
+      "t_bsr": 272.3,
+      "t_htd": 22.9,
+      "t_analysis": 78.1,
+      "n_windows": 61,
+      "window_verdicts": {
+        "drums_present": 3,
+        "no_pitch": 20,
+        "clean": 26,
+        "vocals_present": 2,
+        "bass_present": 10
+      },
+      "n_segments": 3,
+      "clean_dur_sec": 100.0,
+      "segments": [
+        {
+          "start_sample": 1323000,
+          "end_sample": 3969000,
+          "start_sec": 30.0,
+          "end_sec": 90.0,
+          "duration_sec": 60.0,
+          "n_windows": 11
+        },
+        {
+          "start_sample": 4189500,
+          "end_sample": 5071500,
+          "start_sec": 95.0,
+          "end_sec": 115.0,
+          "duration_sec": 20.0,
+          "n_windows": 3
+        },
+        {
+          "start_sample": 11025000,
+          "end_sample": 11907000,
+          "start_sec": 250.0,
+          "end_sec": 270.0,
+          "duration_sec": 20.0,
+          "n_windows": 3
+        }
+      ],
+      "output_dir": "clean_morin_khuur_v2",
+      "t_total": 374.4
+    },
+    {
+      "file": "0cb4ntFD7pM.wav",
+      "size_mb": 15.07,
+      "status": "clean",
+      "sr": 44100,
+      "duration": 179.18,
+      "lufs": -17.35,
+      "t_bsr": 149.7,
+      "t_htd": 13.1,
+      "t_analysis": 41.8,
+      "n_windows": 34,
+      "window_verdicts": {
+        "no_pitch": 2,
+        "clean": 22,
+        "vocals_present": 10
+      },
+      "n_segments": 2,
+      "clean_dur_sec": 115.0,
+      "segments": [
+        {
+          "start_sample": 441000,
+          "end_sample": 1323000,
+          "start_sec": 10.0,
+          "end_sec": 30.0,
+          "duration_sec": 20.0,
+          "n_windows": 3
+        },
+        {
+          "start_sample": 1764000,
+          "end_sample": 5953500,
+          "start_sec": 40.0,
+          "end_sec": 135.0,
+          "duration_sec": 95.0,
+          "n_windows": 18
+        }
+      ],
+      "output_dir": "clean_morin_khuur_v2",
+      "t_total": 206.9
+    },
+    {
+      "file": "0CddJhNnnE4.wav",
+      "size_mb": 24.68,
+      "status": "clean",
+      "sr": 44100,
+      "duration": 293.42,
+      "lufs": -19.1,
+      "t_bsr": 246.3,
+      "t_htd": 21.4,
+      "t_analysis": 84.3,
+      "n_windows": 57,
+      "window_verdicts": {
+        "vocals_present": 6,
+        "no_pitch": 3,
+        "clean": 46,
+        "drums_present": 2
+      },
+      "n_segments": 4,
+      "clean_dur_sec": 250.0,
+      "segments": [
+        {
+          "start_sample": 661500,
+          "end_sample": 3307500,
+          "start_sec": 15.0,
+          "end_sec": 75.0,
+          "duration_sec": 60.0,
+          "n_windows": 11
+        },
+        {
+          "start_sample": 3528000,
+          "end_sample": 5071500,
+          "start_sec": 80.0,
+          "end_sec": 115.0,
+          "duration_sec": 35.0,
+          "n_windows": 6
+        },
+        {
+          "start_sample": 5292000,
+          "end_sample": 6835500,
+          "start_sec": 120.0,
+          "end_sec": 155.0,
+          "duration_sec": 35.0,
+          "n_windows": 6
+        },
+        {
+          "start_sample": 7276500,
+          "end_sample": 12568500,
+          "start_sec": 165.0,
+          "end_sec": 285.0,
+          "duration_sec": 120.0,
+          "n_windows": 23
+        }
+      ],
+      "output_dir": "clean_morin_khuur_v2",
+      "t_total": 354.7
+    },
+    {
+      "file": "0es3ZaxeAS4.wav",
+      "size_mb": 8.71,
+      "status": "clean",
+      "sr": 44100,
+      "duration": 103.61,
+      "lufs": -21.79,
+      "t_bsr": 81.9,
+      "t_htd": 7.4,
+      "t_analysis": 17.7,
+      "n_windows": 19,
+      "window_verdicts": {
+        "vocals_present": 9,
+        "clean": 10
+      },
+      "n_segments": 2,
+      "clean_dur_sec": 60.0,
+      "segments": [
+        {
+          "start_sample": 1102500,
+          "end_sample": 2646000,
+          "start_sec": 25.0,
+          "end_sec": 60.0,
+          "duration_sec": 35.0,
+          "n_windows": 6
+        },
+        {
+          "start_sample": 3307500,
+          "end_sample": 4410000,
+          "start_sec": 75.0,
+          "end_sec": 100.0,
+          "duration_sec": 25.0,
+          "n_windows": 4
+        }
+      ],
+      "output_dir": "clean_morin_khuur_v2",
+      "t_total": 109.2
+    },
+    {
+      "file": "0FPSFzlWlAw.wav",
+      "size_mb": 19.33,
+      "status": "clean",
+      "sr": 44100,
+      "duration": 229.77,
+      "lufs": -19.78,
+      "t_bsr": 192.9,
+      "t_htd": 16.8,
+      "t_analysis": 51.7,
+      "n_windows": 44,
+      "window_verdicts": {
+        "clean": 23,
+        "vocals_present": 7,
+        "no_pitch": 7,
+        "bass_present": 2,
+        "drums_present": 5
+      },
+      "n_segments": 4,
+      "clean_dur_sec": 115.0,
+      "segments": [
+        {
+          "start_sample": 0,
+          "end_sample": 1323000,
+          "start_sec": 0.0,
+          "end_sec": 30.0,
+          "duration_sec": 30.0,
+          "n_windows": 5
+        },
+        {
+          "start_sample": 1764000,
+          "end_sample": 3087000,
+          "start_sec": 40.0,
+          "end_sec": 70.0,
+          "duration_sec": 30.0,
+          "n_windows": 5
+        },
+        {
+          "start_sample": 4189500,
+          "end_sample": 5292000,
+          "start_sec": 95.0,
+          "end_sec": 120.0,
+          "duration_sec": 25.0,
+          "n_windows": 4
+        },
+        {
+          "start_sample": 5733000,
+          "end_sample": 7056000,
+          "start_sec": 130.0,
+          "end_sec": 160.0,
+          "duration_sec": 30.0,
+          "n_windows": 5
+        }
+      ],
+      "output_dir": "clean_morin_khuur_v2",
+      "t_total": 262.6
+    },
+    {
+      "file": "0hRKQiL4hU8.wav",
+      "size_mb": 26.61,
+      "status": "clean",
+      "sr": 44100,
+      "duration": 316.41,
+      "lufs": -13.14,
+      "t_bsr": 265.5,
+      "t_htd": 23.2,
+      "t_analysis": 28.7,
+      "n_windows": 62,
+      "window_verdicts": {
+        "vocals_drums_present": 5,
+        "clean": 16,
+        "drums_present": 41
+      },
+      "n_segments": 1,
+      "clean_dur_sec": 85.0,
+      "segments": [
+        {
+          "start_sample": 220500,
+          "end_sample": 3969000,
+          "start_sec": 5.0,
+          "end_sec": 90.0,
+          "duration_sec": 85.0,
+          "n_windows": 16
+        }
+      ],
+      "output_dir": "clean_morin_khuur_v2",
+      "t_total": 318.7
+    },
+    {
+      "file": "0KXuUBpItpw.wav",
+      "size_mb": 9.93,
+      "status": "fragments_only",
+      "sr": 44100,
+      "duration": 118.1,
+      "lufs": -18.05,
+      "t_bsr": 98.4,
+      "t_htd": 8.8,
+      "t_analysis": 1.8,
+      "n_windows": 22,
+      "window_verdicts": {
+        "drums_bass_present": 1,
+        "bass_present": 18,
+        "clean": 1,
+        "vocals_bass_present": 2
+      },
+      "n_segments": 0,
+      "clean_dur_sec": 0,
+      "segments": [],
+      "t_total": 109.3
+    },
+    {
+      "file": "0N83UYw6Zqc.wav",
+      "size_mb": 8.71,
+      "status": "clean",
+      "sr": 44100,
+      "duration": 103.5,
+      "lufs": -20.61,
+      "t_bsr": 87.9,
+      "t_htd": 7.6,
+      "t_analysis": 28.3,
+      "n_windows": 19,
+      "window_verdicts": {
+        "clean": 14,
+        "vocals_present": 3,
+        "no_pitch": 2
+      },
+      "n_segments": 2,
+      "clean_dur_sec": 70.0,
+      "segments": [
+        {
+          "start_sample": 1102500,
+          "end_sample": 3307500,
+          "start_sec": 25.0,
+          "end_sec": 75.0,
+          "duration_sec": 50.0,
+          "n_windows": 9
+        },
+        {
+          "start_sample": 3528000,
+          "end_sample": 4410000,
+          "start_sec": 80.0,
+          "end_sec": 100.0,
+          "duration_sec": 20.0,
+          "n_windows": 3
+        }
+      ],
+      "output_dir": "clean_morin_khuur_v2",
+      "t_total": 127.6
+    },
+    {
+      "file": "0pvP6jpz5f0.wav",
+      "size_mb": 17.19,
+      "status": "vocals_drums_bass_present",
+      "sr": 44100,
+      "duration": 204.35,
+      "lufs": -11.23,
+      "t_bsr": 173.1,
+      "t_htd": 14.7,
+      "t_analysis": 0.1,
+      "n_windows": 39,
+      "window_verdicts": {
+        "vocals_drums_bass_present": 24,
+        "drums_present": 1,
+        "vocals_drums_present": 13,
+        "drums_bass_present": 1
+      },
+      "n_segments": 0,
+      "clean_dur_sec": 0,
+      "segments": [],
+      "t_total": 188.3
+    },
+    {
+      "file": "0RtZm6U5XWw.wav",
+      "size_mb": 16.45,
+      "status": "vocals_drums_bass_present",
+      "sr": 44100,
+      "duration": 195.61,
+      "lufs": -11.52,
+      "t_bsr": 171.1,
+      "t_htd": 14.4,
+      "t_analysis": 0.1,
+      "n_windows": 38,
+      "window_verdicts": {
+        "vocals_drums_present": 11,
+        "vocals_present": 1,
+        "drums_present": 5,
+        "vocals_drums_bass_present": 15,
+        "drums_bass_present": 6
+      },
+      "n_segments": 0,
+      "clean_dur_sec": 0,
+      "segments": [],
+      "t_total": 186.0
+    },
+    {
+      "file": "0shm2jOAn1I.wav",
+      "size_mb": 28.94,
+      "status": "fragments_only",
+      "sr": 44100,
+      "duration": 344.0,
+      "lufs": -16.69,
+      "t_bsr": 300.6,
+      "t_htd": 25.0,
+      "t_analysis": 3.7,
+      "n_windows": 67,
+      "window_verdicts": {
+        "clean": 2,
+        "drums_present": 5,
+        "drums_bass_present": 2,
+        "vocals_drums_bass_present": 52,
+        "vocals_drums_present": 4,
+        "vocals_present": 2
+      },
+      "n_segments": 0,
+      "clean_dur_sec": 0,
+      "segments": [],
+      "t_total": 331.7
+    },
+    {
+      "file": "0yqjg8In58g.wav",
+      "size_mb": 22.8,
+      "status": "clean",
+      "sr": 44100,
+      "duration": 271.12,
+      "lufs": -25.39,
+      "t_bsr": 231.8,
+      "t_htd": 19.8,
+      "t_analysis": 11.1,
+      "n_windows": 53,
+      "window_verdicts": {
+        "no_pitch": 1,
+        "clean": 5,
+        "vocals_present": 10,
+        "vocals_drums_bass_present": 11,
+        "drums_bass_present": 17,
+        "vocals_bass_present": 7,
+        "vocals_drums_present": 1,
+        "drums_present": 1
+      },
+      "n_segments": 1,
+      "clean_dur_sec": 30.0,
+      "segments": [
+        {
+          "start_sample": 220500,
+          "end_sample": 1543500,
+          "start_sec": 5.0,
+          "end_sec": 35.0,
+          "duration_sec": 30.0,
+          "n_windows": 5
+        }
+      ],
+      "output_dir": "clean_morin_khuur_v2",
+      "t_total": 265.2
+    },
+    {
+      "file": "1-WQ-Xup6kI.wav",
+      "size_mb": 15.68,
+      "status": "vocals_present",
+      "sr": 44100,
+      "duration": 186.41,
+      "lufs": -13.14,
+      "t_bsr": 162.3,
+      "t_htd": 13.5,
+      "t_analysis": 0.1,
+      "n_windows": 36,
+      "window_verdicts": {
+        "vocals_present": 36
+      },
+      "n_segments": 0,
+      "clean_dur_sec": 0,
+      "segments": [],
+      "t_total": 176.3
+    },
+    {
+      "file": "18FLi39_RDo.wav",
+      "size_mb": 7.74,
+      "status": "clean",
+      "sr": 44100,
+      "duration": 92.01,
+      "lufs": -23.85,
+      "t_bsr": 82.1,
+      "t_htd": 6.8,
+      "t_analysis": 24.7,
+      "n_windows": 17,
+      "window_verdicts": {
+        "no_pitch": 5,
+        "clean": 9,
+        "vocals_present": 2,
+        "vocals_bass_present": 1
+      },
+      "n_segments": 1,
+      "clean_dur_sec": 40.0,
+      "segments": [
+        {
+          "start_sample": 220500,
+          "end_sample": 1984500,
+          "start_sec": 5.0,
+          "end_sec": 45.0,
+          "duration_sec": 40.0,
+          "n_windows": 7
+        }
+      ],
+      "output_dir": "clean_morin_khuur_v2",
+      "t_total": 117.2
+    },
+    {
+      "file": "19ogFQr5c7I.wav",
+      "size_mb": 14.43,
+      "status": "clean",
+      "sr": 44100,
+      "duration": 171.58,
+      "lufs": -14.16,
+      "t_bsr": 146.7,
+      "t_htd": 12.6,
+      "t_analysis": 55.5,
+      "n_windows": 33,
+      "window_verdicts": {
+        "no_pitch": 7,
+        "clean": 25,
+        "vocals_present": 1
+      },
+      "n_segments": 3,
+      "clean_dur_sec": 140.0,
+      "segments": [
+        {
+          "start_sample": 661500,
+          "end_sample": 2425500,
+          "start_sec": 15.0,
+          "end_sec": 55.0,
+          "duration_sec": 40.0,
+          "n_windows": 7
+        },
+        {
+          "start_sample": 2646000,
+          "end_sample": 4189500,
+          "start_sec": 60.0,
+          "end_sec": 95.0,
+          "duration_sec": 35.0,
+          "n_windows": 6
+        },
+        {
+          "start_sample": 4410000,
+          "end_sample": 7276500,
+          "start_sec": 100.0,
+          "end_sec": 165.0,
+          "duration_sec": 65.0,
+          "n_windows": 12
+        }
+      ],
+      "output_dir": "clean_morin_khuur_v2",
+      "t_total": 215.6
+    },
+    {
+      "file": "1aefXDKiuw4.wav",
+      "size_mb": 20.88,
+      "status": "clean",
+      "sr": 44100,
+      "duration": 248.22,
+      "lufs": -24.51,
+      "t_bsr": 211.2,
+      "t_htd": 18.0,
+      "t_analysis": 80.7,
+      "n_windows": 48,
+      "window_verdicts": {
+        "clean": 41,
+        "no_pitch": 7
+      },
+      "n_segments": 3,
+      "clean_dur_sec": 210.0,
+      "segments": [
+        {
+          "start_sample": 0,
+          "end_sample": 6615000,
+          "start_sec": 0.0,
+          "end_sec": 150.0,
+          "duration_sec": 150.0,
+          "n_windows": 29
+        },
+        {
+          "start_sample": 7056000,
+          "end_sample": 8820000,
+          "start_sec": 160.0,
+          "end_sec": 200.0,
+          "duration_sec": 40.0,
+          "n_windows": 7
+        },
+        {
+          "start_sample": 9040500,
+          "end_sample": 9922500,
+          "start_sec": 205.0,
+          "end_sec": 225.0,
+          "duration_sec": 20.0,
+          "n_windows": 3
+        }
+      ],
+      "output_dir": "clean_morin_khuur_v2",
+      "t_total": 312.4
+    },
+    {
+      "file": "1cG27VzaYmg.wav",
+      "size_mb": 21.62,
+      "status": "clean",
+      "sr": 44100,
+      "duration": 257.01,
+      "lufs": -14.66,
+      "t_bsr": 214.8,
+      "t_htd": 18.4,
+      "t_analysis": 21.0,
+      "n_windows": 50,
+      "window_verdicts": {
+        "drums_present": 3,
+        "clean": 10,
+        "no_pitch": 2,
+        "vocals_drums_bass_present": 12,
+        "drums_bass_present": 12,
+        "vocals_bass_present": 1,
+        "vocals_present": 7,
+        "vocals_drums_present": 2,
+        "bass_present": 1
+      },
+      "n_segments": 2,
+      "clean_dur_sec": 40.0,
+      "segments": [
+        {
+          "start_sample": 1543500,
+          "end_sample": 2425500,
+          "start_sec": 35.0,
+          "end_sec": 55.0,
+          "duration_sec": 20.0,
+          "n_windows": 3
+        },
+        {
+          "start_sample": 5292000,
+          "end_sample": 6174000,
+          "start_sec": 120.0,
+          "end_sec": 140.0,
+          "duration_sec": 20.0,
+          "n_windows": 3
+        }
+      ],
+      "output_dir": "clean_morin_khuur_v2",
+      "t_total": 255.5
+    },
+    {
+      "file": "1CzOS3pqDdo.wav",
+      "size_mb": 10.87,
+      "status": "vocals_drums_bass_present",
+      "sr": 44100,
+      "duration": 129.17,
+      "lufs": -13.36,
+      "t_bsr": 111.8,
+      "t_htd": 9.6,
+      "t_analysis": 0.0,
+      "n_windows": 24,
+      "window_verdicts": {
+        "vocals_drums_present": 3,
+        "vocals_present": 2,
+        "vocals_drums_bass_present": 19
+      },
+      "n_segments": 0,
+      "clean_dur_sec": 0,
+      "segments": [],
+      "t_total": 121.8
+    },
+    {
+      "file": "1dXxrKvmXNs.wav",
+      "size_mb": 26.33,
+      "status": "clean",
+      "sr": 44100,
+      "duration": 313.02,
+      "lufs": -20.46,
+      "t_bsr": 269.3,
+      "t_htd": 22.6,
+      "t_analysis": 49.0,
+      "n_windows": 61,
+      "window_verdicts": {
+        "vocals_present": 7,
+        "clean": 17,
+        "no_pitch": 11,
+        "bass_present": 26
+      },
+      "n_segments": 2,
+      "clean_dur_sec": 55.0,
+      "segments": [
+        {
+          "start_sample": 1984500,
+          "end_sample": 3528000,
+          "start_sec": 45.0,
+          "end_sec": 80.0,
+          "duration_sec": 35.0,
+          "n_windows": 6
+        },
+        {
+          "start_sample": 10363500,
+          "end_sample": 11245500,
+          "start_sec": 235.0,
+          "end_sec": 255.0,
+          "duration_sec": 20.0,
+          "n_windows": 3
+        }
+      ],
+      "output_dir": "clean_morin_khuur_v2",
+      "t_total": 344.9
+    },
+    {
+      "file": "1ENtazM6Mgk.wav",
+      "size_mb": 32.58,
+      "status": "clean",
+      "sr": 44100,
+      "duration": 387.27,
+      "lufs": -15.2,
+      "t_bsr": 344.7,
+      "t_htd": 30.7,
+      "t_analysis": 90.6,
+      "n_windows": 76,
+      "window_verdicts": {
+        "no_pitch": 5,
+        "clean": 30,
+        "bass_present": 9,
+        "vocals_present": 2,
+        "drums_bass_present": 7,
+        "drums_present": 23
+      },
+      "n_segments": 4,
+      "clean_dur_sec": 140.0,
+      "segments": [
+        {
+          "start_sample": 220500,
+          "end_sample": 2205000,
+          "start_sec": 5.0,
+          "end_sec": 50.0,
+          "duration_sec": 45.0,
+          "n_windows": 8
+        },
+        {
+          "start_sample": 2866500,
+          "end_sample": 3969000,
+          "start_sec": 65.0,
+          "end_sec": 90.0,
+          "duration_sec": 25.0,
+          "n_windows": 4
+        },
+        {
+          "start_sample": 5292000,
+          "end_sample": 6394500,
+          "start_sec": 120.0,
+          "end_sec": 145.0,
+          "duration_sec": 25.0,
+          "n_windows": 4
+        },
+        {
+          "start_sample": 14994000,
+          "end_sample": 16978500,
+          "start_sec": 340.0,
+          "end_sec": 385.0,
+          "duration_sec": 45.0,
+          "n_windows": 8
+        }
+      ],
+      "output_dir": "clean_morin_khuur_v2",
+      "t_total": 467.2
+    },
+    {
+      "file": "1fYLgqDPJW0.wav",
+      "size_mb": 9.21,
+      "status": "clean",
+      "sr": 44100,
+      "duration": 109.46,
+      "lufs": -26.87,
+      "t_bsr": 96.7,
+      "t_htd": 8.7,
+      "t_analysis": 34.7,
+      "n_windows": 20,
+      "window_verdicts": {
+        "clean": 11,
+        "vocals_present": 7,
+        "no_pitch": 2
+      },
+      "n_segments": 2,
+      "clean_dur_sec": 50.0,
+      "segments": [
+        {
+          "start_sample": 1543500,
+          "end_sample": 2646000,
+          "start_sec": 35.0,
+          "end_sec": 60.0,
+          "duration_sec": 25.0,
+          "n_windows": 4
+        },
+        {
+          "start_sample": 3087000,
+          "end_sample": 4189500,
+          "start_sec": 70.0,
+          "end_sec": 95.0,
+          "duration_sec": 25.0,
+          "n_windows": 4
+        }
+      ],
+      "output_dir": "clean_morin_khuur_v2",
+      "t_total": 140.6
+    },
+    {
+      "file": "1GrIwS_5QKA.wav",
+      "size_mb": 16.8,
+      "status": "clean",
+      "sr": 44100,
+      "duration": 199.68,
+      "lufs": -14.58,
+      "t_bsr": 179.6,
+      "t_htd": 15.9,
+      "t_analysis": 39.9,
+      "n_windows": 38,
+      "window_verdicts": {
+        "silent": 1,
+        "no_pitch": 4,
+        "clean": 11,
+        "vocals_present": 22
+      },
+      "n_segments": 1,
+      "clean_dur_sec": 60.0,
+      "segments": [
+        {
+          "start_sample": 441000,
+          "end_sample": 3087000,
+          "start_sec": 10.0,
+          "end_sec": 70.0,
+          "duration_sec": 60.0,
+          "n_windows": 11
+        }
+      ],
+      "output_dir": "clean_morin_khuur_v2",
+      "t_total": 235.9
+    },
+    {
+      "file": "1I3mJuZgt-c.wav",
+      "size_mb": 15.76,
+      "status": "drums_present",
+      "sr": 44100,
+      "duration": 187.34,
+      "lufs": -15.57,
+      "t_bsr": 172.6,
+      "t_htd": 15.1,
+      "t_analysis": 0.1,
+      "n_windows": 36,
+      "window_verdicts": {
+        "vocals_drums_present": 5,
+        "drums_present": 12,
+        "vocals_drums_bass_present": 9,
+        "drums_bass_present": 10
+      },
+      "n_segments": 0,
+      "clean_dur_sec": 0,
+      "segments": [],
+      "t_total": 188.3
+    },
+    {
+      "file": "1JOgGwVWmEc.wav",
+      "size_mb": 69.7,
+      "status": "clean",
+      "sr": 44100,
+      "duration": 828.69,
+      "lufs": -29.24,
+      "t_bsr": 731.9,
+      "t_htd": 61.7,
+      "t_analysis": 23.8,
+      "n_windows": 164,
+      "window_verdicts": {
+        "vocals_drums_present": 85,
+        "vocals_drums_bass_present": 3,
+        "vocals_present": 24,
+        "drums_present": 20,
+        "drums_bass_present": 6,
+        "silent": 13,
+        "clean": 12,
+        "no_pitch": 1
+      },
+      "n_segments": 3,
+      "clean_dur_sec": 65.0,
+      "segments": [
+        {
+          "start_sample": 27562500,
+          "end_sample": 28444500,
+          "start_sec": 625.0,
+          "end_sec": 645.0,
+          "duration_sec": 20.0,
+          "n_windows": 3
+        },
+        {
+          "start_sample": 30649500,
+          "end_sample": 31531500,
+          "start_sec": 695.0,
+          "end_sec": 715.0,
+          "duration_sec": 20.0,
+          "n_windows": 3
+        },
+        {
+          "start_sample": 34177500,
+          "end_sample": 35280000,
+          "start_sec": 775.0,
+          "end_sec": 800.0,
+          "duration_sec": 25.0,
+          "n_windows": 4
+        }
+      ],
+      "output_dir": "clean_morin_khuur_v2",
+      "t_total": 820.5
+    },
+    {
+      "file": "1L21VfI13sc.wav",
+      "size_mb": 5.4,
+      "status": "clean",
+      "sr": 44100,
+      "duration": 64.15,
+      "lufs": -22.51,
+      "t_bsr": 59.1,
+      "t_htd": 5.2,
+      "t_analysis": 20.2,
+      "n_windows": 11,
+      "window_verdicts": {
+        "clean": 11
+      },
+      "n_segments": 1,
+      "clean_dur_sec": 60.0,
+      "segments": [
+        {
+          "start_sample": 0,
+          "end_sample": 2646000,
+          "start_sec": 0.0,
+          "end_sec": 60.0,
+          "duration_sec": 60.0,
+          "n_windows": 11
+        }
+      ],
+      "output_dir": "clean_morin_khuur_v2",
+      "t_total": 85.1
+    },
+    {
+      "file": "1uRd5o54gw4.wav",
+      "size_mb": 33.22,
+      "status": "clean",
+      "sr": 44100,
+      "duration": 394.99,
+      "lufs": -23.1,
+      "t_bsr": 340.7,
+      "t_htd": 29.1,
+      "t_analysis": 13.2,
+      "n_windows": 77,
+      "window_verdicts": {
+        "no_pitch": 1,
+        "clean": 6,
+        "vocals_present": 6,
+        "vocals_bass_present": 56,
+        "vocals_drums_bass_present": 4,
+        "bass_present": 2,
+        "drums_bass_present": 1,
+        "vocals_drums_present": 1
+      },
+      "n_segments": 1,
+      "clean_dur_sec": 35.0,
+      "segments": [
+        {
+          "start_sample": 220500,
+          "end_sample": 1764000,
+          "start_sec": 5.0,
+          "end_sec": 40.0,
+          "duration_sec": 35.0,
+          "n_windows": 6
+        }
+      ],
+      "output_dir": "clean_morin_khuur_v2",
+      "t_total": 384.8
+    },
+    {
+      "file": "1X-eoEZM1HI.wav",
+      "size_mb": 23.14,
+      "status": "fragments_only",
+      "sr": 44100,
+      "duration": 275.11,
+      "lufs": -15.08,
+      "t_bsr": 239.7,
+      "t_htd": 20.5,
+      "t_analysis": 2.0,
+      "n_windows": 54,
+      "window_verdicts": {
+        "vocals_present": 17,
+        "vocals_drums_present": 10,
+        "vocals_drums_bass_present": 7,
+        "drums_bass_present": 10,
+        "drums_present": 9,
+        "clean": 1
+      },
+      "n_segments": 0,
+      "clean_dur_sec": 0,
+      "segments": [],
+      "t_total": 263.3
+    },
+    {
+      "file": "1ZgsOY-EZ_k.wav",
+      "size_mb": 12.62,
+      "status": "clean",
+      "sr": 44100,
+      "duration": 149.98,
+      "lufs": -19.09,
+      "t_bsr": 131.3,
+      "t_htd": 11.2,
+      "t_analysis": 11.2,
+      "n_windows": 28,
+      "window_verdicts": {
+        "vocals_present": 9,
+        "clean": 6,
+        "drums_present": 1,
+        "vocals_drums_present": 4,
+        "drums_bass_present": 3,
+        "vocals_drums_bass_present": 1,
+        "vocals_bass_present": 4
+      },
+      "n_segments": 2,
+      "clean_dur_sec": 40.0,
+      "segments": [
+        {
+          "start_sample": 882000,
+          "end_sample": 1764000,
+          "start_sec": 20.0,
+          "end_sec": 40.0,
+          "duration_sec": 20.0,
+          "n_windows": 3
+        },
+        {
+          "start_sample": 5512500,
+          "end_sample": 6394500,
+          "start_sec": 125.0,
+          "end_sec": 145.0,
+          "duration_sec": 20.0,
+          "n_windows": 3
+        }
+      ],
+      "output_dir": "clean_morin_khuur_v2",
+      "t_total": 154.8
+    },
+    {
+      "file": "25jG1GrT6dY.wav",
+      "size_mb": 7.91,
+      "status": "vocals_drums_bass_present",
+      "sr": 44100,
+      "duration": 94.01,
+      "lufs": -24.89,
+      "t_bsr": 81.4,
+      "t_htd": 7.4,
+      "t_analysis": 0.0,
+      "n_windows": 17,
+      "window_verdicts": {
+        "drums_bass_present": 5,
+        "vocals_drums_bass_present": 12
+      },
+      "n_segments": 0,
+      "clean_dur_sec": 0,
+      "segments": [],
+      "t_total": 89.3
+    },
+    {
+      "file": "27CZXKF4Uz8.wav",
+      "size_mb": 19.28,
+      "status": "clean",
+      "sr": 44100,
+      "duration": 229.17,
+      "lufs": -21.27,
+      "t_bsr": 200.6,
+      "t_htd": 17.1,
+      "t_analysis": 31.1,
+      "n_windows": 44,
+      "window_verdicts": {
+        "clean": 17,
+        "bass_present": 22,
+        "drums_bass_present": 3,
+        "vocals_bass_present": 2
+      },
+      "n_segments": 1,
+      "clean_dur_sec": 85.0,
+      "segments": [
+        {
+          "start_sample": 0,
+          "end_sample": 3748500,
+          "start_sec": 0.0,
+          "end_sec": 85.0,
+          "duration_sec": 85.0,
+          "n_windows": 16
+        }
+      ],
+      "output_dir": "clean_morin_khuur_v2",
+      "t_total": 250.3
+    },
+    {
+      "file": "28Zxw1K7nC4.wav",
+      "size_mb": 14.01,
+      "status": "drums_bass_present",
+      "sr": 44100,
+      "duration": 166.56,
+      "lufs": -20.6,
+      "t_bsr": 140.6,
+      "t_htd": 12.4,
+      "t_analysis": 0.0,
+      "n_windows": 32,
+      "window_verdicts": {
+        "drums_bass_present": 18,
+        "drums_present": 4,
+        "vocals_drums_present": 1,
+        "vocals_drums_bass_present": 9
+      },
+      "n_segments": 0,
+      "clean_dur_sec": 0,
+      "segments": [],
+      "t_total": 153.9
+    },
+    {
+      "file": "2BIsrS8FTFM.wav",
+      "size_mb": 29.49,
+      "status": "clean",
+      "sr": 44100,
+      "duration": 350.55,
+      "lufs": -24.56,
+      "t_bsr": 305.1,
+      "t_htd": 25.6,
+      "t_analysis": 105.1,
+      "n_windows": 69,
+      "window_verdicts": {
+        "clean": 57,
+        "bass_present": 1,
+        "no_pitch": 3,
+        "vocals_present": 2,
+        "drums_present": 6
+      },
+      "n_segments": 5,
+      "clean_dur_sec": 305.0,
+      "segments": [
+        {
+          "start_sample": 0,
+          "end_sample": 1543500,
+          "start_sec": 0.0,
+          "end_sec": 35.0,
+          "duration_sec": 35.0,
+          "n_windows": 6
+        },
+        {
+          "start_sample": 1543500,
+          "end_sample": 4410000,
+          "start_sec": 35.0,
+          "end_sec": 100.0,
+          "duration_sec": 65.0,
+          "n_windows": 12
+        },
+        {
+          "start_sample": 4410000,
+          "end_sample": 5512500,
+          "start_sec": 100.0,
+          "end_sec": 125.0,
+          "duration_sec": 25.0,
+          "n_windows": 4
+        },
+        {
+          "start_sample": 7276500,
+          "end_sample": 13450500,
+          "start_sec": 165.0,
+          "end_sec": 305.0,
+          "duration_sec": 140.0,
+          "n_windows": 27
+        },
+        {
+          "start_sample": 13671000,
+          "end_sample": 15435000,
+          "start_sec": 310.0,
+          "end_sec": 350.0,
+          "duration_sec": 40.0,
+          "n_windows": 7
+        }
+      ],
+      "output_dir": "clean_morin_khuur_v2",
+      "t_total": 438.9
+    },
+    {
+      "file": "2jc-1LKearc.wav",
+      "size_mb": 21.85,
+      "status": "clean",
+      "sr": 44100,
+      "duration": 259.73,
+      "lufs": -33.92,
+      "t_bsr": 218.1,
+      "t_htd": 19.2,
+      "t_analysis": 57.7,
+      "n_windows": 50,
+      "window_verdicts": {
+        "vocals_present": 18,
+        "clean": 19,
+        "no_pitch": 13
+      },
+      "n_segments": 3,
+      "clean_dur_sec": 85.0,
+      "segments": [
+        {
+          "start_sample": 1764000,
+          "end_sample": 2646000,
+          "start_sec": 40.0,
+          "end_sec": 60.0,
+          "duration_sec": 20.0,
+          "n_windows": 3
+        },
+        {
+          "start_sample": 3528000,
+          "end_sample": 4851000,
+          "start_sec": 80.0,
+          "end_sec": 110.0,
+          "duration_sec": 30.0,
+          "n_windows": 5
+        },
+        {
+          "start_sample": 8599500,
+          "end_sample": 10143000,
+          "start_sec": 195.0,
+          "end_sec": 230.0,
+          "duration_sec": 35.0,
+          "n_windows": 6
+        }
+      ],
+      "output_dir": "clean_morin_khuur_v2",
+      "t_total": 296.6
+    },
+    {
+      "file": "2KzVr7490CI.wav",
+      "size_mb": 5.62,
+      "status": "clean",
+      "sr": 44100,
+      "duration": 66.8,
+      "lufs": -19.0,
+      "t_bsr": 57.3,
+      "t_htd": 5.1,
+      "t_analysis": 14.5,
+      "n_windows": 12,
+      "window_verdicts": {
+        "clean": 8,
+        "vocals_present": 4
+      },
+      "n_segments": 2,
+      "clean_dur_sec": 50.0,
+      "segments": [
+        {
+          "start_sample": 0,
+          "end_sample": 882000,
+          "start_sec": 0.0,
+          "end_sec": 20.0,
+          "duration_sec": 20.0,
+          "n_windows": 3
+        },
+        {
+          "start_sample": 1543500,
+          "end_sample": 2866500,
+          "start_sec": 35.0,
+          "end_sec": 65.0,
+          "duration_sec": 30.0,
+          "n_windows": 5
+        }
+      ],
+      "output_dir": "clean_morin_khuur_v2",
+      "t_total": 77.6
+    },
+    {
+      "file": "2l3LzJ7nOTs.wav",
+      "size_mb": 14.07,
+      "status": "clean",
+      "sr": 44100,
+      "duration": 167.25,
+      "lufs": -27.6,
+      "t_bsr": 141.3,
+      "t_htd": 12.5,
+      "t_analysis": 24.1,
+      "n_windows": 32,
+      "window_verdicts": {
+        "drums_present": 19,
+        "no_pitch": 3,
+        "clean": 10
+      },
+      "n_segments": 2,
+      "clean_dur_sec": 50.0,
+      "segments": [
+        {
+          "start_sample": 1323000,
+          "end_sample": 2646000,
+          "start_sec": 30.0,
+          "end_sec": 60.0,
+          "duration_sec": 30.0,
+          "n_windows": 5
+        },
+        {
+          "start_sample": 5292000,
+          "end_sample": 6174000,
+          "start_sec": 120.0,
+          "end_sec": 140.0,
+          "duration_sec": 20.0,
+          "n_windows": 3
+        }
+      ],
+      "output_dir": "clean_morin_khuur_v2",
+      "t_total": 178.8
+    },
+    {
+      "file": "2mFEu93WWrM.wav",
+      "size_mb": 21.28,
+      "status": "vocals_present",
+      "sr": 44100,
+      "duration": 253.0,
+      "lufs": -21.76,
+      "t_bsr": 217.1,
+      "t_htd": 18.8,
+      "t_analysis": 4.1,
+      "n_windows": 49,
+      "window_verdicts": {
+        "drums_present": 1,
+        "no_pitch": 2,
+        "vocals_present": 40,
+        "vocals_drums_present": 6
+      },
+      "n_segments": 0,
+      "clean_dur_sec": 0,
+      "segments": [],
+      "t_total": 241.3
+    },
+    {
+      "file": "2OAx8MWBd8g.wav",
+      "size_mb": 29.43,
+      "status": "clean",
+      "sr": 44100,
+      "duration": 349.89,
+      "lufs": -20.27,
+      "t_bsr": 303.5,
+      "t_htd": 25.7,
+      "t_analysis": 96.2,
+      "n_windows": 68,
+      "window_verdicts": {
+        "vocals_drums_present": 2,
+        "drums_present": 2,
+        "vocals_present": 4,
+        "no_pitch": 31,
+        "clean": 25,
+        "bass_present": 3,
+        "vocals_bass_present": 1
+      },
+      "n_segments": 3,
+      "clean_dur_sec": 95.0,
+      "segments": [
+        {
+          "start_sample": 1323000,
+          "end_sample": 3307500,
+          "start_sec": 30.0,
+          "end_sec": 75.0,
+          "duration_sec": 45.0,
+          "n_windows": 8
+        },
+        {
+          "start_sample": 9261000,
+          "end_sample": 10143000,
+          "start_sec": 210.0,
+          "end_sec": 230.0,
+          "duration_sec": 20.0,
+          "n_windows": 3
+        },
+        {
+          "start_sample": 11686500,
+          "end_sample": 13009500,
+          "start_sec": 265.0,
+          "end_sec": 295.0,
+          "duration_sec": 30.0,
+          "n_windows": 5
+        }
+      ],
+      "output_dir": "clean_morin_khuur_v2",
+      "t_total": 429.1
+    },
+    {
+      "file": "2Rioqdx_q5M.wav",
+      "size_mb": 6.7,
+      "status": "fragments_only",
+      "sr": 44100,
+      "duration": 79.62,
+      "lufs": -13.85,
+      "t_bsr": 62.4,
+      "t_htd": 5.8,
+      "t_analysis": 8.7,
+      "n_windows": 14,
+      "window_verdicts": {
+        "no_pitch": 3,
+        "vocals_present": 9,
+        "clean": 2
+      },
+      "n_segments": 0,
+      "clean_dur_sec": 0,
+      "segments": [],
+      "t_total": 77.1
+    },
+    {
+      "file": "2rt7fcAzex8.wav",
+      "size_mb": 4.93,
+      "status": "clean",
+      "sr": 44100,
+      "duration": 58.65,
+      "lufs": -12.89,
+      "t_bsr": 55.8,
+      "t_htd": 4.7,
+      "t_analysis": 17.5,
+      "n_windows": 10,
+      "window_verdicts": {
+        "clean": 10
+      },
+      "n_segments": 1,
+      "clean_dur_sec": 55.0,
+      "segments": [
+        {
+          "start_sample": 0,
+          "end_sample": 2425500,
+          "start_sec": 0.0,
+          "end_sec": 55.0,
+          "duration_sec": 55.0,
+          "n_windows": 10
+        }
+      ],
+      "output_dir": "clean_morin_khuur_v2",
+      "t_total": 80.0
+    },
+    {
+      "file": "2ZxAVUsuE4Y.wav",
+      "size_mb": 7.9,
+      "status": "drums_present",
+      "sr": 44100,
+      "duration": 93.9,
+      "lufs": -19.03,
+      "t_bsr": 79.2,
+      "t_htd": 7.1,
+      "t_analysis": 0.0,
+      "n_windows": 17,
+      "window_verdicts": {
+        "drums_present": 15,
+        "bass_present": 2
+      },
+      "n_segments": 0,
+      "clean_dur_sec": 0,
+      "segments": [],
+      "t_total": 86.6
+    },
+    {
+      "file": "32wEcDyVeY4.wav",
+      "size_mb": 5.75,
+      "status": "clean",
+      "sr": 44100,
+      "duration": 68.41,
+      "lufs": -14.07,
+      "t_bsr": 62.3,
+      "t_htd": 5.2,
+      "t_analysis": 21.8,
+      "n_windows": 12,
+      "window_verdicts": {
+        "no_pitch": 9,
+        "clean": 3
+      },
+      "n_segments": 1,
+      "clean_dur_sec": 20.0,
+      "segments": [
+        {
+          "start_sample": 1102500,
+          "end_sample": 1984500,
+          "start_sec": 25.0,
+          "end_sec": 45.0,
+          "duration_sec": 20.0,
+          "n_windows": 3
+        }
+      ],
+      "output_dir": "clean_morin_khuur_v2",
+      "t_total": 93.0
+    },
+    {
+      "file": "3dL9SUgD3tY.wav",
+      "size_mb": 8.77,
+      "status": "drums_present",
+      "sr": 44100,
+      "duration": 104.27,
+      "lufs": -21.62,
+      "t_bsr": 91.2,
+      "t_htd": 7.5,
+      "t_analysis": 0.0,
+      "n_windows": 19,
+      "window_verdicts": {
+        "vocals_drums_present": 1,
+        "drums_present": 18
+      },
+      "n_segments": 0,
+      "clean_dur_sec": 0,
+      "segments": [],
+      "t_total": 99.1
+    },
+    {
+      "file": "3fUvpuYM0ms.wav",
+      "size_mb": 8.0,
+      "status": "clean",
+      "sr": 44100,
+      "duration": 95.05,
+      "lufs": -20.58,
+      "t_bsr": 80.1,
+      "t_htd": 7.2,
+      "t_analysis": 35.8,
+      "n_windows": 18,
+      "window_verdicts": {
+        "clean": 18
+      },
+      "n_segments": 1,
+      "clean_dur_sec": 95.0,
+      "segments": [
+        {
+          "start_sample": 0,
+          "end_sample": 4189500,
+          "start_sec": 0.0,
+          "end_sec": 95.0,
+          "duration_sec": 95.0,
+          "n_windows": 18
+        }
+      ],
+      "output_dir": "clean_morin_khuur_v2",
+      "t_total": 126.8
+    },
+    {
+      "file": "3gHSdj_ddnY.wav",
+      "size_mb": 13.31,
+      "status": "bass_present",
+      "sr": 44100,
+      "duration": 158.28,
+      "lufs": -16.81,
+      "t_bsr": 130.6,
+      "t_htd": 11.7,
+      "t_analysis": 0.0,
+      "n_windows": 30,
+      "window_verdicts": {
+        "bass_present": 28,
+        "vocals_bass_present": 2
+      },
+      "n_segments": 0,
+      "clean_dur_sec": 0,
+      "segments": [],
+      "t_total": 142.8
+    },
+    {
+      "file": "3lNkCt1CDc0.wav",
+      "size_mb": 8.38,
+      "status": "drums_present",
+      "sr": 44100,
+      "duration": 99.68,
+      "lufs": -14.85,
+      "t_bsr": 87.5,
+      "t_htd": 7.6,
+      "t_analysis": 0.0,
+      "n_windows": 18,
+      "window_verdicts": {
+        "drums_present": 18
+      },
+      "n_segments": 0,
+      "clean_dur_sec": 0,
+      "segments": [],
+      "t_total": 96.1
+    },
+    {
+      "file": "3OFYHLNpLzI.wav",
+      "size_mb": 15.27,
+      "status": "clean",
+      "sr": 44100,
+      "duration": 181.5,
+      "lufs": -29.77,
+      "t_bsr": 154.7,
+      "t_htd": 13.4,
+      "t_analysis": 59.0,
+      "n_windows": 35,
+      "window_verdicts": {
+        "no_pitch": 24,
+        "clean": 10,
+        "silent": 1
+      },
+      "n_segments": 1,
+      "clean_dur_sec": 45.0,
+      "segments": [
+        {
+          "start_sample": 2425500,
+          "end_sample": 4410000,
+          "start_sec": 55.0,
+          "end_sec": 100.0,
+          "duration_sec": 45.0,
+          "n_windows": 8
+        }
+      ],
+      "output_dir": "clean_morin_khuur_v2",
+      "t_total": 231.3
+    },
+    {
+      "file": "3wJlqYdTcpU.wav",
+      "size_mb": 18.93,
+      "status": "clean",
+      "sr": 44100,
+      "duration": 225.11,
+      "lufs": -14.39,
+      "t_bsr": 187.8,
+      "t_htd": 16.2,
+      "t_analysis": 76.7,
+      "n_windows": 44,
+      "window_verdicts": {
+        "clean": 44
+      },
+      "n_segments": 1,
+      "clean_dur_sec": 225.0,
+      "segments": [
+        {
+          "start_sample": 0,
+          "end_sample": 9922500,
+          "start_sec": 0.0,
+          "end_sec": 225.0,
+          "duration_sec": 225.0,
+          "n_windows": 44
+        }
+      ],
+      "output_dir": "clean_morin_khuur_v2",
+      "t_total": 286.4
+    },
+    {
+      "file": "4308_ph1NKI.wav",
+      "size_mb": 14.72,
+      "status": "fragments_only",
+      "sr": 44100,
+      "duration": 174.96,
+      "lufs": -18.52,
+      "t_bsr": 139.6,
+      "t_htd": 12.3,
+      "t_analysis": 2.0,
+      "n_windows": 33,
+      "window_verdicts": {
+        "vocals_present": 11,
+        "vocals_bass_present": 5,
+        "bass_present": 2,
+        "clean": 1,
+        "drums_present": 2,
+        "vocals_drums_present": 9,
+        "vocals_drums_bass_present": 2,
+        "drums_bass_present": 1
+      },
+      "n_segments": 0,
+      "clean_dur_sec": 0,
+      "segments": [],
+      "t_total": 154.7
+    },
+    {
+      "file": "47r2zGQhy4U.wav",
+      "size_mb": 20.68,
+      "status": "clean",
+      "sr": 44100,
+      "duration": 245.8,
+      "lufs": -22.03,
+      "t_bsr": 205.9,
+      "t_htd": 17.9,
+      "t_analysis": 70.8,
+      "n_windows": 48,
+      "window_verdicts": {
+        "clean": 41,
+        "drums_bass_present": 2,
+        "vocals_bass_present": 2,
+        "vocals_present": 2,
+        "bass_present": 1
+      },
+      "n_segments": 1,
+      "clean_dur_sec": 200.0,
+      "segments": [
+        {
+          "start_sample": 1543500,
+          "end_sample": 10363500,
+          "start_sec": 35.0,
+          "end_sec": 235.0,
+          "duration_sec": 200.0,
+          "n_windows": 39
+        }
+      ],
+      "output_dir": "clean_morin_khuur_v2",
+      "t_total": 307.5
+    },
+    {
+      "file": "4CAMPdUy1Io.wav",
+      "size_mb": 8.72,
+      "status": "vocals_present",
+      "sr": 44100,
+      "duration": 103.64,
+      "lufs": -23.82,
+      "t_bsr": 80.6,
+      "t_htd": 7.4,
+      "t_analysis": 0.0,
+      "n_windows": 19,
+      "window_verdicts": {
+        "vocals_present": 19
+      },
+      "n_segments": 0,
+      "clean_dur_sec": 0,
+      "segments": [],
+      "t_total": 90.7
+    },
+    {
+      "file": "4Cdf2E0LFeM.wav",
+      "size_mb": 3.74,
+      "status": "fragments_only",
+      "sr": 44100,
+      "duration": 44.44,
+      "lufs": -18.0,
+      "t_bsr": 39.3,
+      "t_htd": 3.4,
+      "t_analysis": 3.7,
+      "n_windows": 7,
+      "window_verdicts": {
+        "clean": 1,
+        "no_pitch": 1,
+        "vocals_present": 5
+      },
+      "n_segments": 0,
+      "clean_dur_sec": 0,
+      "segments": [],
+      "t_total": 47.7
+    },
+    {
+      "file": "4FVfqqZut7g.wav",
+      "size_mb": 15.24,
+      "status": "no_pitch",
+      "sr": 44100,
+      "duration": 181.23,
+      "lufs": -19.64,
+      "t_bsr": 152.5,
+      "t_htd": 13.4,
+      "t_analysis": 37.7,
+      "n_windows": 35,
+      "window_verdicts": {
+        "no_pitch": 20,
+        "drums_present": 8,
+        "bass_present": 2,
+        "drums_bass_present": 5
+      },
+      "n_segments": 0,
+      "clean_dur_sec": 0,
+      "segments": [],
+      "t_total": 204.3
+    },
+    {
+      "file": "4Hbp__4awXw.wav",
+      "size_mb": 16.46,
+      "status": "clean",
+      "sr": 44100,
+      "duration": 195.69,
+      "lufs": -17.92,
+      "t_bsr": 162.7,
+      "t_htd": 14.1,
+      "t_analysis": 62.4,
+      "n_windows": 38,
+      "window_verdicts": {
+        "clean": 15,
+        "no_pitch": 20,
+        "drums_present": 2,
+        "silent": 1
+      },
+      "n_segments": 3,
+      "clean_dur_sec": 70.0,
+      "segments": [
+        {
+          "start_sample": 0,
+          "end_sample": 882000,
+          "start_sec": 0.0,
+          "end_sec": 20.0,
+          "duration_sec": 20.0,
+          "n_windows": 3
+        },
+        {
+          "start_sample": 1764000,
+          "end_sample": 2866500,
+          "start_sec": 40.0,
+          "end_sec": 65.0,
+          "duration_sec": 25.0,
+          "n_windows": 4
+        },
+        {
+          "start_sample": 6615000,
+          "end_sample": 7717500,
+          "start_sec": 150.0,
+          "end_sec": 175.0,
+          "duration_sec": 25.0,
+          "n_windows": 4
+        }
+      ],
+      "output_dir": "clean_morin_khuur_v2",
+      "t_total": 250.8
+    },
+    {
+      "file": "4KKX8qwIHco.wav",
+      "size_mb": 13.99,
+      "status": "fragments_only",
+      "sr": 44100,
+      "duration": 166.3,
+      "lufs": -14.38,
+      "t_bsr": 133.1,
+      "t_htd": 11.9,
+      "t_analysis": 3.7,
+      "n_windows": 32,
+      "window_verdicts": {
+        "no_pitch": 1,
+        "clean": 1,
+        "vocals_present": 7,
+        "drums_bass_present": 1,
+        "drums_present": 17,
+        "vocals_drums_present": 5
+      },
+      "n_segments": 0,
+      "clean_dur_sec": 0,
+      "segments": [],
+      "t_total": 150.1
+    },
+    {
+      "file": "4pABysTL8f0.wav",
+      "size_mb": 75.55,
+      "status": "clean",
+      "sr": 44100,
+      "duration": 898.21,
+      "lufs": -28.24,
+      "t_bsr": 750.9,
+      "t_htd": 65.6,
+      "t_analysis": 260.2,
+      "n_windows": 178,
+      "window_verdicts": {
+        "clean": 125,
+        "vocals_present": 8,
+        "no_pitch": 34,
+        "silent": 5,
+        "vocals_drums_present": 4,
+        "drums_present": 2
+      },
+      "n_segments": 8,
+      "clean_dur_sec": 600.0,
+      "segments": [
+        {
+          "start_sample": 0,
+          "end_sample": 10804500,
+          "start_sec": 0.0,
+          "end_sec": 245.0,
+          "duration_sec": 245.0,
+          "n_windows": 48
+        },
+        {
+          "start_sample": 11025000,
+          "end_sample": 13009500,
+          "start_sec": 250.0,
+          "end_sec": 295.0,
+          "duration_sec": 45.0,
+          "n_windows": 8
+        },
+        {
+          "start_sample": 14112000,
+          "end_sample": 16317000,
+          "start_sec": 320.0,
+          "end_sec": 370.0,
+          "duration_sec": 50.0,
+          "n_windows": 9
+        },
+        {
+          "start_sample": 17419500,
+          "end_sample": 20947500,
+          "start_sec": 395.0,
+          "end_sec": 475.0,
+          "duration_sec": 80.0,
+          "n_windows": 15
+        },
+        {
+          "start_sample": 23814000,
+          "end_sample": 26019000,
+          "start_sec": 540.0,
+          "end_sec": 590.0,
+          "duration_sec": 50.0,
+          "n_windows": 9
+        },
+        {
+          "start_sample": 29988000,
+          "end_sample": 32413500,
+          "start_sec": 680.0,
+          "end_sec": 735.0,
+          "duration_sec": 55.0,
+          "n_windows": 10
+        },
+        {
+          "start_sample": 32413500,
+          "end_sample": 34398000,
+          "start_sec": 735.0,
+          "end_sec": 780.0,
+          "duration_sec": 45.0,
+          "n_windows": 8
+        },
+        {
+          "start_sample": 35721000,
+          "end_sample": 37044000,
+          "start_sec": 810.0,
+          "end_sec": 840.0,
+          "duration_sec": 30.0,
+          "n_windows": 5
+        }
+      ],
+      "output_dir": "clean_morin_khuur_v2",
+      "t_total": 1082.8
+    },
+    {
+      "file": "4XLWvJVE4pA.wav",
+      "size_mb": 16.73,
+      "status": "clean",
+      "sr": 44100,
+      "duration": 198.93,
+      "lufs": -15.71,
+      "t_bsr": 155.5,
+      "t_htd": 14.2,
+      "t_analysis": 13.9,
+      "n_windows": 38,
+      "window_verdicts": {
+        "silent": 1,
+        "clean": 6,
+        "no_pitch": 2,
+        "drums_bass_present": 18,
+        "vocals_drums_bass_present": 2,
+        "vocals_present": 8,
+        "bass_present": 1
+      },
+      "n_segments": 1,
+      "clean_dur_sec": 35.0,
+      "segments": [
+        {
+          "start_sample": 220500,
+          "end_sample": 1764000,
+          "start_sec": 5.0,
+          "end_sec": 40.0,
+          "duration_sec": 35.0,
+          "n_windows": 6
+        }
+      ],
+      "output_dir": "clean_morin_khuur_v2",
+      "t_total": 184.1
+    },
+    {
+      "file": "4Zn1KsJ1zR8.wav",
+      "size_mb": 11.68,
+      "status": "vocals_drums_bass_present",
+      "sr": 44100,
+      "duration": 138.88,
+      "lufs": -12.9,
+      "t_bsr": 116.2,
+      "t_htd": 9.9,
+      "t_analysis": 0.0,
+      "n_windows": 26,
+      "window_verdicts": {
+        "drums_present": 2,
+        "drums_bass_present": 3,
+        "vocals_drums_bass_present": 21
+      },
+      "n_segments": 0,
+      "clean_dur_sec": 0,
+      "segments": [],
+      "t_total": 126.5
+    },
+    {
+      "file": "55TLRnssKt0.wav",
+      "size_mb": 40.63,
+      "status": "fragments_only",
+      "sr": 44100,
+      "duration": 482.98,
+      "lufs": -22.44,
+      "t_bsr": 402.3,
+      "t_htd": 34.5,
+      "t_analysis": 18.0,
+      "n_windows": 95,
+      "window_verdicts": {
+        "drums_bass_present": 1,
+        "clean": 2,
+        "no_pitch": 8,
+        "vocals_present": 61,
+        "vocals_bass_present": 9,
+        "bass_present": 1,
+        "vocals_drums_present": 13
+      },
+      "n_segments": 0,
+      "clean_dur_sec": 0,
+      "segments": [],
+      "t_total": 457.7
+    },
+    {
+      "file": "5GqvHNcpv1w.wav",
+      "size_mb": 24.96,
+      "status": "vocals_bass_present",
+      "sr": 44100,
+      "duration": 296.75,
+      "lufs": -16.13,
+      "t_bsr": 250.2,
+      "t_htd": 21.0,
+      "t_analysis": 0.1,
+      "n_windows": 58,
+      "window_verdicts": {
+        "vocals_bass_present": 35,
+        "vocals_present": 18,
+        "vocals_drums_present": 3,
+        "vocals_drums_bass_present": 2
+      },
+      "n_segments": 0,
+      "clean_dur_sec": 0,
+      "segments": [],
+      "t_total": 272.0
+    },
+    {
+      "file": "5JqJJ3H_I4o.wav",
+      "size_mb": 40.63,
+      "status": "clean",
+      "sr": 44100,
+      "duration": 482.99,
+      "lufs": -18.48,
+      "t_bsr": 404.6,
+      "t_htd": 34.5,
+      "t_analysis": 112.2,
+      "n_windows": 95,
+      "window_verdicts": {
+        "vocals_present": 14,
+        "clean": 32,
+        "bass_present": 12,
+        "vocals_bass_present": 2,
+        "no_pitch": 35
+      },
+      "n_segments": 5,
+      "clean_dur_sec": 160.0,
+      "segments": [
+        {
+          "start_sample": 661500,
+          "end_sample": 1984500,
+          "start_sec": 15.0,
+          "end_sec": 45.0,
+          "duration_sec": 30.0,
+          "n_windows": 5
+        },
+        {
+          "start_sample": 3528000,
+          "end_sample": 4410000,
+          "start_sec": 80.0,
+          "end_sec": 100.0,
+          "duration_sec": 20.0,
+          "n_windows": 3
+        },
+        {
+          "start_sample": 10804500,
+          "end_sample": 11907000,
+          "start_sec": 245.0,
+          "end_sec": 270.0,
+          "duration_sec": 25.0,
+          "n_windows": 4
+        },
+        {
+          "start_sample": 13230000,
+          "end_sample": 15876000,
+          "start_sec": 300.0,
+          "end_sec": 360.0,
+          "duration_sec": 60.0,
+          "n_windows": 11
+        },
+        {
+          "start_sample": 18742500,
+          "end_sample": 19845000,
+          "start_sec": 425.0,
+          "end_sec": 450.0,
+          "duration_sec": 25.0,
+          "n_windows": 4
+        }
+      ],
+      "output_dir": "clean_morin_khuur_v2",
+      "t_total": 554.7
+    },
+    {
+      "file": "5Pf-nBpS-5o.wav",
+      "size_mb": 15.44,
+      "status": "clean",
+      "sr": 44100,
+      "duration": 183.54,
+      "lufs": -12.02,
+      "t_bsr": 144.5,
+      "t_htd": 13.1,
+      "t_analysis": 59.8,
+      "n_windows": 35,
+      "window_verdicts": {
+        "clean": 35
+      },
+      "n_segments": 1,
+      "clean_dur_sec": 180.0,
+      "segments": [
+        {
+          "start_sample": 0,
+          "end_sample": 7938000,
+          "start_sec": 0.0,
+          "end_sec": 180.0,
+          "duration_sec": 180.0,
+          "n_windows": 35
+        }
+      ],
+      "output_dir": "clean_morin_khuur_v2",
+      "t_total": 219.8
+    },
+    {
+      "file": "5PwgkRRWOpM.wav",
+      "size_mb": 19.07,
+      "status": "vocals_present",
+      "sr": 44100,
+      "duration": 226.68,
+      "lufs": -18.06,
+      "t_bsr": 184.9,
+      "t_htd": 15.9,
+      "t_analysis": 0.1,
+      "n_windows": 44,
+      "window_verdicts": {
+        "vocals_present": 31,
+        "vocals_drums_present": 13
+      },
+      "n_segments": 0,
+      "clean_dur_sec": 0,
+      "segments": [],
+      "t_total": 201.5
+    },
+    {
+      "file": "5UeGD0fY1PA.wav",
+      "size_mb": 22.74,
+      "status": "clean",
+      "sr": 44100,
+      "duration": 270.38,
+      "lufs": -16.17,
+      "t_bsr": 224.8,
+      "t_htd": 19.3,
+      "t_analysis": 9.1,
+      "n_windows": 53,
+      "window_verdicts": {
+        "clean": 3,
+        "vocals_drums_present": 3,
+        "drums_present": 2,
+        "vocals_drums_bass_present": 32,
+        "drums_bass_present": 7,
+        "no_pitch": 2,
+        "silent": 4
+      },
+      "n_segments": 1,
+      "clean_dur_sec": 20.0,
+      "segments": [
+        {
+          "start_sample": 0,
+          "end_sample": 882000,
+          "start_sec": 0.0,
+          "end_sec": 20.0,
+          "duration_sec": 20.0,
+          "n_windows": 3
+        }
+      ],
+      "output_dir": "clean_morin_khuur_v2",
+      "t_total": 253.9
+    },
+    {
+      "file": "5UHKbw5WI4E.wav",
+      "size_mb": 5.67,
+      "status": "clean",
+      "sr": 44100,
+      "duration": 67.41,
+      "lufs": -22.71,
+      "t_bsr": 58.9,
+      "t_htd": 5.1,
+      "t_analysis": 7.3,
+      "n_windows": 12,
+      "window_verdicts": {
+        "clean": 4,
+        "drums_present": 8
+      },
+      "n_segments": 1,
+      "clean_dur_sec": 25.0,
+      "segments": [
+        {
+          "start_sample": 0,
+          "end_sample": 1102500,
+          "start_sec": 0.0,
+          "end_sec": 25.0,
+          "duration_sec": 25.0,
+          "n_windows": 4
+        }
+      ],
+      "output_dir": "clean_morin_khuur_v2",
+      "t_total": 73.1
+    },
+    {
+      "file": "5V-ure90-Io.wav",
+      "size_mb": 18.01,
+      "status": "clean",
+      "sr": 44100,
+      "duration": 214.11,
+      "lufs": -19.31,
+      "t_bsr": 177.2,
+      "t_htd": 15.2,
+      "t_analysis": 62.3,
+      "n_windows": 41,
+      "window_verdicts": {
+        "vocals_drums_present": 4,
+        "vocals_present": 1,
+        "clean": 36
+      },
+      "n_segments": 1,
+      "clean_dur_sec": 185.0,
+      "segments": [
+        {
+          "start_sample": 1102500,
+          "end_sample": 9261000,
+          "start_sec": 25.0,
+          "end_sec": 210.0,
+          "duration_sec": 185.0,
+          "n_windows": 36
+        }
+      ],
+      "output_dir": "clean_morin_khuur_v2",
+      "t_total": 257.2
+    },
+    {
+      "file": "5vOF6ApI_ck.wav",
+      "size_mb": 62.07,
+      "status": "clean",
+      "sr": 44100,
+      "duration": 737.87,
+      "lufs": -22.6,
+      "t_bsr": 608.8,
+      "t_htd": 52.8,
+      "t_analysis": 198.7,
+      "n_windows": 146,
+      "window_verdicts": {
+        "vocals_drums_present": 10,
+        "drums_present": 1,
+        "vocals_present": 11,
+        "clean": 48,
+        "no_pitch": 73,
+        "bass_present": 2,
+        "silent": 1
+      },
+      "n_segments": 4,
+      "clean_dur_sec": 180.0,
+      "segments": [
+        {
+          "start_sample": 7717500,
+          "end_sample": 8820000,
+          "start_sec": 175.0,
+          "end_sec": 200.0,
+          "duration_sec": 25.0,
+          "n_windows": 4
+        },
+        {
+          "start_sample": 17640000,
+          "end_sample": 20947500,
+          "start_sec": 400.0,
+          "end_sec": 475.0,
+          "duration_sec": 75.0,
+          "n_windows": 14
+        },
+        {
+          "start_sample": 21168000,
+          "end_sample": 23814000,
+          "start_sec": 480.0,
+          "end_sec": 540.0,
+          "duration_sec": 60.0,
+          "n_windows": 11
+        },
+        {
+          "start_sample": 30649500,
+          "end_sample": 31531500,
+          "start_sec": 695.0,
+          "end_sec": 715.0,
+          "duration_sec": 20.0,
+          "n_windows": 3
+        }
+      ],
+      "output_dir": "clean_morin_khuur_v2",
+      "t_total": 863.9
+    },
+    {
+      "file": "5Zgw3cfIQmI.wav",
+      "size_mb": 18.42,
+      "status": "clean",
+      "sr": 44100,
+      "duration": 219.05,
+      "lufs": -17.08,
+      "t_bsr": 175.1,
+      "t_htd": 15.5,
+      "t_analysis": 44.6,
+      "n_windows": 42,
+      "window_verdicts": {
+        "clean": 21,
+        "no_pitch": 5,
+        "drums_present": 1,
+        "drums_bass_present": 13,
+        "vocals_drums_bass_present": 2
+      },
+      "n_segments": 2,
+      "clean_dur_sec": 105.0,
+      "segments": [
+        {
+          "start_sample": 0,
+          "end_sample": 2205000,
+          "start_sec": 0.0,
+          "end_sec": 50.0,
+          "duration_sec": 50.0,
+          "n_windows": 9
+        },
+        {
+          "start_sample": 2866500,
+          "end_sample": 5292000,
+          "start_sec": 65.0,
+          "end_sec": 120.0,
+          "duration_sec": 55.0,
+          "n_windows": 10
+        }
+      ],
+      "output_dir": "clean_morin_khuur_v2",
+      "t_total": 237.6
+    },
+    {
+      "file": "68E5L8TxUg0.wav",
+      "size_mb": 18.09,
+      "status": "vocals_present",
+      "sr": 44100,
+      "duration": 215.03,
+      "lufs": -27.21,
+      "t_bsr": 172.2,
+      "t_htd": 15.2,
+      "t_analysis": 0.1,
+      "n_windows": 42,
+      "window_verdicts": {
+        "vocals_present": 42
+      },
+      "n_segments": 0,
+      "clean_dur_sec": 0,
+      "segments": [],
+      "t_total": 188.1
+    },
+    {
+      "file": "6cUi1zhvIlg.wav",
+      "size_mb": 59.23,
+      "status": "clean",
+      "sr": 44100,
+      "duration": 704.16,
+      "lufs": -12.69,
+      "t_bsr": 587.4,
+      "t_htd": 49.9,
+      "t_analysis": 40.0,
+      "n_windows": 139,
+      "window_verdicts": {
+        "no_pitch": 4,
+        "clean": 19,
+        "vocals_present": 103,
+        "vocals_drums_present": 13
+      },
+      "n_segments": 3,
+      "clean_dur_sec": 95.0,
+      "segments": [
+        {
+          "start_sample": 661500,
+          "end_sample": 3087000,
+          "start_sec": 15.0,
+          "end_sec": 70.0,
+          "duration_sec": 55.0,
+          "n_windows": 10
+        },
+        {
+          "start_sample": 25798500,
+          "end_sample": 26680500,
+          "start_sec": 585.0,
+          "end_sec": 605.0,
+          "duration_sec": 20.0,
+          "n_windows": 3
+        },
+        {
+          "start_sample": 26901000,
+          "end_sample": 27783000,
+          "start_sec": 610.0,
+          "end_sec": 630.0,
+          "duration_sec": 20.0,
+          "n_windows": 3
+        }
+      ],
+      "output_dir": "clean_morin_khuur_v2",
+      "t_total": 680.9
+    },
+    {
+      "file": "6JsZohI2U0U.wav",
+      "size_mb": 2.63,
+      "status": "vocals_drums_bass_present",
+      "sr": 44100,
+      "duration": 31.28,
+      "lufs": -17.1,
+      "t_bsr": 24.9,
+      "t_htd": 2.5,
+      "t_analysis": 0.0,
+      "n_windows": 5,
+      "window_verdicts": {
+        "vocals_present": 1,
+        "vocals_drums_bass_present": 4
+      },
+      "n_segments": 0,
+      "clean_dur_sec": 0,
+      "segments": [],
+      "t_total": 27.6
+    },
+    {
+      "file": "6ptZyxrvsac.wav",
+      "size_mb": 11.43,
+      "status": "fragments_only",
+      "sr": 44100,
+      "duration": 135.94,
+      "lufs": -19.45,
+      "t_bsr": 109.7,
+      "t_htd": 9.9,
+      "t_analysis": 12.6,
+      "n_windows": 26,
+      "window_verdicts": {
+        "drums_present": 1,
+        "clean": 1,
+        "no_pitch": 6,
+        "vocals_present": 17,
+        "vocals_drums_present": 1
+      },
+      "n_segments": 0,
+      "clean_dur_sec": 0,
+      "segments": [],
+      "t_total": 132.6
+    },
+    {
+      "file": "6YkVhGhIWXA.wav",
+      "size_mb": 11.47,
+      "status": "clean",
+      "sr": 44100,
+      "duration": 136.38,
+      "lufs": -17.02,
+      "t_bsr": 117.0,
+      "t_htd": 10.0,
+      "t_analysis": 42.3,
+      "n_windows": 26,
+      "window_verdicts": {
+        "clean": 24,
+        "vocals_present": 2
+      },
+      "n_segments": 1,
+      "clean_dur_sec": 125.0,
+      "segments": [
+        {
+          "start_sample": 0,
+          "end_sample": 5512500,
+          "start_sec": 0.0,
+          "end_sec": 125.0,
+          "duration_sec": 125.0,
+          "n_windows": 24
+        }
+      ],
+      "output_dir": "clean_morin_khuur_v2",
+      "t_total": 171.5
+    },
+    {
+      "file": "74eoxdIsy9U.wav",
+      "size_mb": 14.67,
+      "status": "clean",
+      "sr": 44100,
+      "duration": 174.35,
+      "lufs": -9.71,
+      "t_bsr": 140.2,
+      "t_htd": 12.4,
+      "t_analysis": 38.2,
+      "n_windows": 33,
+      "window_verdicts": {
+        "no_pitch": 8,
+        "clean": 14,
+        "vocals_present": 11
+      },
+      "n_segments": 3,
+      "clean_dur_sec": 85.0,
+      "segments": [
+        {
+          "start_sample": 220500,
+          "end_sample": 1102500,
+          "start_sec": 5.0,
+          "end_sec": 25.0,
+          "duration_sec": 20.0,
+          "n_windows": 3
+        },
+        {
+          "start_sample": 1764000,
+          "end_sample": 3748500,
+          "start_sec": 40.0,
+          "end_sec": 85.0,
+          "duration_sec": 45.0,
+          "n_windows": 8
+        },
+        {
+          "start_sample": 4630500,
+          "end_sample": 5512500,
+          "start_sec": 105.0,
+          "end_sec": 125.0,
+          "duration_sec": 20.0,
+          "n_windows": 3
+        }
+      ],
+      "output_dir": "clean_morin_khuur_v2",
+      "t_total": 191.4
+    },
+    {
+      "file": "7GrAajT0HQo.wav",
+      "size_mb": 26.43,
+      "status": "clean",
+      "sr": 44100,
+      "duration": 314.25,
+      "lufs": -21.01,
+      "t_bsr": 258.6,
+      "t_htd": 22.1,
+      "t_analysis": 78.7,
+      "n_windows": 61,
+      "window_verdicts": {
+        "no_pitch": 26,
+        "vocals_present": 15,
+        "clean": 20
+      },
+      "n_segments": 2,
+      "clean_dur_sec": 90.0,
+      "segments": [
+        {
+          "start_sample": 1543500,
+          "end_sample": 3528000,
+          "start_sec": 35.0,
+          "end_sec": 80.0,
+          "duration_sec": 45.0,
+          "n_windows": 8
+        },
+        {
+          "start_sample": 3969000,
+          "end_sample": 5953500,
+          "start_sec": 90.0,
+          "end_sec": 135.0,
+          "duration_sec": 45.0,
+          "n_windows": 8
+        }
+      ],
+      "output_dir": "clean_morin_khuur_v2",
+      "t_total": 361.9
+    },
+    {
+      "file": "7iKV-54DL7w.wav",
+      "size_mb": 11.82,
+      "status": "fragments_only",
+      "sr": 44100,
+      "duration": 140.53,
+      "lufs": -27.57,
+      "t_bsr": 112.4,
+      "t_htd": 10.2,
+      "t_analysis": 5.1,
+      "n_windows": 27,
+      "window_verdicts": {
+        "clean": 1,
+        "bass_present": 4,
+        "vocals_bass_present": 11,
+        "vocals_present": 2,
+        "vocals_drums_bass_present": 5,
+        "no_pitch": 2,
+        "vocals_drums_present": 2
+      },
+      "n_segments": 0,
+      "clean_dur_sec": 0,
+      "segments": [],
+      "t_total": 128.1
+    },
+    {
+      "file": "7m621-4e75g.wav",
+      "size_mb": 19.97,
+      "status": "vocals_present",
+      "sr": 44100,
+      "duration": 237.37,
+      "lufs": -26.19,
+      "t_bsr": 196.2,
+      "t_htd": 16.8,
+      "t_analysis": 0.1,
+      "n_windows": 46,
+      "window_verdicts": {
+        "vocals_present": 46
+      },
+      "n_segments": 0,
+      "clean_dur_sec": 0,
+      "segments": [],
+      "t_total": 213.8
+    },
+    {
+      "file": "7oaS_CY2ppU.wav",
+      "size_mb": 3.16,
+      "status": "vocals_drums_bass_present",
+      "sr": 44100,
+      "duration": 37.55,
+      "lufs": -14.66,
+      "t_bsr": 33.1,
+      "t_htd": 3.0,
+      "t_analysis": 0.0,
+      "n_windows": 6,
+      "window_verdicts": {
+        "vocals_drums_bass_present": 6
+      },
+      "n_segments": 0,
+      "clean_dur_sec": 0,
+      "segments": [],
+      "t_total": 36.3
+    },
+    {
+      "file": "7WVZB4RE3jk.wav",
+      "size_mb": 25.69,
+      "status": "drums_bass_present",
+      "sr": 44100,
+      "duration": 305.44,
+      "lufs": -12.89,
+      "t_bsr": 257.6,
+      "t_htd": 21.7,
+      "t_analysis": 0.1,
+      "n_windows": 60,
+      "window_verdicts": {
+        "bass_present": 1,
+        "vocals_drums_bass_present": 10,
+        "vocals_present": 2,
+        "vocals_drums_present": 11,
+        "drums_bass_present": 36
+      },
+      "n_segments": 0,
+      "clean_dur_sec": 0,
+      "segments": [],
+      "t_total": 280.1
+    },
+    {
+      "file": "7YU8h9pGSJQ.wav",
+      "size_mb": 11.96,
+      "status": "clean",
+      "sr": 44100,
+      "duration": 142.16,
+      "lufs": -13.69,
+      "t_bsr": 119.1,
+      "t_htd": 10.4,
+      "t_analysis": 37.1,
+      "n_windows": 27,
+      "window_verdicts": {
+        "no_pitch": 12,
+        "clean": 9,
+        "vocals_present": 6
+      },
+      "n_segments": 2,
+      "clean_dur_sec": 45.0,
+      "segments": [
+        {
+          "start_sample": 2646000,
+          "end_sample": 3528000,
+          "start_sec": 60.0,
+          "end_sec": 80.0,
+          "duration_sec": 20.0,
+          "n_windows": 3
+        },
+        {
+          "start_sample": 3748500,
+          "end_sample": 4851000,
+          "start_sec": 85.0,
+          "end_sec": 110.0,
+          "duration_sec": 25.0,
+          "n_windows": 4
+        }
+      ],
+      "output_dir": "clean_morin_khuur_v2",
+      "t_total": 167.4
+    },
+    {
+      "file": "8-thj7eSWCw.wav",
+      "size_mb": 20.21,
+      "status": "clean",
+      "sr": 44100,
+      "duration": 240.21,
+      "lufs": -21.08,
+      "t_bsr": 200.2,
+      "t_htd": 17.2,
+      "t_analysis": 73.0,
+      "n_windows": 47,
+      "window_verdicts": {
+        "vocals_present": 5,
+        "clean": 41,
+        "no_pitch": 1
+      },
+      "n_segments": 2,
+      "clean_dur_sec": 215.0,
+      "segments": [
+        {
+          "start_sample": 441000,
+          "end_sample": 2205000,
+          "start_sec": 10.0,
+          "end_sec": 50.0,
+          "duration_sec": 40.0,
+          "n_windows": 7
+        },
+        {
+          "start_sample": 2646000,
+          "end_sample": 10363500,
+          "start_sec": 60.0,
+          "end_sec": 235.0,
+          "duration_sec": 175.0,
+          "n_windows": 34
+        }
+      ],
+      "output_dir": "clean_morin_khuur_v2",
+      "t_total": 293.0
+    },
+    {
+      "file": "801eQBVuU1w.wav",
+      "size_mb": 11.21,
+      "status": "vocals_bass_present",
+      "sr": 44100,
+      "duration": 133.33,
+      "lufs": -14.86,
+      "t_bsr": 106.0,
+      "t_htd": 9.4,
+      "t_analysis": 0.0,
+      "n_windows": 25,
+      "window_verdicts": {
+        "vocals_drums_present": 3,
+        "drums_bass_present": 2,
+        "vocals_drums_bass_present": 6,
+        "vocals_bass_present": 9,
+        "vocals_present": 4,
+        "drums_present": 1
+      },
+      "n_segments": 0,
+      "clean_dur_sec": 0,
+      "segments": [],
+      "t_total": 115.8
+    },
+    {
+      "file": "82HmC5zSrEg.wav",
+      "size_mb": 10.19,
+      "status": "drums_bass_present",
+      "sr": 44100,
+      "duration": 121.17,
+      "lufs": -23.17,
+      "t_bsr": 104.2,
+      "t_htd": 8.7,
+      "t_analysis": 0.0,
+      "n_windows": 23,
+      "window_verdicts": {
+        "drums_bass_present": 22,
+        "drums_present": 1
+      },
+      "n_segments": 0,
+      "clean_dur_sec": 0,
+      "segments": [],
+      "t_total": 114.8
+    },
+    {
+      "file": "89SYtCnIf4A.wav",
+      "size_mb": 45.19,
+      "status": "clean",
+      "sr": 44100,
+      "duration": 537.3,
+      "lufs": -22.13,
+      "t_bsr": 447.0,
+      "t_htd": 37.7,
+      "t_analysis": 67.8,
+      "n_windows": 106,
+      "window_verdicts": {
+        "vocals_present": 66,
+        "clean": 40
+      },
+      "n_segments": 5,
+      "clean_dur_sec": 205.0,
+      "segments": [
+        {
+          "start_sample": 2205000,
+          "end_sample": 4630500,
+          "start_sec": 50.0,
+          "end_sec": 105.0,
+          "duration_sec": 55.0,
+          "n_windows": 10
+        },
+        {
+          "start_sample": 12789000,
+          "end_sample": 14112000,
+          "start_sec": 290.0,
+          "end_sec": 320.0,
+          "duration_sec": 30.0,
+          "n_windows": 5
+        },
+        {
+          "start_sample": 14553000,
+          "end_sample": 15876000,
+          "start_sec": 330.0,
+          "end_sec": 360.0,
+          "duration_sec": 30.0,
+          "n_windows": 5
+        },
+        {
+          "start_sample": 16317000,
+          "end_sample": 17860500,
+          "start_sec": 370.0,
+          "end_sec": 405.0,
+          "duration_sec": 35.0,
+          "n_windows": 6
+        },
+        {
+          "start_sample": 18963000,
+          "end_sample": 21388500,
+          "start_sec": 430.0,
+          "end_sec": 485.0,
+          "duration_sec": 55.0,
+          "n_windows": 10
+        }
+      ],
+      "output_dir": "clean_morin_khuur_v2",
+      "t_total": 555.6
+    },
+    {
+      "file": "8ayFF4tJsX0.wav",
+      "size_mb": 15.31,
+      "status": "fragments_only",
+      "sr": 44100,
+      "duration": 182.03,
+      "lufs": -24.55,
+      "t_bsr": 145.5,
+      "t_htd": 13.1,
+      "t_analysis": 1.9,
+      "n_windows": 35,
+      "window_verdicts": {
+        "clean": 1,
+        "vocals_present": 24,
+        "vocals_bass_present": 10
+      },
+      "n_segments": 0,
+      "clean_dur_sec": 0,
+      "segments": [],
+      "t_total": 161.0
+    },
+    {
+      "file": "8DYkyOcWIu8.wav",
+      "size_mb": 49.63,
+      "status": "clean",
+      "sr": 44100,
+      "duration": 590.07,
+      "lufs": -15.94,
+      "t_bsr": 486.6,
+      "t_htd": 41.6,
+      "t_analysis": 123.0,
+      "n_windows": 117,
+      "window_verdicts": {
+        "drums_present": 14,
+        "vocals_drums_present": 1,
+        "no_pitch": 36,
+        "vocals_present": 14,
+        "bass_present": 13,
+        "clean": 37,
+        "vocals_bass_present": 2
+      },
+      "n_segments": 5,
+      "clean_dur_sec": 135.0,
+      "segments": [
+        {
+          "start_sample": 4630500,
+          "end_sample": 5733000,
+          "start_sec": 105.0,
+          "end_sec": 130.0,
+          "duration_sec": 25.0,
+          "n_windows": 4
+        },
+        {
+          "start_sample": 6835500,
+          "end_sample": 7717500,
+          "start_sec": 155.0,
+          "end_sec": 175.0,
+          "duration_sec": 20.0,
+          "n_windows": 3
+        },
+        {
+          "start_sample": 16096500,
+          "end_sample": 17640000,
+          "start_sec": 365.0,
+          "end_sec": 400.0,
+          "duration_sec": 35.0,
+          "n_windows": 6
+        },
+        {
+          "start_sample": 20506500,
+          "end_sample": 22050000,
+          "start_sec": 465.0,
+          "end_sec": 500.0,
+          "duration_sec": 35.0,
+          "n_windows": 6
+        },
+        {
+          "start_sample": 24696000,
+          "end_sample": 25578000,
+          "start_sec": 560.0,
+          "end_sec": 580.0,
+          "duration_sec": 20.0,
+          "n_windows": 3
+        }
+      ],
+      "output_dir": "clean_morin_khuur_v2",
+      "t_total": 652.8
+    },
+    {
+      "file": "8Ihrh31kcug.wav",
+      "size_mb": 23.02,
+      "status": "clean",
+      "sr": 44100,
+      "duration": 273.62,
+      "lufs": -17.54,
+      "t_bsr": 221.1,
+      "t_htd": 19.1,
+      "t_analysis": 23.4,
+      "n_windows": 53,
+      "window_verdicts": {
+        "clean": 10,
+        "bass_present": 3,
+        "vocals_bass_present": 33,
+        "vocals_present": 4,
+        "no_pitch": 3
+      },
+      "n_segments": 2,
+      "clean_dur_sec": 55.0,
+      "segments": [
+        {
+          "start_sample": 0,
+          "end_sample": 882000,
+          "start_sec": 0.0,
+          "end_sec": 20.0,
+          "duration_sec": 20.0,
+          "n_windows": 3
+        },
+        {
+          "start_sample": 8599500,
+          "end_sample": 10143000,
+          "start_sec": 195.0,
+          "end_sec": 230.0,
+          "duration_sec": 35.0,
+          "n_windows": 6
+        }
+      ],
+      "output_dir": "clean_morin_khuur_v2",
+      "t_total": 264.7
+    },
+    {
+      "file": "8Kftxwd8Lm0.wav",
+      "size_mb": 27.24,
+      "status": "clean",
+      "sr": 44100,
+      "duration": 323.88,
+      "lufs": -17.91,
+      "t_bsr": 265.7,
+      "t_htd": 22.9,
+      "t_analysis": 12.5,
+      "n_windows": 63,
+      "window_verdicts": {
+        "clean": 6,
+        "no_pitch": 1,
+        "drums_bass_present": 39,
+        "drums_present": 2,
+        "vocals_drums_bass_present": 12,
+        "vocals_bass_present": 1,
+        "bass_present": 1,
+        "vocals_present": 1
+      },
+      "n_segments": 1,
+      "clean_dur_sec": 25.0,
+      "segments": [
+        {
+          "start_sample": 0,
+          "end_sample": 1102500,
+          "start_sec": 0.0,
+          "end_sec": 25.0,
+          "duration_sec": 25.0,
+          "n_windows": 4
+        }
+      ],
+      "output_dir": "clean_morin_khuur_v2",
+      "t_total": 302.0
+    },
+    {
+      "file": "8m6d0CGKJnM.wav",
+      "size_mb": 13.83,
+      "status": "bass_present",
+      "sr": 44100,
+      "duration": 164.39,
+      "lufs": -14.66,
+      "t_bsr": 136.7,
+      "t_htd": 11.9,
+      "t_analysis": 1.9,
+      "n_windows": 31,
+      "window_verdicts": {
+        "drums_present": 4,
+        "no_pitch": 1,
+        "vocals_bass_present": 6,
+        "bass_present": 9,
+        "drums_bass_present": 7,
+        "vocals_drums_bass_present": 4
+      },
+      "n_segments": 0,
+      "clean_dur_sec": 0,
+      "segments": [],
+      "t_total": 151.0
+    },
+    {
+      "file": "8mLwTzG6jiA.wav",
+      "size_mb": 30.11,
+      "status": "clean",
+      "sr": 44100,
+      "duration": 357.96,
+      "lufs": -23.09,
+      "t_bsr": 295.8,
+      "t_htd": 25.4,
+      "t_analysis": 50.3,
+      "n_windows": 70,
+      "window_verdicts": {
+        "no_pitch": 9,
+        "clean": 20,
+        "vocals_present": 27,
+        "bass_present": 3,
+        "vocals_bass_present": 7,
+        "vocals_drums_present": 1,
+        "drums_present": 3
+      },
+      "n_segments": 2,
+      "clean_dur_sec": 55.0,
+      "segments": [
+        {
+          "start_sample": 220500,
+          "end_sample": 1764000,
+          "start_sec": 5.0,
+          "end_sec": 40.0,
+          "duration_sec": 35.0,
+          "n_windows": 6
+        },
+        {
+          "start_sample": 4851000,
+          "end_sample": 5733000,
+          "start_sec": 110.0,
+          "end_sec": 130.0,
+          "duration_sec": 20.0,
+          "n_windows": 3
+        }
+      ],
+      "output_dir": "clean_morin_khuur_v2",
+      "t_total": 374.1
+    },
+    {
+      "file": "8nLLcV61jrk.wav",
+      "size_mb": 16.37,
+      "status": "clean",
+      "sr": 44100,
+      "duration": 194.56,
+      "lufs": -28.42,
+      "t_bsr": 159.8,
+      "t_htd": 14.0,
+      "t_analysis": 54.8,
+      "n_windows": 37,
+      "window_verdicts": {
+        "vocals_present": 5,
+        "clean": 21,
+        "no_pitch": 11
+      },
+      "n_segments": 3,
+      "clean_dur_sec": 110.0,
+      "segments": [
+        {
+          "start_sample": 441000,
+          "end_sample": 3528000,
+          "start_sec": 10.0,
+          "end_sec": 80.0,
+          "duration_sec": 70.0,
+          "n_windows": 13
+        },
+        {
+          "start_sample": 4630500,
+          "end_sample": 5512500,
+          "start_sec": 105.0,
+          "end_sec": 125.0,
+          "duration_sec": 20.0,
+          "n_windows": 3
+        },
+        {
+          "start_sample": 7276500,
+          "end_sample": 8158500,
+          "start_sec": 165.0,
+          "end_sec": 185.0,
+          "duration_sec": 20.0,
+          "n_windows": 3
+        }
+      ],
+      "output_dir": "clean_morin_khuur_v2",
+      "t_total": 230.9
+    },
+    {
+      "file": "8o1ZAj7kbOc.wav",
+      "size_mb": 56.03,
+      "status": "clean",
+      "sr": 44100,
+      "duration": 666.09,
+      "lufs": -20.37,
+      "t_bsr": 546.1,
+      "t_htd": 47.2,
+      "t_analysis": 76.1,
+      "n_windows": 132,
+      "window_verdicts": {
+        "silent": 3,
+        "drums_present": 28,
+        "no_pitch": 29,
+        "drums_bass_present": 11,
+        "vocals_bass_present": 5,
+        "vocals_present": 30,
+        "clean": 15,
+        "vocals_drums_present": 9,
+        "bass_present": 1,
+        "vocals_drums_bass_present": 1
+      },
+      "n_segments": 3,
+      "clean_dur_sec": 60.0,
+      "segments": [
+        {
+          "start_sample": 2646000,
+          "end_sample": 3528000,
+          "start_sec": 60.0,
+          "end_sec": 80.0,
+          "duration_sec": 20.0,
+          "n_windows": 3
+        },
+        {
+          "start_sample": 23593500,
+          "end_sample": 24475500,
+          "start_sec": 535.0,
+          "end_sec": 555.0,
+          "duration_sec": 20.0,
+          "n_windows": 3
+        },
+        {
+          "start_sample": 26239500,
+          "end_sample": 27121500,
+          "start_sec": 595.0,
+          "end_sec": 615.0,
+          "duration_sec": 20.0,
+          "n_windows": 3
+        }
+      ],
+      "output_dir": "clean_morin_khuur_v2",
+      "t_total": 672.7
+    },
+    {
+      "file": "8Ow-CMtctgg.wav",
+      "size_mb": 55.68,
+      "status": "fragments_only",
+      "sr": 44100,
+      "duration": 662.01,
+      "lufs": -17.82,
+      "t_bsr": 538.2,
+      "t_htd": 47.0,
+      "t_analysis": 6.4,
+      "n_windows": 131,
+      "window_verdicts": {
+        "clean": 1,
+        "no_pitch": 2,
+        "drums_present": 20,
+        "vocals_drums_present": 98,
+        "vocals_drums_bass_present": 7,
+        "vocals_present": 3
+      },
+      "n_segments": 0,
+      "clean_dur_sec": 0,
+      "segments": [],
+      "t_total": 593.0
+    },
+    {
+      "file": "8oZr3SqMiDs.wav",
+      "size_mb": 13.55,
+      "status": "clean",
+      "sr": 44100,
+      "duration": 161.09,
+      "lufs": -21.92,
+      "t_bsr": 137.8,
+      "t_htd": 11.5,
+      "t_analysis": 46.5,
+      "n_windows": 31,
+      "window_verdicts": {
+        "clean": 27,
+        "vocals_present": 4
+      },
+      "n_segments": 3,
+      "clean_dur_sec": 150.0,
+      "segments": [
+        {
+          "start_sample": 0,
+          "end_sample": 1323000,
+          "start_sec": 0.0,
+          "end_sec": 30.0,
+          "duration_sec": 30.0,
+          "n_windows": 5
+        },
+        {
+          "start_sample": 1543500,
+          "end_sample": 4851000,
+          "start_sec": 35.0,
+          "end_sec": 110.0,
+          "duration_sec": 75.0,
+          "n_windows": 14
+        },
+        {
+          "start_sample": 5071500,
+          "end_sample": 7056000,
+          "start_sec": 115.0,
+          "end_sec": 160.0,
+          "duration_sec": 45.0,
+          "n_windows": 8
+        }
+      ],
+      "output_dir": "clean_morin_khuur_v2",
+      "t_total": 196.6
+    },
+    {
+      "file": "8syo1UNlz8M.wav",
+      "size_mb": 15.83,
+      "status": "clean",
+      "sr": 44100,
+      "duration": 188.22,
+      "lufs": -22.83,
+      "t_bsr": 152.6,
+      "t_htd": 13.5,
+      "t_analysis": 58.5,
+      "n_windows": 36,
+      "window_verdicts": {
+        "no_pitch": 2,
+        "clean": 32,
+        "vocals_present": 2
+      },
+      "n_segments": 3,
+      "clean_dur_sec": 175.0,
+      "segments": [
+        {
+          "start_sample": 220500,
+          "end_sample": 1543500,
+          "start_sec": 5.0,
+          "end_sec": 35.0,
+          "duration_sec": 30.0,
+          "n_windows": 5
+        },
+        {
+          "start_sample": 1543500,
+          "end_sample": 4630500,
+          "start_sec": 35.0,
+          "end_sec": 105.0,
+          "duration_sec": 70.0,
+          "n_windows": 13
+        },
+        {
+          "start_sample": 4851000,
+          "end_sample": 8158500,
+          "start_sec": 110.0,
+          "end_sec": 185.0,
+          "duration_sec": 75.0,
+          "n_windows": 14
+        }
+      ],
+      "output_dir": "clean_morin_khuur_v2",
+      "t_total": 226.9
+    },
+    {
+      "file": "8UrZPa4eSOQ.wav",
+      "size_mb": 17.04,
+      "status": "vocals_present",
+      "sr": 44100,
+      "duration": 202.57,
+      "lufs": -22.21,
+      "t_bsr": 164.9,
+      "t_htd": 14.2,
+      "t_analysis": 6.0,
+      "n_windows": 39,
+      "window_verdicts": {
+        "vocals_drums_present": 2,
+        "vocals_present": 34,
+        "no_pitch": 3
+      },
+      "n_segments": 0,
+      "clean_dur_sec": 0,
+      "segments": [],
+      "t_total": 185.7
+    },
+    {
+      "file": "8uu0l2lFRKs.wav",
+      "size_mb": 42.35,
+      "status": "vocals_present",
+      "sr": 44100,
+      "duration": 503.54,
+      "lufs": -15.47,
+      "t_bsr": 413.1,
+      "t_htd": 35.6,
+      "t_analysis": 0.1,
+      "n_windows": 99,
+      "window_verdicts": {
+        "vocals_present": 66,
+        "vocals_drums_present": 32,
+        "drums_present": 1
+      },
+      "n_segments": 0,
+      "clean_dur_sec": 0,
+      "segments": [],
+      "t_total": 450.0
+    },
+    {
+      "file": "8YqtrQ0zOhg.wav",
+      "size_mb": 23.81,
+      "status": "clean",
+      "sr": 44100,
+      "duration": 283.05,
+      "lufs": -12.09,
+      "t_bsr": 236.7,
+      "t_htd": 20.0,
+      "t_analysis": 21.4,
+      "n_windows": 55,
+      "window_verdicts": {
+        "clean": 8,
+        "vocals_drums_bass_present": 2,
+        "vocals_bass_present": 38,
+        "vocals_present": 3,
+        "no_pitch": 4
+      },
+      "n_segments": 1,
+      "clean_dur_sec": 45.0,
+      "segments": [
+        {
+          "start_sample": 0,
+          "end_sample": 1984500,
+          "start_sec": 0.0,
+          "end_sec": 45.0,
+          "duration_sec": 45.0,
+          "n_windows": 8
+        }
+      ],
+      "output_dir": "clean_morin_khuur_v2",
+      "t_total": 278.9
+    },
+    {
+      "file": "8YzFdcbI0dY.wav",
+      "size_mb": 13.3,
+      "status": "clean",
+      "sr": 44100,
+      "duration": 158.17,
+      "lufs": -26.92,
+      "t_bsr": 128.7,
+      "t_htd": 11.5,
+      "t_analysis": 51.8,
+      "n_windows": 30,
+      "window_verdicts": {
+        "clean": 30
+      },
+      "n_segments": 1,
+      "clean_dur_sec": 155.0,
+      "segments": [
+        {
+          "start_sample": 0,
+          "end_sample": 6835500,
+          "start_sec": 0.0,
+          "end_sec": 155.0,
+          "duration_sec": 155.0,
+          "n_windows": 30
+        }
+      ],
+      "output_dir": "clean_morin_khuur_v2",
+      "t_total": 193.0
+    },
+    {
+      "file": "8zjo92jnyVw.wav",
+      "size_mb": 23.5,
+      "status": "vocals_present",
+      "sr": 44100,
+      "duration": 279.38,
+      "lufs": -19.5,
+      "t_bsr": 224.3,
+      "t_htd": 20.2,
+      "t_analysis": 15.2,
+      "n_windows": 54,
+      "window_verdicts": {
+        "vocals_present": 42,
+        "no_pitch": 5,
+        "vocals_drums_present": 4,
+        "drums_present": 3
+      },
+      "n_segments": 0,
+      "clean_dur_sec": 0,
+      "segments": [],
+      "t_total": 260.5
+    },
+    {
+      "file": "98-DNze3lEw.wav",
+      "size_mb": 16.24,
+      "status": "fragments_only",
+      "sr": 44100,
+      "duration": 193.11,
+      "lufs": -15.04,
+      "t_bsr": 164.2,
+      "t_htd": 13.9,
+      "t_analysis": 5.6,
+      "n_windows": 37,
+      "window_verdicts": {
+        "bass_present": 30,
+        "vocals_bass_present": 4,
+        "clean": 3
+      },
+      "n_segments": 0,
+      "clean_dur_sec": 0,
+      "segments": [],
+      "t_total": 184.3
+    },
+    {
+      "file": "9aQRzDQG8Ag.wav",
+      "size_mb": 8.32,
+      "status": "fragments_only",
+      "sr": 44100,
+      "duration": 98.94,
+      "lufs": -25.89,
+      "t_bsr": 84.9,
+      "t_htd": 7.1,
+      "t_analysis": 1.8,
+      "n_windows": 18,
+      "window_verdicts": {
+        "vocals_present": 17,
+        "clean": 1
+      },
+      "n_segments": 0,
+      "clean_dur_sec": 0,
+      "segments": [],
+      "t_total": 94.0
+    },
+    {
+      "file": "9fZwbgE9eOk.wav",
+      "size_mb": 10.83,
+      "status": "vocals_present",
+      "sr": 44100,
+      "duration": 128.73,
+      "lufs": -21.26,
+      "t_bsr": 111.5,
+      "t_htd": 9.5,
+      "t_analysis": 0.0,
+      "n_windows": 24,
+      "window_verdicts": {
+        "vocals_present": 14,
+        "bass_present": 4,
+        "vocals_bass_present": 6
+      },
+      "n_segments": 0,
+      "clean_dur_sec": 0,
+      "segments": [],
+      "t_total": 122.9
+    },
+    {
+      "file": "9yEG3eKLnOo.wav",
+      "size_mb": 34.57,
+      "status": "clean",
+      "sr": 44100,
+      "duration": 410.97,
+      "lufs": -15.76,
+      "t_bsr": 341.2,
+      "t_htd": 29.2,
+      "t_analysis": 103.1,
+      "n_windows": 81,
+      "window_verdicts": {
+        "clean": 50,
+        "vocals_present": 12,
+        "drums_present": 1,
+        "no_pitch": 12,
+        "bass_present": 6
+      },
+      "n_segments": 5,
+      "clean_dur_sec": 250.0,
+      "segments": [
+        {
+          "start_sample": 2205000,
+          "end_sample": 4189500,
+          "start_sec": 50.0,
+          "end_sec": 95.0,
+          "duration_sec": 45.0,
+          "n_windows": 8
+        },
+        {
+          "start_sample": 7056000,
+          "end_sample": 11245500,
+          "start_sec": 160.0,
+          "end_sec": 255.0,
+          "duration_sec": 95.0,
+          "n_windows": 18
+        },
+        {
+          "start_sample": 12789000,
+          "end_sample": 13891500,
+          "start_sec": 290.0,
+          "end_sec": 315.0,
+          "duration_sec": 25.0,
+          "n_windows": 4
+        },
+        {
+          "start_sample": 13891500,
+          "end_sample": 15435000,
+          "start_sec": 315.0,
+          "end_sec": 350.0,
+          "duration_sec": 35.0,
+          "n_windows": 6
+        },
+        {
+          "start_sample": 15655500,
+          "end_sample": 17860500,
+          "start_sec": 355.0,
+          "end_sec": 405.0,
+          "duration_sec": 50.0,
+          "n_windows": 9
+        }
+      ],
+      "output_dir": "clean_morin_khuur_v2",
+      "t_total": 478.4
+    },
+    {
+      "file": "_3oLvX25QJQ.wav",
+      "size_mb": 18.61,
+      "status": "fragments_only",
+      "sr": 44100,
+      "duration": 221.21,
+      "lufs": -22.46,
+      "t_bsr": 175.7,
+      "t_htd": 15.5,
+      "t_analysis": 1.9,
+      "n_windows": 43,
+      "window_verdicts": {
+        "drums_bass_present": 1,
+        "clean": 1,
+        "vocals_present": 7,
+        "vocals_drums_present": 31,
+        "vocals_drums_bass_present": 3
+      },
+      "n_segments": 0,
+      "clean_dur_sec": 0,
+      "segments": [],
+      "t_total": 193.8
+    },
+    {
+      "file": "_j2VcJa46ZA.wav",
+      "size_mb": 47.63,
+      "status": "clean",
+      "sr": 44100,
+      "duration": 566.29,
+      "lufs": -15.45,
+      "t_bsr": 463.8,
+      "t_htd": 39.9,
+      "t_analysis": 18.2,
+      "n_windows": 112,
+      "window_verdicts": {
+        "vocals_present": 102,
+        "clean": 9,
+        "no_pitch": 1
+      },
+      "n_segments": 1,
+      "clean_dur_sec": 35.0,
+      "segments": [
+        {
+          "start_sample": 1102500,
+          "end_sample": 2646000,
+          "start_sec": 25.0,
+          "end_sec": 60.0,
+          "duration_sec": 35.0,
+          "n_windows": 6
+        }
+      ],
+      "output_dir": "clean_morin_khuur_v2",
+      "t_total": 523.2
+    },
+    {
+      "file": "_Jgwu6-jekQ.wav",
+      "size_mb": 32.83,
+      "status": "clean",
+      "sr": 44100,
+      "duration": 390.34,
+      "lufs": -10.25,
+      "t_bsr": 318.8,
+      "t_htd": 27.5,
+      "t_analysis": 30.1,
+      "n_windows": 77,
+      "window_verdicts": {
+        "vocals_drums_bass_present": 2,
+        "vocals_drums_present": 3,
+        "drums_present": 3,
+        "no_pitch": 6,
+        "clean": 11,
+        "vocals_present": 51,
+        "drums_bass_present": 1
+      },
+      "n_segments": 1,
+      "clean_dur_sec": 40.0,
+      "segments": [
+        {
+          "start_sample": 1764000,
+          "end_sample": 3528000,
+          "start_sec": 40.0,
+          "end_sec": 80.0,
+          "duration_sec": 40.0,
+          "n_windows": 7
+        }
+      ],
+      "output_dir": "clean_morin_khuur_v2",
+      "t_total": 377.7
+    },
+    {
+      "file": "_kJAvtQ3L0I.wav",
+      "size_mb": 4.04,
+      "status": "clean",
+      "sr": 44100,
+      "duration": 48.09,
+      "lufs": -21.19,
+      "t_bsr": 43.9,
+      "t_htd": 3.8,
+      "t_analysis": 14.3,
+      "n_windows": 8,
+      "window_verdicts": {
+        "clean": 8
+      },
+      "n_segments": 1,
+      "clean_dur_sec": 45.0,
+      "segments": [
+        {
+          "start_sample": 0,
+          "end_sample": 1984500,
+          "start_sec": 0.0,
+          "end_sec": 45.0,
+          "duration_sec": 45.0,
+          "n_windows": 8
+        }
+      ],
+      "output_dir": "clean_morin_khuur_v2",
+      "t_total": 64.0
+    },
+    {
+      "file": "_R4E9eCFynQ.wav",
+      "size_mb": 2.6,
+      "status": "fragments_only",
+      "sr": 44100,
+      "duration": 30.88,
+      "lufs": -17.1,
+      "t_bsr": 25.1,
+      "t_htd": 2.5,
+      "t_analysis": 3.5,
+      "n_windows": 5,
+      "window_verdicts": {
+        "vocals_present": 3,
+        "clean": 2
+      },
+      "n_segments": 0,
+      "clean_dur_sec": 0,
+      "segments": [],
+      "t_total": 31.2
+    },
+    {
+      "file": "_sHs9IwDDs0.wav",
+      "size_mb": 5.05,
+      "status": "clean",
+      "sr": 44100,
+      "duration": 60.05,
+      "lufs": -13.79,
+      "t_bsr": 51.3,
+      "t_htd": 4.6,
+      "t_analysis": 14.1,
+      "n_windows": 11,
+      "window_verdicts": {
+        "clean": 7,
+        "vocals_present": 3,
+        "no_pitch": 1
+      },
+      "n_segments": 2,
+      "clean_dur_sec": 45.0,
+      "segments": [
+        {
+          "start_sample": 0,
+          "end_sample": 1102500,
+          "start_sec": 0.0,
+          "end_sec": 25.0,
+          "duration_sec": 25.0,
+          "n_windows": 4
+        },
+        {
+          "start_sample": 1543500,
+          "end_sample": 2425500,
+          "start_sec": 35.0,
+          "end_sec": 55.0,
+          "duration_sec": 20.0,
+          "n_windows": 3
+        }
+      ],
+      "output_dir": "clean_morin_khuur_v2",
+      "t_total": 72.2
+    },
+    {
+      "file": "_sQbXcFHvg8.wav",
+      "size_mb": 22.31,
+      "status": "clean",
+      "sr": 44100,
+      "duration": 265.22,
+      "lufs": -19.78,
+      "t_bsr": 220.0,
+      "t_htd": 18.8,
+      "t_analysis": 88.5,
+      "n_windows": 52,
+      "window_verdicts": {
+        "no_pitch": 27,
+        "clean": 25
+      },
+      "n_segments": 3,
+      "clean_dur_sec": 120.0,
+      "segments": [
+        {
+          "start_sample": 3528000,
+          "end_sample": 5292000,
+          "start_sec": 80.0,
+          "end_sec": 120.0,
+          "duration_sec": 40.0,
+          "n_windows": 7
+        },
+        {
+          "start_sample": 5292000,
+          "end_sample": 7276500,
+          "start_sec": 120.0,
+          "end_sec": 165.0,
+          "duration_sec": 45.0,
+          "n_windows": 8
+        },
+        {
+          "start_sample": 7938000,
+          "end_sample": 9481500,
+          "start_sec": 180.0,
+          "end_sec": 215.0,
+          "duration_sec": 35.0,
+          "n_windows": 6
+        }
+      ],
+      "output_dir": "clean_morin_khuur_v2",
+      "t_total": 329.9
+    },
+    {
+      "file": "_uFw_-dByz0.wav",
+      "size_mb": 3.05,
+      "status": "clean",
+      "sr": 44100,
+      "duration": 36.3,
+      "lufs": -17.8,
+      "t_bsr": 30.7,
+      "t_htd": 2.9,
+      "t_analysis": 8.5,
+      "n_windows": 6,
+      "window_verdicts": {
+        "vocals_present": 1,
+        "clean": 5
+      },
+      "n_segments": 1,
+      "clean_dur_sec": 30.0,
+      "segments": [
+        {
+          "start_sample": 220500,
+          "end_sample": 1543500,
+          "start_sec": 5.0,
+          "end_sec": 35.0,
+          "duration_sec": 30.0,
+          "n_windows": 5
+        }
+      ],
+      "output_dir": "clean_morin_khuur_v2",
+      "t_total": 44.0
+    },
+    {
+      "file": "_w2hEkp0oYY.wav",
+      "size_mb": 14.48,
+      "status": "clean",
+      "sr": 44100,
+      "duration": 172.09,
+      "lufs": -21.11,
+      "t_bsr": 139.3,
+      "t_htd": 12.2,
+      "t_analysis": 38.8,
+      "n_windows": 33,
+      "window_verdicts": {
+        "vocals_drums_present": 1,
+        "vocals_present": 10,
+        "clean": 20,
+        "no_pitch": 2
+      },
+      "n_segments": 4,
+      "clean_dur_sec": 120.0,
+      "segments": [
+        {
+          "start_sample": 441000,
+          "end_sample": 1543500,
+          "start_sec": 10.0,
+          "end_sec": 35.0,
+          "duration_sec": 25.0,
+          "n_windows": 4
+        },
+        {
+          "start_sample": 1764000,
+          "end_sample": 3307500,
+          "start_sec": 40.0,
+          "end_sec": 75.0,
+          "duration_sec": 35.0,
+          "n_windows": 6
+        },
+        {
+          "start_sample": 3748500,
+          "end_sample": 4851000,
+          "start_sec": 85.0,
+          "end_sec": 110.0,
+          "duration_sec": 25.0,
+          "n_windows": 4
+        },
+        {
+          "start_sample": 5953500,
+          "end_sample": 7497000,
+          "start_sec": 135.0,
+          "end_sec": 170.0,
+          "duration_sec": 35.0,
+          "n_windows": 6
+        }
+      ],
+      "output_dir": "clean_morin_khuur_v2",
+      "t_total": 192.6
+    },
+    {
+      "file": "_y2N7vjxQD0.wav",
+      "size_mb": 10.11,
+      "status": "vocals_present",
+      "sr": 44100,
+      "duration": 120.22,
+      "lufs": -26.25,
+      "t_bsr": 100.6,
+      "t_htd": 8.6,
+      "t_analysis": 0.0,
+      "n_windows": 23,
+      "window_verdicts": {
+        "vocals_drums_bass_present": 3,
+        "vocals_present": 19,
+        "drums_bass_present": 1
+      },
+      "n_segments": 0,
+      "clean_dur_sec": 0,
+      "segments": [],
+      "t_total": 109.5
+    },
+    {
+      "file": "_YWlCJr7xb0.wav",
+      "size_mb": 4.81,
+      "status": "vocals_present",
+      "sr": 44100,
+      "duration": 57.17,
+      "lufs": -16.79,
+      "t_bsr": 52.0,
+      "t_htd": 4.2,
+      "t_analysis": 5.5,
+      "n_windows": 10,
+      "window_verdicts": {
+        "vocals_present": 6,
+        "no_pitch": 3,
+        "vocals_drums_present": 1
+      },
+      "n_segments": 0,
+      "clean_dur_sec": 0,
+      "segments": [],
+      "t_total": 61.8
+    },
+    {
+      "file": "a-ugjmVWw7E.wav",
+      "size_mb": 3.59,
+      "status": "vocals_present",
+      "sr": 44100,
+      "duration": 42.66,
+      "lufs": -13.86,
+      "t_bsr": 38.8,
+      "t_htd": 3.4,
+      "t_analysis": 0.0,
+      "n_windows": 7,
+      "window_verdicts": {
+        "vocals_present": 4,
+        "vocals_bass_present": 1,
+        "vocals_drums_bass_present": 1,
+        "vocals_drums_present": 1
+      },
+      "n_segments": 0,
+      "clean_dur_sec": 0,
+      "segments": [],
+      "t_total": 42.3
+    },
+    {
+      "file": "a0JMqPMTG1Y.wav",
+      "size_mb": 17.02,
+      "status": "clean",
+      "sr": 44100,
+      "duration": 202.33,
+      "lufs": -19.65,
+      "t_bsr": 169.6,
+      "t_htd": 14.3,
+      "t_analysis": 9.3,
+      "n_windows": 39,
+      "window_verdicts": {
+        "vocals_present": 34,
+        "clean": 5
+      },
+      "n_segments": 1,
+      "clean_dur_sec": 30.0,
+      "segments": [
+        {
+          "start_sample": 5292000,
+          "end_sample": 6615000,
+          "start_sec": 120.0,
+          "end_sec": 150.0,
+          "duration_sec": 30.0,
+          "n_windows": 5
+        }
+      ],
+      "output_dir": "clean_morin_khuur_v2",
+      "t_total": 193.8
+    },
+    {
+      "file": "a40w-JoWjNo.wav",
+      "size_mb": 20.87,
+      "status": "vocals_drums_present",
+      "sr": 44100,
+      "duration": 248.08,
+      "lufs": -30.57,
+      "t_bsr": 208.9,
+      "t_htd": 17.6,
+      "t_analysis": 0.1,
+      "n_windows": 48,
+      "window_verdicts": {
+        "vocals_bass_present": 2,
+        "vocals_drums_present": 43,
+        "vocals_drums_bass_present": 3
+      },
+      "n_segments": 0,
+      "clean_dur_sec": 0,
+      "segments": [],
+      "t_total": 227.2
+    },
+    {
+      "file": "a8jWVGIzRB0.wav",
+      "size_mb": 15.94,
+      "status": "drums_present",
+      "sr": 44100,
+      "duration": 189.53,
+      "lufs": -16.72,
+      "t_bsr": 157.4,
+      "t_htd": 13.5,
+      "t_analysis": 0.0,
+      "n_windows": 36,
+      "window_verdicts": {
+        "drums_present": 25,
+        "vocals_drums_present": 11
+      },
+      "n_segments": 0,
+      "clean_dur_sec": 0,
+      "segments": [],
+      "t_total": 173.0
+    },
+    {
+      "file": "AAIbcxCzl50.wav",
+      "size_mb": 9.8,
+      "status": "drums_bass_present",
+      "sr": 44100,
+      "duration": 116.48,
+      "lufs": -14.04,
+      "t_bsr": 98.5,
+      "t_htd": 8.3,
+      "t_analysis": 0.0,
+      "n_windows": 22,
+      "window_verdicts": {
+        "drums_present": 6,
+        "drums_bass_present": 12,
+        "vocals_drums_bass_present": 4
+      },
+      "n_segments": 0,
+      "clean_dur_sec": 0,
+      "segments": [],
+      "t_total": 107.1
+    },
+    {
+      "file": "AC7r2IP13os.wav",
+      "size_mb": 10.47,
+      "status": "clean",
+      "sr": 44100,
+      "duration": 124.45,
+      "lufs": -14.46,
+      "t_bsr": 105.0,
+      "t_htd": 9.1,
+      "t_analysis": 42.0,
+      "n_windows": 23,
+      "window_verdicts": {
+        "clean": 23
+      },
+      "n_segments": 1,
+      "clean_dur_sec": 120.0,
+      "segments": [
+        {
+          "start_sample": 0,
+          "end_sample": 5292000,
+          "start_sec": 0.0,
+          "end_sec": 120.0,
+          "duration_sec": 120.0,
+          "n_windows": 23
+        }
+      ],
+      "output_dir": "clean_morin_khuur_v2",
+      "t_total": 158.2
+    },
+    {
+      "file": "acPloQ444nk.wav",
+      "size_mb": 22.91,
+      "status": "clean",
+      "sr": 44100,
+      "duration": 272.4,
+      "lufs": -17.17,
+      "t_bsr": 224.7,
+      "t_htd": 19.2,
+      "t_analysis": 63.5,
+      "n_windows": 53,
+      "window_verdicts": {
+        "clean": 32,
+        "bass_present": 6,
+        "vocals_present": 7,
+        "no_pitch": 5,
+        "vocals_bass_present": 3
+      },
+      "n_segments": 5,
+      "clean_dur_sec": 160.0,
+      "segments": [
+        {
+          "start_sample": 0,
+          "end_sample": 882000,
+          "start_sec": 0.0,
+          "end_sec": 20.0,
+          "duration_sec": 20.0,
+          "n_windows": 3
+        },
+        {
+          "start_sample": 2646000,
+          "end_sample": 4851000,
+          "start_sec": 60.0,
+          "end_sec": 110.0,
+          "duration_sec": 50.0,
+          "n_windows": 9
+        },
+        {
+          "start_sample": 6394500,
+          "end_sample": 7938000,
+          "start_sec": 145.0,
+          "end_sec": 180.0,
+          "duration_sec": 35.0,
+          "n_windows": 6
+        },
+        {
+          "start_sample": 9481500,
+          "end_sample": 10804500,
+          "start_sec": 215.0,
+          "end_sec": 245.0,
+          "duration_sec": 30.0,
+          "n_windows": 5
+        },
+        {
+          "start_sample": 10804500,
+          "end_sample": 11907000,
+          "start_sec": 245.0,
+          "end_sec": 270.0,
+          "duration_sec": 25.0,
+          "n_windows": 4
+        }
+      ],
+      "output_dir": "clean_morin_khuur_v2",
+      "t_total": 310.2
+    },
+    {
+      "file": "AFFzktB2wTM.wav",
+      "size_mb": 17.74,
+      "status": "clean",
+      "sr": 44100,
+      "duration": 210.91,
+      "lufs": -13.33,
+      "t_bsr": 170.5,
+      "t_htd": 15.1,
+      "t_analysis": 12.8,
+      "n_windows": 41,
+      "window_verdicts": {
+        "clean": 6,
+        "no_pitch": 1,
+        "drums_bass_present": 32,
+        "vocals_drums_bass_present": 2
+      },
+      "n_segments": 1,
+      "clean_dur_sec": 35.0,
+      "segments": [
+        {
+          "start_sample": 0,
+          "end_sample": 1543500,
+          "start_sec": 0.0,
+          "end_sec": 35.0,
+          "duration_sec": 35.0,
+          "n_windows": 6
+        }
+      ],
+      "output_dir": "clean_morin_khuur_v2",
+      "t_total": 199.1
+    },
+    {
+      "file": "ah0r0w6fKTE.wav",
+      "size_mb": 10.72,
+      "status": "vocals_drums_bass_present",
+      "sr": 44100,
+      "duration": 127.41,
+      "lufs": -12.44,
+      "t_bsr": 103.1,
+      "t_htd": 9.1,
+      "t_analysis": 0.0,
+      "n_windows": 24,
+      "window_verdicts": {
+        "drums_bass_present": 2,
+        "vocals_drums_bass_present": 22
+      },
+      "n_segments": 0,
+      "clean_dur_sec": 0,
+      "segments": [],
+      "t_total": 112.5
+    },
+    {
+      "file": "AhpFLI0QQHI.wav",
+      "size_mb": 9.46,
+      "status": "clean",
+      "sr": 44100,
+      "duration": 112.5,
+      "lufs": -15.33,
+      "t_bsr": 98.2,
+      "t_htd": 8.3,
+      "t_analysis": 31.7,
+      "n_windows": 21,
+      "window_verdicts": {
+        "clean": 13,
+        "no_pitch": 5,
+        "vocals_present": 3
+      },
+      "n_segments": 3,
+      "clean_dur_sec": 75.0,
+      "segments": [
+        {
+          "start_sample": 0,
+          "end_sample": 882000,
+          "start_sec": 0.0,
+          "end_sec": 20.0,
+          "duration_sec": 20.0,
+          "n_windows": 3
+        },
+        {
+          "start_sample": 1984500,
+          "end_sample": 3087000,
+          "start_sec": 45.0,
+          "end_sec": 70.0,
+          "duration_sec": 25.0,
+          "n_windows": 4
+        },
+        {
+          "start_sample": 3528000,
+          "end_sample": 4851000,
+          "start_sec": 80.0,
+          "end_sec": 110.0,
+          "duration_sec": 30.0,
+          "n_windows": 5
+        }
+      ],
+      "output_dir": "clean_morin_khuur_v2",
+      "t_total": 140.3
+    },
+    {
+      "file": "AIy2QeYYsn0.wav",
+      "size_mb": 5.02,
+      "status": "vocals_present",
+      "sr": 44100,
+      "duration": 59.65,
+      "lufs": -21.92,
+      "t_bsr": 49.8,
+      "t_htd": 4.5,
+      "t_analysis": 0.0,
+      "n_windows": 10,
+      "window_verdicts": {
+        "vocals_present": 10
+      },
+      "n_segments": 0,
+      "clean_dur_sec": 0,
+      "segments": [],
+      "t_total": 54.5
+    },
+    {
+      "file": "AJQr1CC-6z4.wav",
+      "size_mb": 49.64,
+      "status": "clean",
+      "sr": 44100,
+      "duration": 590.1,
+      "lufs": -22.9,
+      "t_bsr": 483.7,
+      "t_htd": 41.5,
+      "t_analysis": 93.6,
+      "n_windows": 117,
+      "window_verdicts": {
+        "vocals_drums_present": 8,
+        "vocals_present": 54,
+        "clean": 55
+      },
+      "n_segments": 8,
+      "clean_dur_sec": 305.0,
+      "segments": [
+        {
+          "start_sample": 4189500,
+          "end_sample": 5071500,
+          "start_sec": 95.0,
+          "end_sec": 115.0,
+          "duration_sec": 20.0,
+          "n_windows": 3
+        },
+        {
+          "start_sample": 5292000,
+          "end_sample": 6174000,
+          "start_sec": 120.0,
+          "end_sec": 140.0,
+          "duration_sec": 20.0,
+          "n_windows": 3
+        },
+        {
+          "start_sample": 6615000,
+          "end_sample": 7497000,
+          "start_sec": 150.0,
+          "end_sec": 170.0,
+          "duration_sec": 20.0,
+          "n_windows": 3
+        },
+        {
+          "start_sample": 7717500,
+          "end_sample": 8599500,
+          "start_sec": 175.0,
+          "end_sec": 195.0,
+          "duration_sec": 20.0,
+          "n_windows": 3
+        },
+        {
+          "start_sample": 9040500,
+          "end_sample": 10804500,
+          "start_sec": 205.0,
+          "end_sec": 245.0,
+          "duration_sec": 40.0,
+          "n_windows": 7
+        },
+        {
+          "start_sample": 11466000,
+          "end_sample": 14994000,
+          "start_sec": 260.0,
+          "end_sec": 340.0,
+          "duration_sec": 80.0,
+          "n_windows": 15
+        },
+        {
+          "start_sample": 18081000,
+          "end_sample": 19183500,
+          "start_sec": 410.0,
+          "end_sec": 435.0,
+          "duration_sec": 25.0,
+          "n_windows": 4
+        },
+        {
+          "start_sample": 20065500,
+          "end_sample": 23593500,
+          "start_sec": 455.0,
+          "end_sec": 535.0,
+          "duration_sec": 80.0,
+          "n_windows": 15
+        }
+      ],
+      "output_dir": "clean_morin_khuur_v2",
+      "t_total": 624.0
+    },
+    {
+      "file": "AK-w9VLvQpA.wav",
+      "size_mb": 25.5,
+      "status": "clean",
+      "sr": 44100,
+      "duration": 303.18,
+      "lufs": -11.48,
+      "t_bsr": 241.6,
+      "t_htd": 21.2,
+      "t_analysis": 43.3,
+      "n_windows": 59,
+      "window_verdicts": {
+        "clean": 24,
+        "vocals_present": 30,
+        "vocals_bass_present": 4,
+        "no_pitch": 1
+      },
+      "n_segments": 3,
+      "clean_dur_sec": 130.0,
+      "segments": [
+        {
+          "start_sample": 0,
+          "end_sample": 2425500,
+          "start_sec": 0.0,
+          "end_sec": 55.0,
+          "duration_sec": 55.0,
+          "n_windows": 10
+        },
+        {
+          "start_sample": 4189500,
+          "end_sample": 5292000,
+          "start_sec": 95.0,
+          "end_sec": 120.0,
+          "duration_sec": 25.0,
+          "n_windows": 4
+        },
+        {
+          "start_sample": 7056000,
+          "end_sample": 9261000,
+          "start_sec": 160.0,
+          "end_sec": 210.0,
+          "duration_sec": 50.0,
+          "n_windows": 9
+        }
+      ],
+      "output_dir": "clean_morin_khuur_v2",
+      "t_total": 308.8
+    },
+    {
+      "file": "ALUWtgwj76g.wav",
+      "size_mb": 18.28,
+      "status": "clean",
+      "sr": 44100,
+      "duration": 217.37,
+      "lufs": -14.38,
+      "t_bsr": 178.2,
+      "t_htd": 15.5,
+      "t_analysis": 10.3,
+      "n_windows": 42,
+      "window_verdicts": {
+        "clean": 5,
+        "bass_present": 12,
+        "vocals_bass_present": 23,
+        "vocals_drums_bass_present": 2
+      },
+      "n_segments": 1,
+      "clean_dur_sec": 30.0,
+      "segments": [
+        {
+          "start_sample": 0,
+          "end_sample": 1323000,
+          "start_sec": 0.0,
+          "end_sec": 30.0,
+          "duration_sec": 30.0,
+          "n_windows": 5
+        }
+      ],
+      "output_dir": "clean_morin_khuur_v2",
+      "t_total": 204.6
+    },
+    {
+      "file": "ANd1V2X8jWU.wav",
+      "size_mb": 26.69,
+      "status": "clean",
+      "sr": 44100,
+      "duration": 317.3,
+      "lufs": -17.95,
+      "t_bsr": 259.6,
+      "t_htd": 22.4,
+      "t_analysis": 18.4,
+      "n_windows": 62,
+      "window_verdicts": {
+        "no_pitch": 6,
+        "clean": 4,
+        "vocals_present": 35,
+        "vocals_bass_present": 17
+      },
+      "n_segments": 1,
+      "clean_dur_sec": 20.0,
+      "segments": [
+        {
+          "start_sample": 220500,
+          "end_sample": 1102500,
+          "start_sec": 5.0,
+          "end_sec": 25.0,
+          "duration_sec": 20.0,
+          "n_windows": 3
+        }
+      ],
+      "output_dir": "clean_morin_khuur_v2",
+      "t_total": 301.7
+    },
+    {
+      "file": "aP5eLXvn7no.wav",
+      "size_mb": 18.02,
+      "status": "vocals_present",
+      "sr": 44100,
+      "duration": 214.29,
+      "lufs": -16.67,
+      "t_bsr": 174.1,
+      "t_htd": 15.2,
+      "t_analysis": 21.3,
+      "n_windows": 41,
+      "window_verdicts": {
+        "vocals_drums_present": 6,
+        "vocals_present": 21,
+        "no_pitch": 12,
+        "drums_present": 2
+      },
+      "n_segments": 0,
+      "clean_dur_sec": 0,
+      "segments": [],
+      "t_total": 211.1
+    },
+    {
+      "file": "APrE4qtYvj0.wav",
+      "size_mb": 39.45,
+      "status": "clean",
+      "sr": 44100,
+      "duration": 469.01,
+      "lufs": -23.38,
+      "t_bsr": 382.8,
+      "t_htd": 33.3,
+      "t_analysis": 16.2,
+      "n_windows": 92,
+      "window_verdicts": {
+        "vocals_present": 82,
+        "vocals_drums_present": 1,
+        "clean": 9
+      },
+      "n_segments": 1,
+      "clean_dur_sec": 20.0,
+      "segments": [
+        {
+          "start_sample": 1764000,
+          "end_sample": 2646000,
+          "start_sec": 40.0,
+          "end_sec": 60.0,
+          "duration_sec": 20.0,
+          "n_windows": 3
+        }
+      ],
+      "output_dir": "clean_morin_khuur_v2",
+      "t_total": 433.7
+    },
+    {
+      "file": "aqDBG3Oe9PA.wav",
+      "size_mb": 50.05,
+      "status": "clean",
+      "sr": 44100,
+      "duration": 595.01,
+      "lufs": -21.45,
+      "t_bsr": 488.9,
+      "t_htd": 41.9,
+      "t_analysis": 31.2,
+      "n_windows": 118,
+      "window_verdicts": {
+        "clean": 16,
+        "vocals_present": 28,
+        "vocals_drums_bass_present": 38,
+        "vocals_drums_present": 35,
+        "no_pitch": 1
+      },
+      "n_segments": 1,
+      "clean_dur_sec": 75.0,
+      "segments": [
+        {
+          "start_sample": 0,
+          "end_sample": 3307500,
+          "start_sec": 0.0,
+          "end_sec": 75.0,
+          "duration_sec": 75.0,
+          "n_windows": 14
+        }
+      ],
+      "output_dir": "clean_morin_khuur_v2",
+      "t_total": 563.9
+    },
+    {
+      "file": "Ar7Bse_RU4A.wav",
+      "size_mb": 32.38,
+      "status": "fragments_only",
+      "sr": 44100,
+      "duration": 384.95,
+      "lufs": -22.8,
+      "t_bsr": 316.7,
+      "t_htd": 27.0,
+      "t_analysis": 38.6,
+      "n_windows": 75,
+      "window_verdicts": {
+        "no_pitch": 15,
+        "clean": 7,
+        "bass_present": 49,
+        "drums_present": 3,
+        "drums_bass_present": 1
+      },
+      "n_segments": 0,
+      "clean_dur_sec": 0,
+      "segments": [],
+      "t_total": 383.1
+    },
+    {
+      "file": "AsLnwyKYPug.wav",
+      "size_mb": 12.43,
+      "status": "no_pitch",
+      "sr": 44100,
+      "duration": 147.73,
+      "lufs": -26.6,
+      "t_bsr": 120.6,
+      "t_htd": 10.6,
+      "t_analysis": 38.3,
+      "n_windows": 28,
+      "window_verdicts": {
+        "vocals_present": 4,
+        "no_pitch": 22,
+        "bass_present": 2
+      },
+      "n_segments": 0,
+      "clean_dur_sec": 0,
+      "segments": [],
+      "t_total": 171.3
+    },
+    {
+      "file": "AuAjfFpejDU.wav",
+      "size_mb": 5.13,
+      "status": "drums_present",
+      "sr": 44100,
+      "duration": 61.01,
+      "lufs": -17.24,
+      "t_bsr": 49.4,
+      "t_htd": 4.5,
+      "t_analysis": 0.0,
+      "n_windows": 11,
+      "window_verdicts": {
+        "drums_bass_present": 2,
+        "drums_present": 8,
+        "vocals_drums_present": 1
+      },
+      "n_segments": 0,
+      "clean_dur_sec": 0,
+      "segments": [],
+      "t_total": 55.7
+    },
+    {
+      "file": "AUMPP-LYERg.wav",
+      "size_mb": 24.58,
+      "status": "clean",
+      "sr": 44100,
+      "duration": 292.22,
+      "lufs": -23.81,
+      "t_bsr": 240.0,
+      "t_htd": 20.5,
+      "t_analysis": 85.4,
+      "n_windows": 57,
+      "window_verdicts": {
+        "clean": 40,
+        "vocals_present": 7,
+        "no_pitch": 10
+      },
+      "n_segments": 4,
+      "clean_dur_sec": 195.0,
+      "segments": [
+        {
+          "start_sample": 0,
+          "end_sample": 1543500,
+          "start_sec": 0.0,
+          "end_sec": 35.0,
+          "duration_sec": 35.0,
+          "n_windows": 6
+        },
+        {
+          "start_sample": 1764000,
+          "end_sample": 4410000,
+          "start_sec": 40.0,
+          "end_sec": 100.0,
+          "duration_sec": 60.0,
+          "n_windows": 11
+        },
+        {
+          "start_sample": 7056000,
+          "end_sample": 9040500,
+          "start_sec": 160.0,
+          "end_sec": 205.0,
+          "duration_sec": 45.0,
+          "n_windows": 8
+        },
+        {
+          "start_sample": 10363500,
+          "end_sample": 12789000,
+          "start_sec": 235.0,
+          "end_sec": 290.0,
+          "duration_sec": 55.0,
+          "n_windows": 10
+        }
+      ],
+      "output_dir": "clean_morin_khuur_v2",
+      "t_total": 350.1
+    },
+    {
+      "file": "AVjJuvMWZf0.wav",
+      "size_mb": 12.75,
+      "status": "clean",
+      "sr": 44100,
+      "duration": 151.56,
+      "lufs": -17.41,
+      "t_bsr": 118.2,
+      "t_htd": 10.5,
+      "t_analysis": 18.0,
+      "n_windows": 29,
+      "window_verdicts": {
+        "silent": 1,
+        "no_pitch": 2,
+        "clean": 8,
+        "vocals_present": 18
+      },
+      "n_segments": 2,
+      "clean_dur_sec": 45.0,
+      "segments": [
+        {
+          "start_sample": 1764000,
+          "end_sample": 2866500,
+          "start_sec": 40.0,
+          "end_sec": 65.0,
+          "duration_sec": 25.0,
+          "n_windows": 4
+        },
+        {
+          "start_sample": 4189500,
+          "end_sample": 5071500,
+          "start_sec": 95.0,
+          "end_sec": 115.0,
+          "duration_sec": 20.0,
+          "n_windows": 3
+        }
+      ],
+      "output_dir": "clean_morin_khuur_v2",
+      "t_total": 147.4
+    },
+    {
+      "file": "aZfBYs3jXdU.wav",
+      "size_mb": 24.74,
+      "status": "fragments_only",
+      "sr": 44100,
+      "duration": 294.09,
+      "lufs": -16.34,
+      "t_bsr": 238.3,
+      "t_htd": 20.8,
+      "t_analysis": 3.8,
+      "n_windows": 57,
+      "window_verdicts": {
+        "vocals_drums_present": 26,
+        "vocals_present": 29,
+        "clean": 2
+      },
+      "n_segments": 0,
+      "clean_dur_sec": 0,
+      "segments": [],
+      "t_total": 263.5
+    },
+    {
+      "file": "b-NySgLCHfs.wav",
+      "size_mb": 19.45,
+      "status": "clean",
+      "sr": 44100,
+      "duration": 231.18,
+      "lufs": -22.69,
+      "t_bsr": 189.0,
+      "t_htd": 16.3,
+      "t_analysis": 78.7,
+      "n_windows": 45,
+      "window_verdicts": {
+        "clean": 45
+      },
+      "n_segments": 1,
+      "clean_dur_sec": 230.0,
+      "segments": [
+        {
+          "start_sample": 0,
+          "end_sample": 10143000,
+          "start_sec": 0.0,
+          "end_sec": 230.0,
+          "duration_sec": 230.0,
+          "n_windows": 45
+        }
+      ],
+      "output_dir": "clean_morin_khuur_v2",
+      "t_total": 286.7
+    },
+    {
+      "file": "B4IZY2tvdK0.wav",
+      "size_mb": 13.42,
+      "status": "clean",
+      "sr": 44100,
+      "duration": 159.51,
+      "lufs": -18.37,
+      "t_bsr": 124.7,
+      "t_htd": 11.3,
+      "t_analysis": 50.4,
+      "n_windows": 30,
+      "window_verdicts": {
+        "clean": 29,
+        "vocals_present": 1
+      },
+      "n_segments": 1,
+      "clean_dur_sec": 150.0,
+      "segments": [
+        {
+          "start_sample": 0,
+          "end_sample": 6615000,
+          "start_sec": 0.0,
+          "end_sec": 150.0,
+          "duration_sec": 150.0,
+          "n_windows": 29
+        }
+      ],
+      "output_dir": "clean_morin_khuur_v2",
+      "t_total": 186.9
+    },
+    {
+      "file": "b8UgItMlWC8.wav",
+      "size_mb": 15.02,
+      "status": "fragments_only",
+      "sr": 44100,
+      "duration": 178.6,
+      "lufs": -30.45,
+      "t_bsr": 145.1,
+      "t_htd": 12.6,
+      "t_analysis": 34.3,
+      "n_windows": 34,
+      "window_verdicts": {
+        "drums_bass_present": 2,
+        "no_pitch": 17,
+        "clean": 2,
+        "vocals_present": 6,
+        "bass_present": 2,
+        "drums_present": 3,
+        "vocals_bass_present": 2
+      },
+      "n_segments": 0,
+      "clean_dur_sec": 0,
+      "segments": [],
+      "t_total": 192.4
+    },
+    {
+      "file": "BaAe9USW0-o.wav",
+      "size_mb": 12.98,
+      "status": "clean",
+      "sr": 44100,
+      "duration": 154.32,
+      "lufs": -17.98,
+      "t_bsr": 126.4,
+      "t_htd": 11.1,
+      "t_analysis": 51.0,
+      "n_windows": 29,
+      "window_verdicts": {
+        "clean": 25,
+        "no_pitch": 4
+      },
+      "n_segments": 3,
+      "clean_dur_sec": 140.0,
+      "segments": [
+        {
+          "start_sample": 0,
+          "end_sample": 1102500,
+          "start_sec": 0.0,
+          "end_sec": 25.0,
+          "duration_sec": 25.0,
+          "n_windows": 4
+        },
+        {
+          "start_sample": 1323000,
+          "end_sample": 5512500,
+          "start_sec": 30.0,
+          "end_sec": 125.0,
+          "duration_sec": 95.0,
+          "n_windows": 18
+        },
+        {
+          "start_sample": 5733000,
+          "end_sample": 6615000,
+          "start_sec": 130.0,
+          "end_sec": 150.0,
+          "duration_sec": 20.0,
+          "n_windows": 3
+        }
+      ],
+      "output_dir": "clean_morin_khuur_v2",
+      "t_total": 190.7
+    },
+    {
+      "file": "Bf--sgiCTkA.wav",
+      "size_mb": 11.08,
+      "status": "fragments_only",
+      "sr": 44100,
+      "duration": 131.7,
+      "lufs": -24.96,
+      "t_bsr": 106.2,
+      "t_htd": 9.4,
+      "t_analysis": 10.8,
+      "n_windows": 25,
+      "window_verdicts": {
+        "vocals_drums_present": 13,
+        "vocals_present": 6,
+        "clean": 4,
+        "no_pitch": 2
+      },
+      "n_segments": 0,
+      "clean_dur_sec": 0,
+      "segments": [],
+      "t_total": 126.9
+    },
+    {
+      "file": "BhreiIhFmqM.wav",
+      "size_mb": 20.48,
+      "status": "clean",
+      "sr": 44100,
+      "duration": 243.5,
+      "lufs": -23.28,
+      "t_bsr": 199.9,
+      "t_htd": 17.2,
+      "t_analysis": 11.4,
+      "n_windows": 47,
+      "window_verdicts": {
+        "clean": 5,
+        "vocals_present": 41,
+        "no_pitch": 1
+      },
+      "n_segments": 1,
+      "clean_dur_sec": 25.0,
+      "segments": [
+        {
+          "start_sample": 0,
+          "end_sample": 1102500,
+          "start_sec": 0.0,
+          "end_sec": 25.0,
+          "duration_sec": 25.0,
+          "n_windows": 4
+        }
+      ],
+      "output_dir": "clean_morin_khuur_v2",
+      "t_total": 229.1
+    },
+    {
+      "file": "bIEoTFrfWKY.wav",
+      "size_mb": 4.84,
+      "status": "clean",
+      "sr": 44100,
+      "duration": 57.52,
+      "lufs": -25.0,
+      "t_bsr": 51.4,
+      "t_htd": 4.2,
+      "t_analysis": 11.3,
+      "n_windows": 10,
+      "window_verdicts": {
+        "vocals_present": 4,
+        "clean": 6
+      },
+      "n_segments": 1,
+      "clean_dur_sec": 25.0,
+      "segments": [
+        {
+          "start_sample": 1323000,
+          "end_sample": 2425500,
+          "start_sec": 30.0,
+          "end_sec": 55.0,
+          "duration_sec": 25.0,
+          "n_windows": 4
+        }
+      ],
+      "output_dir": "clean_morin_khuur_v2",
+      "t_total": 68.9
+    },
+    {
+      "file": "BMGwQH_uA60.wav",
+      "size_mb": 12.39,
+      "status": "fragments_only",
+      "sr": 44100,
+      "duration": 147.26,
+      "lufs": -18.91,
+      "t_bsr": 122.1,
+      "t_htd": 10.6,
+      "t_analysis": 19.1,
+      "n_windows": 28,
+      "window_verdicts": {
+        "vocals_present": 5,
+        "clean": 3,
+        "no_pitch": 7,
+        "drums_present": 6,
+        "vocals_drums_present": 7
+      },
+      "n_segments": 0,
+      "clean_dur_sec": 0,
+      "segments": [],
+      "t_total": 152.2
+    },
+    {
+      "file": "bMnIzfNKmc8.wav",
+      "size_mb": 43.03,
+      "status": "clean",
+      "sr": 44100,
+      "duration": 511.58,
+      "lufs": -23.62,
+      "t_bsr": 415.6,
+      "t_htd": 36.2,
+      "t_analysis": 20.0,
+      "n_windows": 101,
+      "window_verdicts": {
+        "vocals_present": 87,
+        "clean": 11,
+        "vocals_bass_present": 3
+      },
+      "n_segments": 2,
+      "clean_dur_sec": 55.0,
+      "segments": [
+        {
+          "start_sample": 4851000,
+          "end_sample": 5953500,
+          "start_sec": 110.0,
+          "end_sec": 135.0,
+          "duration_sec": 25.0,
+          "n_windows": 4
+        },
+        {
+          "start_sample": 7276500,
+          "end_sample": 8599500,
+          "start_sec": 165.0,
+          "end_sec": 195.0,
+          "duration_sec": 30.0,
+          "n_windows": 5
+        }
+      ],
+      "output_dir": "clean_morin_khuur_v2",
+      "t_total": 473.1
+    },
+    {
+      "file": "bnOveWPMTqc.wav",
+      "size_mb": 24.16,
+      "status": "clean",
+      "sr": 44100,
+      "duration": 287.21,
+      "lufs": -17.08,
+      "t_bsr": 232.9,
+      "t_htd": 20.3,
+      "t_analysis": 35.3,
+      "n_windows": 56,
+      "window_verdicts": {
+        "clean": 19,
+        "bass_present": 31,
+        "vocals_bass_present": 4,
+        "vocals_present": 1,
+        "no_pitch": 1
+      },
+      "n_segments": 2,
+      "clean_dur_sec": 55.0,
+      "segments": [
+        {
+          "start_sample": 0,
+          "end_sample": 1543500,
+          "start_sec": 0.0,
+          "end_sec": 35.0,
+          "duration_sec": 35.0,
+          "n_windows": 6
+        },
+        {
+          "start_sample": 6174000,
+          "end_sample": 7056000,
+          "start_sec": 140.0,
+          "end_sec": 160.0,
+          "duration_sec": 20.0,
+          "n_windows": 3
+        }
+      ],
+      "output_dir": "clean_morin_khuur_v2",
+      "t_total": 289.3
+    },
+    {
+      "file": "BNWvDOlNUEM.wav",
+      "size_mb": 20.61,
+      "status": "clean",
+      "sr": 44100,
+      "duration": 245.02,
+      "lufs": -12.62,
+      "t_bsr": 199.0,
+      "t_htd": 17.1,
+      "t_analysis": 77.8,
+      "n_windows": 48,
+      "window_verdicts": {
+        "no_pitch": 39,
+        "clean": 6,
+        "drums_present": 3
+      },
+      "n_segments": 1,
+      "clean_dur_sec": 25.0,
+      "segments": [
+        {
+          "start_sample": 5512500,
+          "end_sample": 6615000,
+          "start_sec": 125.0,
+          "end_sec": 150.0,
+          "duration_sec": 25.0,
+          "n_windows": 4
+        }
+      ],
+      "output_dir": "clean_morin_khuur_v2",
+      "t_total": 296.2
+    },
+    {
+      "file": "BoBHP0rem90.wav",
+      "size_mb": 15.19,
+      "status": "fragments_only",
+      "sr": 44100,
+      "duration": 180.64,
+      "lufs": -18.91,
+      "t_bsr": 144.1,
+      "t_htd": 12.6,
+      "t_analysis": 3.6,
+      "n_windows": 35,
+      "window_verdicts": {
+        "vocals_drums_bass_present": 12,
+        "vocals_drums_present": 3,
+        "vocals_present": 18,
+        "clean": 1,
+        "no_pitch": 1
+      },
+      "n_segments": 0,
+      "clean_dur_sec": 0,
+      "segments": [],
+      "t_total": 160.7
+    },
+    {
+      "file": "BrMGZ-P5o4k.wav",
+      "size_mb": 15.85,
+      "status": "clean",
+      "sr": 44100,
+      "duration": 188.45,
+      "lufs": -19.37,
+      "t_bsr": 155.6,
+      "t_htd": 13.5,
+      "t_analysis": 48.2,
+      "n_windows": 36,
+      "window_verdicts": {
+        "vocals_present": 8,
+        "clean": 28
+      },
+      "n_segments": 2,
+      "clean_dur_sec": 150.0,
+      "segments": [
+        {
+          "start_sample": 441000,
+          "end_sample": 2205000,
+          "start_sec": 10.0,
+          "end_sec": 50.0,
+          "duration_sec": 40.0,
+          "n_windows": 7
+        },
+        {
+          "start_sample": 3307500,
+          "end_sample": 8158500,
+          "start_sec": 75.0,
+          "end_sec": 185.0,
+          "duration_sec": 110.0,
+          "n_windows": 21
+        }
+      ],
+      "output_dir": "clean_morin_khuur_v2",
+      "t_total": 219.7
+    },
+    {
+      "file": "BrSQFfb-0yU.wav",
+      "size_mb": 22.22,
+      "status": "clean",
+      "sr": 44100,
+      "duration": 264.2,
+      "lufs": -19.26,
+      "t_bsr": 217.9,
+      "t_htd": 18.7,
+      "t_analysis": 78.7,
+      "n_windows": 51,
+      "window_verdicts": {
+        "clean": 31,
+        "vocals_present": 4,
+        "no_pitch": 15,
+        "drums_present": 1
+      },
+      "n_segments": 4,
+      "clean_dur_sec": 160.0,
+      "segments": [
+        {
+          "start_sample": 1323000,
+          "end_sample": 2866500,
+          "start_sec": 30.0,
+          "end_sec": 65.0,
+          "duration_sec": 35.0,
+          "n_windows": 6
+        },
+        {
+          "start_sample": 3087000,
+          "end_sample": 5512500,
+          "start_sec": 70.0,
+          "end_sec": 125.0,
+          "duration_sec": 55.0,
+          "n_windows": 10
+        },
+        {
+          "start_sample": 5733000,
+          "end_sample": 6615000,
+          "start_sec": 130.0,
+          "end_sec": 150.0,
+          "duration_sec": 20.0,
+          "n_windows": 3
+        },
+        {
+          "start_sample": 9261000,
+          "end_sample": 11466000,
+          "start_sec": 210.0,
+          "end_sec": 260.0,
+          "duration_sec": 50.0,
+          "n_windows": 9
+        }
+      ],
+      "output_dir": "clean_morin_khuur_v2",
+      "t_total": 318.1
+    },
+    {
+      "file": "bTo6NkbJlGI.wav",
+      "size_mb": 23.17,
+      "status": "vocals_present",
+      "sr": 44100,
+      "duration": 275.42,
+      "lufs": -10.47,
+      "t_bsr": 221.9,
+      "t_htd": 19.4,
+      "t_analysis": 0.1,
+      "n_windows": 54,
+      "window_verdicts": {
+        "vocals_present": 50,
+        "vocals_drums_present": 4
+      },
+      "n_segments": 0,
+      "clean_dur_sec": 0,
+      "segments": [],
+      "t_total": 242.0
+    },
+    {
+      "file": "bvw7aOtdGbs.wav",
+      "size_mb": 5.92,
+      "status": "vocals_present",
+      "sr": 44100,
+      "duration": 70.43,
+      "lufs": -24.7,
+      "t_bsr": 58.9,
+      "t_htd": 5.4,
+      "t_analysis": 0.0,
+      "n_windows": 13,
+      "window_verdicts": {
+        "vocals_present": 8,
+        "vocals_drums_present": 4,
+        "vocals_bass_present": 1
+      },
+      "n_segments": 0,
+      "clean_dur_sec": 0,
+      "segments": [],
+      "t_total": 64.5
+    },
+    {
+      "file": "bwDz90nSFkA.wav",
+      "size_mb": 39.74,
+      "status": "vocals_drums_bass_present",
+      "sr": 44100,
+      "duration": 472.48,
+      "lufs": -10.64,
+      "t_bsr": 391.6,
+      "t_htd": 33.2,
+      "t_analysis": 0.1,
+      "n_windows": 93,
+      "window_verdicts": {
+        "vocals_drums_present": 15,
+        "vocals_drums_bass_present": 75,
+        "drums_bass_present": 3
+      },
+      "n_segments": 0,
+      "clean_dur_sec": 0,
+      "segments": [],
+      "t_total": 427.6
+    },
+    {
+      "file": "bWK2otIx-lc.wav",
+      "size_mb": 12.54,
+      "status": "clean",
+      "sr": 44100,
+      "duration": 149.08,
+      "lufs": -26.94,
+      "t_bsr": 124.5,
+      "t_htd": 10.7,
+      "t_analysis": 47.2,
+      "n_windows": 28,
+      "window_verdicts": {
+        "clean": 27,
+        "vocals_present": 1
+      },
+      "n_segments": 1,
+      "clean_dur_sec": 130.0,
+      "segments": [
+        {
+          "start_sample": 661500,
+          "end_sample": 6394500,
+          "start_sec": 15.0,
+          "end_sec": 145.0,
+          "duration_sec": 130.0,
+          "n_windows": 25
+        }
+      ],
+      "output_dir": "clean_morin_khuur_v2",
+      "t_total": 184.7
+    },
+    {
+      "file": "BWKpGRqgxqA.wav",
+      "size_mb": 10.22,
+      "status": "clean",
+      "sr": 44100,
+      "duration": 121.56,
+      "lufs": -15.97,
+      "t_bsr": 100.4,
+      "t_htd": 8.6,
+      "t_analysis": 39.5,
+      "n_windows": 23,
+      "window_verdicts": {
+        "clean": 23
+      },
+      "n_segments": 1,
+      "clean_dur_sec": 120.0,
+      "segments": [
+        {
+          "start_sample": 0,
+          "end_sample": 5292000,
+          "start_sec": 0.0,
+          "end_sec": 120.0,
+          "duration_sec": 120.0,
+          "n_windows": 23
+        }
+      ],
+      "output_dir": "clean_morin_khuur_v2",
+      "t_total": 150.8
+    },
+    {
+      "file": "bWy-Pn9aswY.wav",
+      "size_mb": 22.02,
+      "status": "clean",
+      "sr": 44100,
+      "duration": 261.78,
+      "lufs": -27.16,
+      "t_bsr": 210.5,
+      "t_htd": 18.3,
+      "t_analysis": 29.9,
+      "n_windows": 51,
+      "window_verdicts": {
+        "drums_present": 4,
+        "bass_present": 1,
+        "clean": 15,
+        "vocals_drums_present": 11,
+        "vocals_drums_bass_present": 3,
+        "vocals_present": 15,
+        "no_pitch": 2
+      },
+      "n_segments": 1,
+      "clean_dur_sec": 70.0,
+      "segments": [
+        {
+          "start_sample": 661500,
+          "end_sample": 3748500,
+          "start_sec": 15.0,
+          "end_sec": 85.0,
+          "duration_sec": 70.0,
+          "n_windows": 13
+        }
+      ],
+      "output_dir": "clean_morin_khuur_v2",
+      "t_total": 259.8
+    },
+    {
+      "file": "ByBSkUuG348.wav",
+      "size_mb": 21.73,
+      "status": "vocals_present",
+      "sr": 44100,
+      "duration": 258.39,
+      "lufs": -19.34,
+      "t_bsr": 211.9,
+      "t_htd": 18.3,
+      "t_analysis": 1.9,
+      "n_windows": 50,
+      "window_verdicts": {
+        "drums_present": 1,
+        "no_pitch": 1,
+        "vocals_present": 48
+      },
+      "n_segments": 0,
+      "clean_dur_sec": 0,
+      "segments": [],
+      "t_total": 232.7
+    },
+    {
+      "file": "c4WrkIiYRkA.wav",
+      "size_mb": 12.24,
+      "status": "clean",
+      "sr": 44100,
+      "duration": 145.5,
+      "lufs": -18.66,
+      "t_bsr": 124.1,
+      "t_htd": 10.3,
+      "t_analysis": 28.4,
+      "n_windows": 28,
+      "window_verdicts": {
+        "clean": 10,
+        "bass_present": 10,
+        "no_pitch": 6,
+        "vocals_present": 2
+      },
+      "n_segments": 3,
+      "clean_dur_sec": 60.0,
+      "segments": [
+        {
+          "start_sample": 1102500,
+          "end_sample": 1984500,
+          "start_sec": 25.0,
+          "end_sec": 45.0,
+          "duration_sec": 20.0,
+          "n_windows": 3
+        },
+        {
+          "start_sample": 1984500,
+          "end_sample": 2866500,
+          "start_sec": 45.0,
+          "end_sec": 65.0,
+          "duration_sec": 20.0,
+          "n_windows": 3
+        },
+        {
+          "start_sample": 5512500,
+          "end_sample": 6394500,
+          "start_sec": 125.0,
+          "end_sec": 145.0,
+          "duration_sec": 20.0,
+          "n_windows": 3
+        }
+      ],
+      "output_dir": "clean_morin_khuur_v2",
+      "t_total": 163.8
+    },
+    {
+      "file": "C7z_x0dVgfo.wav",
+      "size_mb": 23.05,
+      "status": "clean",
+      "sr": 44100,
+      "duration": 274.03,
+      "lufs": -15.04,
+      "t_bsr": 225.4,
+      "t_htd": 19.1,
+      "t_analysis": 33.6,
+      "n_windows": 53,
+      "window_verdicts": {
+        "vocals_drums_present": 6,
+        "vocals_present": 2,
+        "drums_present": 8,
+        "no_pitch": 9,
+        "bass_present": 2,
+        "clean": 10,
+        "drums_bass_present": 15,
+        "vocals_bass_present": 1
+      },
+      "n_segments": 1,
+      "clean_dur_sec": 55.0,
+      "segments": [
+        {
+          "start_sample": 5071500,
+          "end_sample": 7497000,
+          "start_sec": 115.0,
+          "end_sec": 170.0,
+          "duration_sec": 55.0,
+          "n_windows": 10
+        }
+      ],
+      "output_dir": "clean_morin_khuur_v2",
+      "t_total": 279.2
+    },
+    {
+      "file": "c88DO6jkhfo.wav",
+      "size_mb": 9.33,
+      "status": "clean",
+      "sr": 44100,
+      "duration": 110.97,
+      "lufs": -14.22,
+      "t_bsr": 88.4,
+      "t_htd": 7.8,
+      "t_analysis": 21.0,
+      "n_windows": 21,
+      "window_verdicts": {
+        "vocals_present": 9,
+        "no_pitch": 5,
+        "clean": 7
+      },
+      "n_segments": 1,
+      "clean_dur_sec": 30.0,
+      "segments": [
+        {
+          "start_sample": 1543500,
+          "end_sample": 2866500,
+          "start_sec": 35.0,
+          "end_sec": 65.0,
+          "duration_sec": 30.0,
+          "n_windows": 5
+        }
+      ],
+      "output_dir": "clean_morin_khuur_v2",
+      "t_total": 119.2
+    },
+    {
+      "file": "c90psUs28w8.wav",
+      "size_mb": 12.23,
+      "status": "clean",
+      "sr": 44100,
+      "duration": 145.36,
+      "lufs": -24.13,
+      "t_bsr": 120.7,
+      "t_htd": 10.2,
+      "t_analysis": 36.4,
+      "n_windows": 28,
+      "window_verdicts": {
+        "vocals_drums_present": 2,
+        "vocals_present": 4,
+        "clean": 20,
+        "no_pitch": 1,
+        "drums_present": 1
+      },
+      "n_segments": 2,
+      "clean_dur_sec": 110.0,
+      "segments": [
+        {
+          "start_sample": 882000,
+          "end_sample": 2425500,
+          "start_sec": 20.0,
+          "end_sec": 55.0,
+          "duration_sec": 35.0,
+          "n_windows": 6
+        },
+        {
+          "start_sample": 2866500,
+          "end_sample": 6174000,
+          "start_sec": 65.0,
+          "end_sec": 140.0,
+          "duration_sec": 75.0,
+          "n_windows": 14
+        }
+      ],
+      "output_dir": "clean_morin_khuur_v2",
+      "t_total": 169.6
+    },
+    {
+      "file": "c_Z6MTHjRwk.wav",
+      "size_mb": 3.63,
+      "status": "drums_present",
+      "sr": 44100,
+      "duration": 43.15,
+      "lufs": -14.22,
+      "t_bsr": 37.2,
+      "t_htd": 3.3,
+      "t_analysis": 0.0,
+      "n_windows": 7,
+      "window_verdicts": {
+        "drums_present": 5,
+        "vocals_drums_present": 2
+      },
+      "n_segments": 0,
+      "clean_dur_sec": 0,
+      "segments": [],
+      "t_total": 40.7
+    },
+    {
+      "file": "CaEc6NeygdQ.wav",
+      "size_mb": 5.31,
+      "status": "clean",
+      "sr": 44100,
+      "duration": 63.1,
+      "lufs": -20.2,
+      "t_bsr": 51.1,
+      "t_htd": 4.6,
+      "t_analysis": 19.1,
+      "n_windows": 11,
+      "window_verdicts": {
+        "clean": 11
+      },
+      "n_segments": 1,
+      "clean_dur_sec": 60.0,
+      "segments": [
+        {
+          "start_sample": 0,
+          "end_sample": 2646000,
+          "start_sec": 0.0,
+          "end_sec": 60.0,
+          "duration_sec": 60.0,
+          "n_windows": 11
+        }
+      ],
+      "output_dir": "clean_morin_khuur_v2",
+      "t_total": 78.3
+    },
+    {
+      "file": "cBnlbeRp50Y.wav",
+      "size_mb": 21.55,
+      "status": "clean",
+      "sr": 44100,
+      "duration": 256.21,
+      "lufs": -16.2,
+      "t_bsr": 211.9,
+      "t_htd": 17.9,
+      "t_analysis": 9.2,
+      "n_windows": 50,
+      "window_verdicts": {
+        "clean": 5,
+        "vocals_drums_present": 4,
+        "vocals_drums_bass_present": 37,
+        "drums_present": 4
+      },
+      "n_segments": 1,
+      "clean_dur_sec": 30.0,
+      "segments": [
+        {
+          "start_sample": 0,
+          "end_sample": 1323000,
+          "start_sec": 0.0,
+          "end_sec": 30.0,
+          "duration_sec": 30.0,
+          "n_windows": 5
+        }
+      ],
+      "output_dir": "clean_morin_khuur_v2",
+      "t_total": 239.6
+    },
+    {
+      "file": "CgMw070_Wn4.wav",
+      "size_mb": 31.37,
+      "status": "fragments_only",
+      "sr": 44100,
+      "duration": 372.89,
+      "lufs": -16.17,
+      "t_bsr": 307.0,
+      "t_htd": 26.3,
+      "t_analysis": 89.4,
+      "n_windows": 73,
+      "window_verdicts": {
+        "vocals_present": 19,
+        "clean": 13,
+        "no_pitch": 40,
+        "drums_present": 1
+      },
+      "n_segments": 0,
+      "clean_dur_sec": 0,
+      "segments": [],
+      "t_total": 423.6
+    },
+    {
+      "file": "CHcTNz1H8XQ.wav",
+      "size_mb": 66.93,
+      "status": "clean",
+      "sr": 44100,
+      "duration": 795.7,
+      "lufs": -22.53,
+      "t_bsr": 647.3,
+      "t_htd": 56.8,
+      "t_analysis": 59.8,
+      "n_windows": 158,
+      "window_verdicts": {
+        "vocals_present": 123,
+        "clean": 35
+      },
+      "n_segments": 4,
+      "clean_dur_sec": 175.0,
+      "segments": [
+        {
+          "start_sample": 9922500,
+          "end_sample": 12348000,
+          "start_sec": 225.0,
+          "end_sec": 280.0,
+          "duration_sec": 55.0,
+          "n_windows": 10
+        },
+        {
+          "start_sample": 24034500,
+          "end_sample": 24916500,
+          "start_sec": 545.0,
+          "end_sec": 565.0,
+          "duration_sec": 20.0,
+          "n_windows": 3
+        },
+        {
+          "start_sample": 26239500,
+          "end_sample": 29767500,
+          "start_sec": 595.0,
+          "end_sec": 675.0,
+          "duration_sec": 80.0,
+          "n_windows": 15
+        },
+        {
+          "start_sample": 30870000,
+          "end_sample": 31752000,
+          "start_sec": 700.0,
+          "end_sec": 720.0,
+          "duration_sec": 20.0,
+          "n_windows": 3
+        }
+      ],
+      "output_dir": "clean_morin_khuur_v2",
+      "t_total": 769.3
+    },
+    {
+      "file": "cHrGNFT9-Ng.wav",
+      "size_mb": 12.77,
+      "status": "fragments_only",
+      "sr": 44100,
+      "duration": 151.85,
+      "lufs": -14.51,
+      "t_bsr": 119.2,
+      "t_htd": 11.1,
+      "t_analysis": 3.6,
+      "n_windows": 29,
+      "window_verdicts": {
+        "vocals_present": 25,
+        "vocals_drums_present": 2,
+        "clean": 2
+      },
+      "n_segments": 0,
+      "clean_dur_sec": 0,
+      "segments": [],
+      "t_total": 134.3
+    },
+    {
+      "file": "Cj73VxL9_hI.wav",
+      "size_mb": 9.23,
+      "status": "clean",
+      "sr": 44100,
+      "duration": 109.78,
+      "lufs": -23.0,
+      "t_bsr": 91.1,
+      "t_htd": 7.9,
+      "t_analysis": 29.7,
+      "n_windows": 20,
+      "window_verdicts": {
+        "vocals_present": 3,
+        "clean": 15,
+        "no_pitch": 2
+      },
+      "n_segments": 1,
+      "clean_dur_sec": 70.0,
+      "segments": [
+        {
+          "start_sample": 1323000,
+          "end_sample": 4410000,
+          "start_sec": 30.0,
+          "end_sec": 100.0,
+          "duration_sec": 70.0,
+          "n_windows": 13
+        }
+      ],
+      "output_dir": "clean_morin_khuur_v2",
+      "t_total": 130.7
+    },
+    {
+      "file": "CjB07v-lnVI.wav",
+      "size_mb": 11.91,
+      "status": "fragments_only",
+      "sr": 44100,
+      "duration": 141.62,
+      "lufs": -24.94,
+      "t_bsr": 114.3,
+      "t_htd": 10.2,
+      "t_analysis": 17.7,
+      "n_windows": 27,
+      "window_verdicts": {
+        "drums_present": 17,
+        "no_pitch": 8,
+        "clean": 2
+      },
+      "n_segments": 0,
+      "clean_dur_sec": 0,
+      "segments": [],
+      "t_total": 142.5
+    },
+    {
+      "file": "CjohhxJVUMQ.wav",
+      "size_mb": 13.03,
+      "status": "vocals_drums_bass_present",
+      "sr": 44100,
+      "duration": 154.94,
+      "lufs": -13.8,
+      "t_bsr": 128.4,
+      "t_htd": 11.1,
+      "t_analysis": 0.0,
+      "n_windows": 29,
+      "window_verdicts": {
+        "drums_present": 2,
+        "vocals_drums_bass_present": 27
+      },
+      "n_segments": 0,
+      "clean_dur_sec": 0,
+      "segments": [],
+      "t_total": 141.5
+    },
+    {
+      "file": "ckrvP6y5uro.wav",
+      "size_mb": 8.3,
+      "status": "fragments_only",
+      "sr": 44100,
+      "duration": 98.73,
+      "lufs": -25.14,
+      "t_bsr": 85.1,
+      "t_htd": 7.1,
+      "t_analysis": 1.8,
+      "n_windows": 18,
+      "window_verdicts": {
+        "vocals_present": 17,
+        "clean": 1
+      },
+      "n_segments": 0,
+      "clean_dur_sec": 0,
+      "segments": [],
+      "t_total": 94.2
+    },
+    {
+      "file": "cLoIoeEN5m4.wav",
+      "size_mb": 12.73,
+      "status": "clean",
+      "sr": 44100,
+      "duration": 151.3,
+      "lufs": -20.79,
+      "t_bsr": 124.0,
+      "t_htd": 10.8,
+      "t_analysis": 38.9,
+      "n_windows": 29,
+      "window_verdicts": {
+        "no_pitch": 16,
+        "drums_present": 1,
+        "clean": 6,
+        "silent": 2,
+        "vocals_present": 4
+      },
+      "n_segments": 1,
+      "clean_dur_sec": 25.0,
+      "segments": [
+        {
+          "start_sample": 2425500,
+          "end_sample": 3528000,
+          "start_sec": 55.0,
+          "end_sec": 80.0,
+          "duration_sec": 25.0,
+          "n_windows": 4
+        }
+      ],
+      "output_dir": "clean_morin_khuur_v2",
+      "t_total": 175.9
+    },
+    {
+      "file": "ClT6d6XGWfM.wav",
+      "size_mb": 26.24,
+      "status": "clean",
+      "sr": 44100,
+      "duration": 312.01,
+      "lufs": -21.37,
+      "t_bsr": 257.5,
+      "t_htd": 22.0,
+      "t_analysis": 16.2,
+      "n_windows": 61,
+      "window_verdicts": {
+        "vocals_drums_present": 18,
+        "vocals_present": 21,
+        "no_pitch": 2,
+        "clean": 7,
+        "bass_present": 1,
+        "vocals_bass_present": 4,
+        "vocals_drums_bass_present": 7,
+        "drums_present": 1
+      },
+      "n_segments": 1,
+      "clean_dur_sec": 40.0,
+      "segments": [
+        {
+          "start_sample": 882000,
+          "end_sample": 2646000,
+          "start_sec": 20.0,
+          "end_sec": 60.0,
+          "duration_sec": 40.0,
+          "n_windows": 7
+        }
+      ],
+      "output_dir": "clean_morin_khuur_v2",
+      "t_total": 297.0
+    },
+    {
+      "file": "cMNSrcc7Xiw.wav",
+      "size_mb": 6.61,
+      "status": "clean",
+      "sr": 44100,
+      "duration": 78.55,
+      "lufs": -20.16,
+      "t_bsr": 64.2,
+      "t_htd": 5.8,
+      "t_analysis": 25.3,
+      "n_windows": 14,
+      "window_verdicts": {
+        "clean": 14
+      },
+      "n_segments": 1,
+      "clean_dur_sec": 75.0,
+      "segments": [
+        {
+          "start_sample": 0,
+          "end_sample": 3307500,
+          "start_sec": 0.0,
+          "end_sec": 75.0,
+          "duration_sec": 75.0,
+          "n_windows": 14
+        }
+      ],
+      "output_dir": "clean_morin_khuur_v2",
+      "t_total": 97.3
+    },
+    {
+      "file": "cP6TCfVdwOM.wav",
+      "size_mb": 18.7,
+      "status": "fragments_only",
+      "sr": 44100,
+      "duration": 222.32,
+      "lufs": -26.43,
+      "t_bsr": 179.7,
+      "t_htd": 16.0,
+      "t_analysis": 3.8,
+      "n_windows": 43,
+      "window_verdicts": {
+        "vocals_drums_present": 3,
+        "vocals_present": 38,
+        "clean": 2
+      },
+      "n_segments": 0,
+      "clean_dur_sec": 0,
+      "segments": [],
+      "t_total": 200.0
+    },
+    {
+      "file": "CqEQqF0PCOg.wav",
+      "size_mb": 24.94,
+      "status": "clean",
+      "sr": 44100,
+      "duration": 296.45,
+      "lufs": -25.48,
+      "t_bsr": 248.9,
+      "t_htd": 20.9,
+      "t_analysis": 12.6,
+      "n_windows": 58,
+      "window_verdicts": {
+        "no_pitch": 2,
+        "bass_present": 46,
+        "clean": 5,
+        "drums_bass_present": 5
+      },
+      "n_segments": 1,
+      "clean_dur_sec": 20.0,
+      "segments": [
+        {
+          "start_sample": 10363500,
+          "end_sample": 11245500,
+          "start_sec": 235.0,
+          "end_sec": 255.0,
+          "duration_sec": 20.0,
+          "n_windows": 3
+        }
+      ],
+      "output_dir": "clean_morin_khuur_v2",
+      "t_total": 285.0
+    },
+    {
+      "file": "Crcnx0X5pjY.wav",
+      "size_mb": 27.35,
+      "status": "clean",
+      "sr": 44100,
+      "duration": 325.17,
+      "lufs": -13.58,
+      "t_bsr": 266.6,
+      "t_htd": 22.9,
+      "t_analysis": 22.5,
+      "n_windows": 64,
+      "window_verdicts": {
+        "no_pitch": 2,
+        "clean": 10,
+        "vocals_present": 43,
+        "vocals_drums_present": 6,
+        "drums_present": 1,
+        "vocals_drums_bass_present": 2
+      },
+      "n_segments": 1,
+      "clean_dur_sec": 25.0,
+      "segments": [
+        {
+          "start_sample": 6835500,
+          "end_sample": 7938000,
+          "start_sec": 155.0,
+          "end_sec": 180.0,
+          "duration_sec": 25.0,
+          "n_windows": 4
+        }
+      ],
+      "output_dir": "clean_morin_khuur_v2",
+      "t_total": 314.6
+    },
+    {
+      "file": "Cru4ClW-ELE.wav",
+      "size_mb": 18.41,
+      "status": "drums_present",
+      "sr": 44100,
+      "duration": 218.81,
+      "lufs": -14.1,
+      "t_bsr": 181.7,
+      "t_htd": 15.7,
+      "t_analysis": 0.1,
+      "n_windows": 42,
+      "window_verdicts": {
+        "bass_present": 7,
+        "vocals_bass_present": 1,
+        "vocals_drums_bass_present": 1,
+        "drums_present": 26,
+        "drums_bass_present": 5,
+        "vocals_drums_present": 2
+      },
+      "n_segments": 0,
+      "clean_dur_sec": 0,
+      "segments": [],
+      "t_total": 197.9
+    },
+    {
+      "file": "cS0hrre-ywk.wav",
+      "size_mb": 3.99,
+      "status": "vocals_present",
+      "sr": 44100,
+      "duration": 47.48,
+      "lufs": -13.62,
+      "t_bsr": 39.9,
+      "t_htd": 3.9,
+      "t_analysis": 0.0,
+      "n_windows": 8,
+      "window_verdicts": {
+        "vocals_present": 4,
+        "vocals_drums_present": 4
+      },
+      "n_segments": 0,
+      "clean_dur_sec": 0,
+      "segments": [],
+      "t_total": 43.9
+    },
+    {
+      "file": "CSt90jRG9yg.wav",
+      "size_mb": 9.77,
+      "status": "clean",
+      "sr": 44100,
+      "duration": 116.2,
+      "lufs": -21.16,
+      "t_bsr": 99.4,
+      "t_htd": 8.4,
+      "t_analysis": 9.7,
+      "n_windows": 22,
+      "window_verdicts": {
+        "vocals_bass_present": 4,
+        "vocals_drums_present": 5,
+        "vocals_present": 8,
+        "clean": 5
+      },
+      "n_segments": 1,
+      "clean_dur_sec": 30.0,
+      "segments": [
+        {
+          "start_sample": 3748500,
+          "end_sample": 5071500,
+          "start_sec": 85.0,
+          "end_sec": 115.0,
+          "duration_sec": 30.0,
+          "n_windows": 5
+        }
+      ],
+      "output_dir": "clean_morin_khuur_v2",
+      "t_total": 119.5
+    },
+    {
+      "file": "cT-cHxxZlsk.wav",
+      "size_mb": 17.22,
+      "status": "drums_present",
+      "sr": 44100,
+      "duration": 204.71,
+      "lufs": -12.65,
+      "t_bsr": 171.1,
+      "t_htd": 14.9,
+      "t_analysis": 0.1,
+      "n_windows": 39,
+      "window_verdicts": {
+        "drums_present": 23,
+        "drums_bass_present": 16
+      },
+      "n_segments": 0,
+      "clean_dur_sec": 0,
+      "segments": [],
+      "t_total": 186.6
+    },
+    {
+      "file": "ctNmbYQjgRU.wav",
+      "size_mb": 10.96,
+      "status": "clean",
+      "sr": 44100,
+      "duration": 130.28,
+      "lufs": -19.77,
+      "t_bsr": 113.5,
+      "t_htd": 9.7,
+      "t_analysis": 45.4,
+      "n_windows": 25,
+      "window_verdicts": {
+        "clean": 25
+      },
+      "n_segments": 1,
+      "clean_dur_sec": 130.0,
+      "segments": [
+        {
+          "start_sample": 0,
+          "end_sample": 5733000,
+          "start_sec": 0.0,
+          "end_sec": 130.0,
+          "duration_sec": 130.0,
+          "n_windows": 25
+        }
+      ],
+      "output_dir": "clean_morin_khuur_v2",
+      "t_total": 170.7
+    },
+    {
+      "file": "CUNx-ZBP99s.wav",
+      "size_mb": 28.06,
+      "status": "clean",
+      "sr": 44100,
+      "duration": 333.65,
+      "lufs": -24.66,
+      "t_bsr": 278.1,
+      "t_htd": 24.2,
+      "t_analysis": 88.3,
+      "n_windows": 65,
+      "window_verdicts": {
+        "no_pitch": 36,
+        "clean": 15,
+        "drums_present": 6,
+        "vocals_present": 8
+      },
+      "n_segments": 1,
+      "clean_dur_sec": 55.0,
+      "segments": [
+        {
+          "start_sample": 2205000,
+          "end_sample": 4630500,
+          "start_sec": 50.0,
+          "end_sec": 105.0,
+          "duration_sec": 55.0,
+          "n_windows": 10
+        }
+      ],
+      "output_dir": "clean_morin_khuur_v2",
+      "t_total": 393.2
+    },
+    {
+      "file": "CUsW5_89jxE.wav",
+      "size_mb": 14.24,
+      "status": "vocals_drums_bass_present",
+      "sr": 44100,
+      "duration": 169.26,
+      "lufs": -18.68,
+      "t_bsr": 139.4,
+      "t_htd": 12.0,
+      "t_analysis": 0.0,
+      "n_windows": 32,
+      "window_verdicts": {
+        "drums_present": 1,
+        "drums_bass_present": 3,
+        "vocals_drums_bass_present": 28
+      },
+      "n_segments": 0,
+      "clean_dur_sec": 0,
+      "segments": [],
+      "t_total": 151.8
+    },
+    {
+      "file": "CVqPSFumE2s.wav",
+      "size_mb": 25.13,
+      "status": "clean",
+      "sr": 44100,
+      "duration": 298.82,
+      "lufs": -19.39,
+      "t_bsr": 252.4,
+      "t_htd": 21.5,
+      "t_analysis": 49.2,
+      "n_windows": 58,
+      "window_verdicts": {
+        "bass_present": 2,
+        "vocals_present": 22,
+        "drums_present": 6,
+        "clean": 13,
+        "no_pitch": 14,
+        "vocals_drums_present": 1
+      },
+      "n_segments": 1,
+      "clean_dur_sec": 25.0,
+      "segments": [
+        {
+          "start_sample": 3307500,
+          "end_sample": 4410000,
+          "start_sec": 75.0,
+          "end_sec": 100.0,
+          "duration_sec": 25.0,
+          "n_windows": 4
+        }
+      ],
+      "output_dir": "clean_morin_khuur_v2",
+      "t_total": 325.2
+    },
+    {
+      "file": "cXaUw5Rp2b4.wav",
+      "size_mb": 12.01,
+      "status": "fragments_only",
+      "sr": 44100,
+      "duration": 142.8,
+      "lufs": -21.36,
+      "t_bsr": 115.1,
+      "t_htd": 10.4,
+      "t_analysis": 1.9,
+      "n_windows": 27,
+      "window_verdicts": {
+        "vocals_drums_present": 1,
+        "vocals_present": 25,
+        "clean": 1
+      },
+      "n_segments": 0,
+      "clean_dur_sec": 0,
+      "segments": [],
+      "t_total": 127.8
+    },
+    {
+      "file": "CYn1nNvKI1w.wav",
+      "size_mb": 21.62,
+      "status": "clean",
+      "sr": 44100,
+      "duration": 257.04,
+      "lufs": -17.09,
+      "t_bsr": 220.0,
+      "t_htd": 18.8,
+      "t_analysis": 27.0,
+      "n_windows": 50,
+      "window_verdicts": {
+        "no_pitch": 2,
+        "vocals_present": 5,
+        "clean": 13,
+        "vocals_drums_present": 4,
+        "drums_present": 24,
+        "drums_bass_present": 2
+      },
+      "n_segments": 1,
+      "clean_dur_sec": 60.0,
+      "segments": [
+        {
+          "start_sample": 1102500,
+          "end_sample": 3748500,
+          "start_sec": 25.0,
+          "end_sec": 85.0,
+          "duration_sec": 60.0,
+          "n_windows": 11
+        }
+      ],
+      "output_dir": "clean_morin_khuur_v2",
+      "t_total": 266.5
+    },
+    {
+      "file": "d-yVCnqLtOI.wav",
+      "size_mb": 40.89,
+      "status": "clean",
+      "sr": 44100,
+      "duration": 486.17,
+      "lufs": -38.18,
+      "t_bsr": 403.8,
+      "t_htd": 34.9,
+      "t_analysis": 142.9,
+      "n_windows": 96,
+      "window_verdicts": {
+        "silent": 3,
+        "no_pitch": 49,
+        "clean": 35,
+        "vocals_present": 8,
+        "drums_present": 1
+      },
+      "n_segments": 6,
+      "clean_dur_sec": 165.0,
+      "segments": [
+        {
+          "start_sample": 3969000,
+          "end_sample": 4851000,
+          "start_sec": 90.0,
+          "end_sec": 110.0,
+          "duration_sec": 20.0,
+          "n_windows": 3
+        },
+        {
+          "start_sample": 4851000,
+          "end_sample": 6174000,
+          "start_sec": 110.0,
+          "end_sec": 140.0,
+          "duration_sec": 30.0,
+          "n_windows": 5
+        },
+        {
+          "start_sample": 6394500,
+          "end_sample": 7276500,
+          "start_sec": 145.0,
+          "end_sec": 165.0,
+          "duration_sec": 20.0,
+          "n_windows": 3
+        },
+        {
+          "start_sample": 7497000,
+          "end_sample": 9481500,
+          "start_sec": 170.0,
+          "end_sec": 215.0,
+          "duration_sec": 45.0,
+          "n_windows": 8
+        },
+        {
+          "start_sample": 9922500,
+          "end_sample": 10804500,
+          "start_sec": 225.0,
+          "end_sec": 245.0,
+          "duration_sec": 20.0,
+          "n_windows": 3
+        },
+        {
+          "start_sample": 11466000,
+          "end_sample": 12789000,
+          "start_sec": 260.0,
+          "end_sec": 290.0,
+          "duration_sec": 30.0,
+          "n_windows": 5
+        }
+      ],
+      "output_dir": "clean_morin_khuur_v2",
+      "t_total": 584.6
+    },
+    {
+      "file": "d0yIfAXpWwc.wav",
+      "size_mb": 39.81,
+      "status": "clean",
+      "sr": 44100,
+      "duration": 473.28,
+      "lufs": -33.66,
+      "t_bsr": 389.4,
+      "t_htd": 33.6,
+      "t_analysis": 115.7,
+      "n_windows": 93,
+      "window_verdicts": {
+        "silent": 2,
+        "no_pitch": 11,
+        "clean": 57,
+        "vocals_present": 23
+      },
+      "n_segments": 5,
+      "clean_dur_sec": 275.0,
+      "segments": [
+        {
+          "start_sample": 441000,
+          "end_sample": 5292000,
+          "start_sec": 10.0,
+          "end_sec": 120.0,
+          "duration_sec": 110.0,
+          "n_windows": 21
+        },
+        {
+          "start_sample": 6394500,
+          "end_sample": 7276500,
+          "start_sec": 145.0,
+          "end_sec": 165.0,
+          "duration_sec": 20.0,
+          "n_windows": 3
+        },
+        {
+          "start_sample": 9481500,
+          "end_sample": 10363500,
+          "start_sec": 215.0,
+          "end_sec": 235.0,
+          "duration_sec": 20.0,
+          "n_windows": 3
+        },
+        {
+          "start_sample": 11466000,
+          "end_sample": 13671000,
+          "start_sec": 260.0,
+          "end_sec": 310.0,
+          "duration_sec": 50.0,
+          "n_windows": 9
+        },
+        {
+          "start_sample": 14994000,
+          "end_sample": 18301500,
+          "start_sec": 340.0,
+          "end_sec": 415.0,
+          "duration_sec": 75.0,
+          "n_windows": 14
+        }
+      ],
+      "output_dir": "clean_morin_khuur_v2",
+      "t_total": 540.2
+    },
+    {
+      "file": "D1br-4GOTdM.wav",
+      "size_mb": 48.45,
+      "status": "clean",
+      "sr": 44100,
+      "duration": 575.97,
+      "lufs": -18.86,
+      "t_bsr": 469.6,
+      "t_htd": 41.0,
+      "t_analysis": 77.4,
+      "n_windows": 114,
+      "window_verdicts": {
+        "vocals_present": 61,
+        "clean": 45,
+        "vocals_drums_present": 8
+      },
+      "n_segments": 3,
+      "clean_dur_sec": 230.0,
+      "segments": [
+        {
+          "start_sample": 1764000,
+          "end_sample": 5512500,
+          "start_sec": 40.0,
+          "end_sec": 125.0,
+          "duration_sec": 85.0,
+          "n_windows": 16
+        },
+        {
+          "start_sample": 7056000,
+          "end_sample": 9702000,
+          "start_sec": 160.0,
+          "end_sec": 220.0,
+          "duration_sec": 60.0,
+          "n_windows": 11
+        },
+        {
+          "start_sample": 10804500,
+          "end_sample": 14553000,
+          "start_sec": 245.0,
+          "end_sec": 330.0,
+          "duration_sec": 85.0,
+          "n_windows": 16
+        }
+      ],
+      "output_dir": "clean_morin_khuur_v2",
+      "t_total": 591.2
+    }
+  ]
+}

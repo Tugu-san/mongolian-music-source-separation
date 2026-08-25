@@ -1,0 +1,6 @@
+Namespace(model_type='bs_roformer', config_path='/content/work/data/config.yaml', start_check_point='/content/work/results/bs_roformer_morin_khuur/best_bs_roformer.ckpt', valid_path=['/content/work/data/synth_dataset_v2/test'], store_dir='/content/work/results/bs_roformer_morin_khuur/test_eval_best', draw_spectro=0, device_ids=[0], num_workers=0, pin_memory=False, extension='wav', use_tta=False, metrics=['sdr', 'si_sdr'], lora_checkpoint_peft='', lora_checkpoint_loralib='')
+Num overlap: 4
+Instr morin_khuur sdr: 8.4582 (Std: 6.1834)
+Instr morin_khuur si_sdr: 6.8612 (Std: 8.2805)
+Instr morin_khuur k_sdr: 93.1667 (Std: 11.5121)
+Elapsed time: 132.58 sec

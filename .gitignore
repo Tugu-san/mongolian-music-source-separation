@@ -1,0 +1,49 @@
+# ── Python ──
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+
+# ── Jupyter ──
+.ipynb_checkpoints/
+
+# ── Аудио файл (маш том — HuggingFace дээр байна) ──
+*.wav
+*.mp3
+*.flac
+*.m4a
+*.ogg
+
+# ── Загварын checkpoint (HuggingFace дээр байна) ──
+*.ckpt
+*.pt
+*.pth
+*.safetensors
+*.bin
+models/
+
+# ── Түүхий болон боловсруулсан өгөгдөл ──
+data/clean_morin_khuur_v2/
+data/mgl-music-instruments-main-data/
+data/musdb18hq/
+data/real_test_data/
+data/real_test_outputs/
+data/Synth_example/
+training/training_result/*.ckpt
+training/zfturbo/
+
+# ── Нууц ──
+.env
+*.key
+*.pem
+**/credentials.json
+
+# ── IDE / OS ──
+.idea/
+.vscode/
+.claude/
+.DS_Store
+Thumbs.db
+*.swp

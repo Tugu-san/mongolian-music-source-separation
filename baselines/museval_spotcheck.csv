@@ -1,0 +1,189 @@
+recipe_id,model,error,stem,museval_sdr_median,museval_sir_median,museval_sar_median
+morin_khuur_002466,htdemucs,"All the reference sources should be non-silent (not all-zeros), but at least one of the reference sources is all 0s, which introduces ambiguity to the evaluation. (Otherwise we can add infinitely many",,,,
+morin_khuur_002466,htdemucs_ft,"All the reference sources should be non-silent (not all-zeros), but at least one of the reference sources is all 0s, which introduces ambiguity to the evaluation. (Otherwise we can add infinitely many",,,,
+morin_khuur_002466,htdemucs_6s,"All the reference sources should be non-silent (not all-zeros), but at least one of the reference sources is all 0s, which introduces ambiguity to the evaluation. (Otherwise we can add infinitely many",,,,
+morin_khuur_002466,open_unmix,"All the reference sources should be non-silent (not all-zeros), but at least one of the reference sources is all 0s, which introduces ambiguity to the evaluation. (Otherwise we can add infinitely many",,,,
+morin_khuur_002348,htdemucs,,vocals,2.598170436364417,11.939887540799951,1.9182476464254727
+morin_khuur_002348,htdemucs,,drums,6.946856435660742,10.536661936184252,9.281127513870057
+morin_khuur_002348,htdemucs,,bass,-0.5565969688851877,-28.917672078497908,5.58401982386764
+morin_khuur_002348,htdemucs,,other,1.6341589735552635,7.183835811279761,1.656070070827455
+morin_khuur_002348,htdemucs_ft,,vocals,3.721776296496542,12.104983478752139,4.339106411091283
+morin_khuur_002348,htdemucs_ft,,drums,6.76797412931972,11.659542593803462,7.904920675172511
+morin_khuur_002348,htdemucs_ft,,bass,0.3081896031415529,-3.1208038647091065,0.17906575719855597
+morin_khuur_002348,htdemucs_ft,,other,1.4549071436874883,7.532180497073561,0.7004762920139929
+morin_khuur_002348,htdemucs_6s,,vocals,3.917798322262327,11.714137441656232,4.4214810573590375
+morin_khuur_002348,htdemucs_6s,,drums,6.475115923366027,11.343769628077489,7.260972908099505
+morin_khuur_002348,htdemucs_6s,,bass,0.004122547017870154,-7.084847732227326,0.4766557583587377
+morin_khuur_002348,htdemucs_6s,,other,0.08685483938456837,5.027578278538383,-4.829246620536331
+morin_khuur_002348,open_unmix,,vocals,3.0153231396501914,12.808716294309168,3.6840315592171318
+morin_khuur_002348,open_unmix,,drums,6.566959986501434,9.84410450387468,9.233299106455377
+morin_khuur_002348,open_unmix,,bass,0.09293743456100045,-6.7795825537593775,-0.11290415279450403
+morin_khuur_002348,open_unmix,,other,-1.5548778280031503,4.4362985583342045,-0.13996060793906365
+morin_khuur_002444,htdemucs,,vocals,0.9678535477681216,13.095737058775976,0.7059458556280427
+morin_khuur_002444,htdemucs,,drums,9.901577934715892,20.098008868530492,10.201369432117005
+morin_khuur_002444,htdemucs,,bass,12.01742116483581,22.597247151424682,13.121496166376097
+morin_khuur_002444,htdemucs,,other,3.101354837641125,12.086214921779254,1.846488641238265
+morin_khuur_002444,htdemucs_ft,,vocals,1.9932299967986544,14.222398936748592,1.7598430302228514
+morin_khuur_002444,htdemucs_ft,,drums,10.205723880813492,21.163913707324284,10.671341511394775
+morin_khuur_002444,htdemucs_ft,,bass,12.171544606713804,25.001786798807395,13.29433596090334
+morin_khuur_002444,htdemucs_ft,,other,2.0306084450053117,11.119767872450256,0.6039404971851083
+morin_khuur_002444,htdemucs_6s,,vocals,-1.5447708970599647,10.77477296900949,-1.7819267383465622
+morin_khuur_002444,htdemucs_6s,,drums,9.805770723122155,21.1714335496044,10.069579577336256
+morin_khuur_002444,htdemucs_6s,,bass,11.86933785094189,21.206607288650382,12.338399803233546
+morin_khuur_002444,htdemucs_6s,,other,0.0024960844339317243,-3.069673780397271,-11.064879090779085
+morin_khuur_002444,open_unmix,,vocals,2.3571110937311484,11.009841927815383,2.7567889498659977
+morin_khuur_002444,open_unmix,,drums,6.900533595927058,13.97691881452704,7.708453751587822
+morin_khuur_002444,open_unmix,,bass,9.612775678686635,17.17084710061666,11.846798784334396
+morin_khuur_002444,open_unmix,,other,0.3234148744848536,4.939081233355072,-0.6265704161586347
+morin_khuur_002477,htdemucs,"All the reference sources should be non-silent (not all-zeros), but at least one of the reference sources is all 0s, which introduces ambiguity to the evaluation. (Otherwise we can add infinitely many",,,,
+morin_khuur_002477,htdemucs_ft,"All the reference sources should be non-silent (not all-zeros), but at least one of the reference sources is all 0s, which introduces ambiguity to the evaluation. (Otherwise we can add infinitely many",,,,
+morin_khuur_002477,htdemucs_6s,"All the reference sources should be non-silent (not all-zeros), but at least one of the reference sources is all 0s, which introduces ambiguity to the evaluation. (Otherwise we can add infinitely many",,,,
+morin_khuur_002477,open_unmix,"All the reference sources should be non-silent (not all-zeros), but at least one of the reference sources is all 0s, which introduces ambiguity to the evaluation. (Otherwise we can add infinitely many",,,,
+morin_khuur_002357,htdemucs,,vocals,2.3332307265486723,9.880837141458695,2.5248745063809914
+morin_khuur_002357,htdemucs,,drums,9.896679504474495,20.649385723529917,10.44768544823339
+morin_khuur_002357,htdemucs,,bass,14.031522437346231,24.80736504676249,14.307395374023951
+morin_khuur_002357,htdemucs,,other,3.6622736571889303,6.900688857188053,5.3735790693822825
+morin_khuur_002357,htdemucs_ft,,vocals,2.5902951653476025,10.072530051574365,2.6229057197644345
+morin_khuur_002357,htdemucs_ft,,drums,9.89689006187336,20.09191022353548,10.34173285132503
+morin_khuur_002357,htdemucs_ft,,bass,14.16088227114631,24.58880171071872,14.606333505282247
+morin_khuur_002357,htdemucs_ft,,other,4.241144969426358,7.262391665155224,5.786592516757756
+morin_khuur_002357,htdemucs_6s,,vocals,1.737279615097773,11.942805701262088,1.7080252475824915
+morin_khuur_002357,htdemucs_6s,,drums,9.329011213100621,20.50099456439725,10.008435399886409
+morin_khuur_002357,htdemucs_6s,,bass,13.18083554929832,22.026970075126403,13.705721778699921
+morin_khuur_002357,htdemucs_6s,,other,1.6236592081843633,6.276775939134705,1.2005585756035344
+morin_khuur_002357,open_unmix,,vocals,1.642669913399283,8.164409350597651,1.8335686717321071
+morin_khuur_002357,open_unmix,,drums,6.696376502876422,12.878501328649133,8.012016502468859
+morin_khuur_002357,open_unmix,,bass,8.931149266178243,15.059508858904135,9.998948963510118
+morin_khuur_002357,open_unmix,,other,3.275187569698335,5.503515951708788,5.311211149367518
+morin_khuur_002260,htdemucs,"All the reference sources should be non-silent (not all-zeros), but at least one of the reference sources is all 0s, which introduces ambiguity to the evaluation. (Otherwise we can add infinitely many",,,,
+morin_khuur_002260,htdemucs_ft,"All the reference sources should be non-silent (not all-zeros), but at least one of the reference sources is all 0s, which introduces ambiguity to the evaluation. (Otherwise we can add infinitely many",,,,
+morin_khuur_002260,htdemucs_6s,"All the reference sources should be non-silent (not all-zeros), but at least one of the reference sources is all 0s, which introduces ambiguity to the evaluation. (Otherwise we can add infinitely many",,,,
+morin_khuur_002260,open_unmix,"All the reference sources should be non-silent (not all-zeros), but at least one of the reference sources is all 0s, which introduces ambiguity to the evaluation. (Otherwise we can add infinitely many",,,,
+morin_khuur_002316,htdemucs,,vocals,10.407874168657361,18.192492997092817,11.135308693732256
+morin_khuur_002316,htdemucs,,drums,6.268712237424435,10.576761207379278,7.440299093742542
+morin_khuur_002316,htdemucs,,bass,2.9219300077179122,4.0746239713720005,6.7993847729319565
+morin_khuur_002316,htdemucs,,other,-1.3423778945295584,-0.6016455956681259,-6.676181288615209
+morin_khuur_002316,htdemucs_ft,,vocals,10.667787219904625,19.39063041011375,11.331434725587588
+morin_khuur_002316,htdemucs_ft,,drums,6.829677186989924,13.214824950460592,7.104509012296672
+morin_khuur_002316,htdemucs_ft,,bass,3.8369987142883435,4.834434528190707,7.372678502471361
+morin_khuur_002316,htdemucs_ft,,other,-1.524252459726105,-2.5970912665720243,-5.83286353081766
+morin_khuur_002316,htdemucs_6s,,vocals,10.966060080605907,18.91889793009752,11.043844579082654
+morin_khuur_002316,htdemucs_6s,,drums,6.6860807280569325,12.353890587272662,7.735186199315048
+morin_khuur_002316,htdemucs_6s,,bass,3.598822221890819,4.424831755467302,7.523562474446056
+morin_khuur_002316,htdemucs_6s,,other,-1.7402931397413137,-5.878896039481601,-8.160833733514721
+morin_khuur_002316,open_unmix,,vocals,8.11565200769322,18.576888925199633,8.340820805827654
+morin_khuur_002316,open_unmix,,drums,4.9331000829002924,7.944073359898049,7.601875041131946
+morin_khuur_002316,open_unmix,,bass,3.3212802499827,3.2405781656329937,5.891094395713375
+morin_khuur_002316,open_unmix,,other,-0.44833347892583597,-5.017136607175454,0.7829608707874436
+morin_khuur_002497,htdemucs,"All the reference sources should be non-silent (not all-zeros), but at least one of the reference sources is all 0s, which introduces ambiguity to the evaluation. (Otherwise we can add infinitely many",,,,
+morin_khuur_002497,htdemucs_ft,"All the reference sources should be non-silent (not all-zeros), but at least one of the reference sources is all 0s, which introduces ambiguity to the evaluation. (Otherwise we can add infinitely many",,,,
+morin_khuur_002497,htdemucs_6s,"All the reference sources should be non-silent (not all-zeros), but at least one of the reference sources is all 0s, which introduces ambiguity to the evaluation. (Otherwise we can add infinitely many",,,,
+morin_khuur_002497,open_unmix,"All the reference sources should be non-silent (not all-zeros), but at least one of the reference sources is all 0s, which introduces ambiguity to the evaluation. (Otherwise we can add infinitely many",,,,
+morin_khuur_002380,htdemucs,"All the reference sources should be non-silent (not all-zeros), but at least one of the reference sources is all 0s, which introduces ambiguity to the evaluation. (Otherwise we can add infinitely many",,,,
+morin_khuur_002380,htdemucs_ft,"All the reference sources should be non-silent (not all-zeros), but at least one of the reference sources is all 0s, which introduces ambiguity to the evaluation. (Otherwise we can add infinitely many",,,,
+morin_khuur_002380,htdemucs_6s,"All the reference sources should be non-silent (not all-zeros), but at least one of the reference sources is all 0s, which introduces ambiguity to the evaluation. (Otherwise we can add infinitely many",,,,
+morin_khuur_002380,open_unmix,"All the reference sources should be non-silent (not all-zeros), but at least one of the reference sources is all 0s, which introduces ambiguity to the evaluation. (Otherwise we can add infinitely many",,,,
+morin_khuur_002374,htdemucs,,vocals,4.928244888534236,10.871886056438957,6.066781256001363
+morin_khuur_002374,htdemucs,,drums,7.501845521299437,10.922303354516995,10.900657471409323
+morin_khuur_002374,htdemucs,,bass,11.946168552279818,15.691189054209177,14.574578072247856
+morin_khuur_002374,htdemucs,,other,4.573277385525639,17.880646371130652,4.472579270247551
+morin_khuur_002374,htdemucs_ft,,vocals,5.406641228256807,11.147469182578677,6.613001691628794
+morin_khuur_002374,htdemucs_ft,,drums,7.8907989092269375,11.01859482968959,11.531989254917155
+morin_khuur_002374,htdemucs_ft,,bass,11.892488112488897,15.701016105467524,14.713248425451962
+morin_khuur_002374,htdemucs_ft,,other,4.65060967520247,18.56236035537853,4.5437344921638125
+morin_khuur_002374,htdemucs_6s,,vocals,4.966203128536755,10.049656574181977,6.903886322370392
+morin_khuur_002374,htdemucs_6s,,drums,7.6772492018441465,10.983445044307084,11.03182593088005
+morin_khuur_002374,htdemucs_6s,,bass,12.293945077761547,16.18744477831246,14.898733765638454
+morin_khuur_002374,htdemucs_6s,,other,-0.20462888311235186,10.917833121688021,-8.855698423910706
+morin_khuur_002374,open_unmix,,vocals,2.3052578953417844,12.65190593256451,2.6663066800135717
+morin_khuur_002374,open_unmix,,drums,7.776801675835246,18.701853955379168,7.926847594220863
+morin_khuur_002374,open_unmix,,bass,12.188867671916011,20.184307604826486,13.00298202976461
+morin_khuur_002374,open_unmix,,other,4.9001330827463505,13.749905380412688,4.891508388402208
+morin_khuur_002353,htdemucs,"All the reference sources should be non-silent (not all-zeros), but at least one of the reference sources is all 0s, which introduces ambiguity to the evaluation. (Otherwise we can add infinitely many",,,,
+morin_khuur_002353,htdemucs_ft,"All the reference sources should be non-silent (not all-zeros), but at least one of the reference sources is all 0s, which introduces ambiguity to the evaluation. (Otherwise we can add infinitely many",,,,
+morin_khuur_002353,htdemucs_6s,"All the reference sources should be non-silent (not all-zeros), but at least one of the reference sources is all 0s, which introduces ambiguity to the evaluation. (Otherwise we can add infinitely many",,,,
+morin_khuur_002353,open_unmix,"All the reference sources should be non-silent (not all-zeros), but at least one of the reference sources is all 0s, which introduces ambiguity to the evaluation. (Otherwise we can add infinitely many",,,,
+morin_khuur_002485,htdemucs,"All the reference sources should be non-silent (not all-zeros), but at least one of the reference sources is all 0s, which introduces ambiguity to the evaluation. (Otherwise we can add infinitely many",,,,
+morin_khuur_002485,htdemucs_ft,"All the reference sources should be non-silent (not all-zeros), but at least one of the reference sources is all 0s, which introduces ambiguity to the evaluation. (Otherwise we can add infinitely many",,,,
+morin_khuur_002485,htdemucs_6s,"All the reference sources should be non-silent (not all-zeros), but at least one of the reference sources is all 0s, which introduces ambiguity to the evaluation. (Otherwise we can add infinitely many",,,,
+morin_khuur_002485,open_unmix,"All the reference sources should be non-silent (not all-zeros), but at least one of the reference sources is all 0s, which introduces ambiguity to the evaluation. (Otherwise we can add infinitely many",,,,
+morin_khuur_002450,htdemucs,"All the reference sources should be non-silent (not all-zeros), but at least one of the reference sources is all 0s, which introduces ambiguity to the evaluation. (Otherwise we can add infinitely many",,,,
+morin_khuur_002450,htdemucs_ft,"All the reference sources should be non-silent (not all-zeros), but at least one of the reference sources is all 0s, which introduces ambiguity to the evaluation. (Otherwise we can add infinitely many",,,,
+morin_khuur_002450,htdemucs_6s,"All the reference sources should be non-silent (not all-zeros), but at least one of the reference sources is all 0s, which introduces ambiguity to the evaluation. (Otherwise we can add infinitely many",,,,
+morin_khuur_002450,open_unmix,"All the reference sources should be non-silent (not all-zeros), but at least one of the reference sources is all 0s, which introduces ambiguity to the evaluation. (Otherwise we can add infinitely many",,,,
+morin_khuur_002462,htdemucs,"All the reference sources should be non-silent (not all-zeros), but at least one of the reference sources is all 0s, which introduces ambiguity to the evaluation. (Otherwise we can add infinitely many",,,,
+morin_khuur_002462,htdemucs_ft,"All the reference sources should be non-silent (not all-zeros), but at least one of the reference sources is all 0s, which introduces ambiguity to the evaluation. (Otherwise we can add infinitely many",,,,
+morin_khuur_002462,htdemucs_6s,"All the reference sources should be non-silent (not all-zeros), but at least one of the reference sources is all 0s, which introduces ambiguity to the evaluation. (Otherwise we can add infinitely many",,,,
+morin_khuur_002462,open_unmix,"All the reference sources should be non-silent (not all-zeros), but at least one of the reference sources is all 0s, which introduces ambiguity to the evaluation. (Otherwise we can add infinitely many",,,,
+morin_khuur_002327,htdemucs,"All the reference sources should be non-silent (not all-zeros), but at least one of the reference sources is all 0s, which introduces ambiguity to the evaluation. (Otherwise we can add infinitely many",,,,
+morin_khuur_002327,htdemucs_ft,"All the reference sources should be non-silent (not all-zeros), but at least one of the reference sources is all 0s, which introduces ambiguity to the evaluation. (Otherwise we can add infinitely many",,,,
+morin_khuur_002327,htdemucs_6s,"All the reference sources should be non-silent (not all-zeros), but at least one of the reference sources is all 0s, which introduces ambiguity to the evaluation. (Otherwise we can add infinitely many",,,,
+morin_khuur_002327,open_unmix,"All the reference sources should be non-silent (not all-zeros), but at least one of the reference sources is all 0s, which introduces ambiguity to the evaluation. (Otherwise we can add infinitely many",,,,
+morin_khuur_002372,htdemucs,,vocals,-1.750939862870522,14.93320131519392,-0.012281570908834995
+morin_khuur_002372,htdemucs,,drums,11.813041701453779,24.561215053425506,12.332627018069878
+morin_khuur_002372,htdemucs,,bass,7.325248866745733,21.849128376119417,7.531362932058333
+morin_khuur_002372,htdemucs,,other,-10.51966947809375,6.290591635563311,-10.639061405153903
+morin_khuur_002372,htdemucs_ft,,vocals,-2.95397670250498,14.526211588383427,0.05855217718833755
+morin_khuur_002372,htdemucs_ft,,drums,12.52028892425081,25.35329216073054,12.837295323355653
+morin_khuur_002372,htdemucs_ft,,bass,7.076713659976017,21.59938755624076,6.824545485442673
+morin_khuur_002372,htdemucs_ft,,other,-10.27022886115268,6.605911142694783,-10.498607247251766
+morin_khuur_002372,htdemucs_6s,,vocals,0.13423896101831323,14.074026847830869,0.34744662587711195
+morin_khuur_002372,htdemucs_6s,,drums,11.985216320317047,24.0600688448035,12.344346364893163
+morin_khuur_002372,htdemucs_6s,,bass,2.212315004583745,17.295140393184116,0.17204348741988162
+morin_khuur_002372,htdemucs_6s,,other,-6.267783347260474,10.036562372546612,-11.894606459651241
+morin_khuur_002372,open_unmix,,vocals,-2.3135624330990376,12.463392791578283,0.06916199456527622
+morin_khuur_002372,open_unmix,,drums,10.100516397028384,22.06810933024181,10.555876440077698
+morin_khuur_002372,open_unmix,,bass,4.774418687960234,16.241356541004343,4.147221796315556
+morin_khuur_002372,open_unmix,,other,-10.188486950836438,1.2052974400598726,-8.246054516399571
+morin_khuur_002341,htdemucs,,vocals,5.300367589626087,9.98212430693238,6.077930347515144
+morin_khuur_002341,htdemucs,,drums,10.113169317132936,22.413814926721052,10.909705042461187
+morin_khuur_002341,htdemucs,,bass,13.28926497482925,16.785006256016892,14.114055326791917
+morin_khuur_002341,htdemucs,,other,3.6202993717783034,8.47133570866256,3.9876049356780197
+morin_khuur_002341,htdemucs_ft,,vocals,5.6219435319145425,11.165545246364816,6.213982789259094
+morin_khuur_002341,htdemucs_ft,,drums,10.450433064986605,21.892380238877,11.056646656759016
+morin_khuur_002341,htdemucs_ft,,bass,13.764985667783943,17.877239236607615,14.259857355550459
+morin_khuur_002341,htdemucs_ft,,other,4.125479876285418,9.308117236463506,4.417493856251623
+morin_khuur_002341,htdemucs_6s,,vocals,5.595815499174554,10.199867071959405,6.252395417450845
+morin_khuur_002341,htdemucs_6s,,drums,9.936568948520605,20.737999787272607,10.716288314312713
+morin_khuur_002341,htdemucs_6s,,bass,13.252562386117074,15.489634186574687,13.121653484542287
+morin_khuur_002341,htdemucs_6s,,other,0.5423047991022869,7.373362189065758,-3.229610490091236
+morin_khuur_002341,open_unmix,,vocals,4.1951642704587915,9.568390644154247,5.065553652072431
+morin_khuur_002341,open_unmix,,drums,5.459189010726428,10.83858322284824,5.6814582104784455
+morin_khuur_002341,open_unmix,,bass,8.482418010954781,10.70905708315944,11.0138932349544
+morin_khuur_002341,open_unmix,,other,2.6139237553334302,4.477019879262271,4.9785404656884875
+morin_khuur_002399,htdemucs,"All the reference sources should be non-silent (not all-zeros), but at least one of the reference sources is all 0s, which introduces ambiguity to the evaluation. (Otherwise we can add infinitely many",,,,
+morin_khuur_002399,htdemucs_ft,"All the reference sources should be non-silent (not all-zeros), but at least one of the reference sources is all 0s, which introduces ambiguity to the evaluation. (Otherwise we can add infinitely many",,,,
+morin_khuur_002399,htdemucs_6s,"All the reference sources should be non-silent (not all-zeros), but at least one of the reference sources is all 0s, which introduces ambiguity to the evaluation. (Otherwise we can add infinitely many",,,,
+morin_khuur_002399,open_unmix,"All the reference sources should be non-silent (not all-zeros), but at least one of the reference sources is all 0s, which introduces ambiguity to the evaluation. (Otherwise we can add infinitely many",,,,
+morin_khuur_002478,htdemucs,,vocals,6.868740616954214,17.636768641729393,7.532701822688127
+morin_khuur_002478,htdemucs,,drums,14.479893743932,26.04306246812938,15.768146714449916
+morin_khuur_002478,htdemucs,,bass,0.10777974881117794,8.8614442709512,-1.8373469172607204
+morin_khuur_002478,htdemucs,,other,-1.792842542440086,-3.1817622017052196,9.043330913364269
+morin_khuur_002478,htdemucs_ft,,vocals,7.34758717729939,17.82669241006292,7.2757093777365265
+morin_khuur_002478,htdemucs_ft,,drums,15.230235394301257,28.681316156454248,16.523451038875464
+morin_khuur_002478,htdemucs_ft,,bass,5.095291056273396,13.764316845648516,6.737058002476681
+morin_khuur_002478,htdemucs_ft,,other,2.447185293608869,4.893933176580754,4.002498865441172
+morin_khuur_002478,htdemucs_6s,,vocals,6.978200501938791,18.608635543609083,7.644876715452739
+morin_khuur_002478,htdemucs_6s,,drums,14.224562702837357,28.223702678338167,15.48342174485262
+morin_khuur_002478,htdemucs_6s,,bass,3.6766930463556093,5.242923878651954,5.619999126361584
+morin_khuur_002478,htdemucs_6s,,other,0.00018278298078722123,-1.1016009869031285,-28.707504375019106
+morin_khuur_002478,open_unmix,,vocals,3.5288142436275582,12.44592812463516,4.273343526070756
+morin_khuur_002478,open_unmix,,drums,11.14282458321674,17.866286023882594,12.496945308200331
+morin_khuur_002478,open_unmix,,bass,2.941939537697772,3.516409450149977,6.433647212530621
+morin_khuur_002478,open_unmix,,other,0.865198453465391,-2.7825194086801415,5.019210847056213
+morin_khuur_002482,htdemucs,,vocals,6.83358702257444,20.942347987792203,6.267939108760218
+morin_khuur_002482,htdemucs,,drums,-4.769246261065398,-3.85766023552154,7.1364227652924255
+morin_khuur_002482,htdemucs,,bass,13.870685503370538,18.49217436644663,14.015352566909293
+morin_khuur_002482,htdemucs,,other,0.16813954580701718,9.814148920418933,-3.2501465720321185
+morin_khuur_002482,htdemucs_ft,,vocals,7.680492047657999,21.343384781970702,7.205961235861812
+morin_khuur_002482,htdemucs_ft,,drums,-4.820397998721408,-3.8619624562290102,7.520490922353282
+morin_khuur_002482,htdemucs_ft,,bass,15.380045054602718,19.57986244975977,15.683977458712338
+morin_khuur_002482,htdemucs_ft,,other,0.12114987727516896,8.647526135663908,-4.127113497180916
+morin_khuur_002482,htdemucs_6s,,vocals,6.25565694484346,20.421626678774288,5.383509136220573
+morin_khuur_002482,htdemucs_6s,,drums,1.9073075943624436,3.642863582526438,2.55898003382155
+morin_khuur_002482,htdemucs_6s,,bass,4.1186731208144955,6.562579260934216,10.294961345043319
+morin_khuur_002482,htdemucs_6s,,other,-0.3884536588354073,3.5948371235238876,-10.807632880100497
+morin_khuur_002482,open_unmix,,vocals,3.27947846064632,13.749123650315429,2.2693160702494555
+morin_khuur_002482,open_unmix,,drums,-0.47286593572226077,2.6815238942770057,0.9780366052222851
+morin_khuur_002482,open_unmix,,bass,4.154027907589187,5.083242480250526,10.215444367044704
+morin_khuur_002482,open_unmix,,other,0.3560747780359414,4.261474650386511,-3.1670421654599936

@@ -1,0 +1,8 @@
+model,n_recipes,n_errors,sdr_vocals_mean,sdr_vocals_median,sdr_vocals_n,sdr_drums_mean,sdr_drums_median,sdr_drums_n,sdr_bass_mean,sdr_bass_median,sdr_bass_n,sdr_other_vs_other_only_mean,sdr_other_vs_other_only_median,sdr_other_vs_other_only_n,sdr_other_vs_morin_khuur_mean,sdr_other_vs_morin_khuur_median,sdr_other_vs_morin_khuur_n,sdr_other_vs_other_plus_morin_mean,sdr_other_vs_other_plus_morin_median,sdr_other_vs_other_plus_morin_n,sdr_guitar_vs_morin_khuur_mean,sdr_guitar_vs_morin_khuur_median,sdr_guitar_vs_morin_khuur_n,sdr_piano_vs_morin_khuur_mean,sdr_piano_vs_morin_khuur_median,sdr_piano_vs_morin_khuur_n,sdr_instrumental_mean,sdr_instrumental_median,sdr_instrumental_n,sdr_instrumental_vs_morin_khuur_mean,sdr_instrumental_vs_morin_khuur_median,sdr_instrumental_vs_morin_khuur_n
+htdemucs,250,0,2.163,3.812,155,9.021,8.962,212.0,4.244,6.704,225.0,-1.048,0.195,238.0,0.884,0.712,250.0,6.1,5.993,250.0,,,,,,,,,,,,
+htdemucs_ft,250,0,2.285,4.038,155,9.139,9.304,212.0,5.085,6.801,225.0,-0.873,0.253,238.0,0.783,0.733,250.0,5.901,5.982,250.0,,,,,,,,,,,,
+htdemucs_6s,250,0,2.448,4.017,155,8.739,8.707,212.0,2.744,5.517,225.0,-10.202,-10.683,238.0,-5.64,-6.13,250.0,-4.445,-4.514,250.0,-6.93,-8.098,250.0,-10.066,-10.274,250.0,,,,,,
+open_unmix,250,2,-0.61,2.952,153,5.979,6.385,210.0,1.235,3.103,223.0,-1.9,-1.061,236.0,3.753,3.758,248.0,8.361,7.747,248.0,,,,,,,,,,,,
+bs_roformer,250,10,6.049,9.256,154,,,,,,,,,,,,,,,,,,,,,,21.066,18.712,240.0,2.058,2.249,240.0
+mel_roformer,250,2,4.128,7.878,155,,,,,,,,,,,,,,,,,,,,,,20.997,18.708,248.0,2.297,2.174,248.0
+mdx_net,250,0,-1.864,0.086,155,,,,,,,,,,,,,,,,,,,,,,19.732,16.828,250.0,1.837,2.211,250.0
