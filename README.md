@@ -222,8 +222,8 @@ ema_momentum: 0.0
 │
 ├── baselines/                 7 бэлэн загварын zero-shot хэмжилт (CSV)
 ├── analytics/                 Дипломын ажлын тоон хүснэгтүүд (CSV)
-├── notebooks/                 Шинжилгээний notebook-ууд
-├── colab/                     Colab дээр ажиллуулах бүрэн дамжлага
+├── notebooks/                 Шинжилгээний notebook-ууд (baseline_zero_shot — 7 загварын zero-shot туршилт)
+├── colab/                     Colab дээр ажиллуулах бүрэн дамжлага (former_gpu_server — өмнөх GPU сервер)
 └── docs/                      График, зураглал
 ```
 
@@ -268,6 +268,7 @@ python Music-Source-Separation-Training/train.py \
 | Юу | Хаана |
 |---|---|
 | 🤗 Өгөгдлийн сан (3.39 цаг цэвэр морин хуур) | [Tuugu/mongolian_instruments_dataset](https://huggingface.co/datasets/Tuugu/mongolian_instruments_dataset) |
+| 🧠 Fine-tune хийсэн загвар (`model_bs_roformer_ep_76_sdr_7.0372.ckpt`, 341 MB) | [Releases → model-v1](https://github.com/Tugu-san/mongolian-music-source-separation/releases/tag/model-v1) |
 | 🌐 Веб систем (StemSplit) | [Tugu-san/stemsplit-web](https://github.com/Tugu-san/stemsplit-web) |
 
 ---
